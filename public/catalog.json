@@ -1,0 +1,1913 @@
+{
+  "wallet": [
+    {
+      "id": "sbi-save",
+      "name": "SBI SimplySAVE",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "millennia",
+      "name": "HDFC Millennia Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "swiggy",
+      "name": "Swiggy HDFC Mastercard",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "coral-v",
+      "name": "ICICI Coral Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "coral-r",
+      "name": "ICICI Coral RuPay",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "rubyx-a",
+      "name": "ICICI Rubyx American Express",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "rubyx-m",
+      "name": "ICICI Rubyx Mastercard",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "hpcl",
+      "name": "ICICI HPCL Visa — variant to confirm",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "bob",
+      "name": "bobcard Premier RuPay",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "legend",
+      "name": "IndusInd Legend Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "idfc",
+      "name": "IDFC FIRST Millennia Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "myzone",
+      "name": "Axis My Zone Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "flipkart",
+      "name": "Axis Flipkart Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "neo",
+      "name": "Axis Neo Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon Pay ICICI Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "one",
+      "name": "OneCard Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "hdfc-debit",
+      "name": "HDFC EasyShop Platinum Visa Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit"
+    },
+    {
+      "id": "icici-debit",
+      "name": "ICICI Visa Platinum Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit"
+    },
+    {
+      "id": "idfc-debit",
+      "name": "IDFC Visa Classic Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit"
+    },
+    {
+      "id": "scapia",
+      "name": "Scapia Federal RuPay",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "ixigo",
+      "name": "AU ixigo Visa",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "neu",
+      "name": "Tata Neu Plus HDFC RuPay",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "bpcl",
+      "name": "SBI BPCL Visa Platinum",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "pinnacle",
+      "name": "IndusInd Pinnacle",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "us-wf-active",
+      "name": "Wells Fargo Active Cash (US)",
+      "country": "US",
+      "currency": "USD",
+      "type": "credit"
+    },
+    {
+      "id": "us-quicksilver",
+      "name": "Capital One Quicksilver (US)",
+      "country": "US",
+      "currency": "USD",
+      "type": "credit"
+    },
+    {
+      "id": "us-freedom",
+      "name": "Chase Freedom Unlimited (US)",
+      "country": "US",
+      "currency": "USD",
+      "type": "credit"
+    },
+    {
+      "id": "gb-barclay-rewards",
+      "name": "Barclaycard Rewards (UK)",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "credit"
+    },
+    {
+      "id": "gb-amazon-barclay",
+      "name": "Amazon Barclaycard (UK)",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "credit"
+    },
+    {
+      "id": "ca-simplycash",
+      "name": "American Express SimplyCash (Canada)",
+      "country": "CA",
+      "currency": "CAD",
+      "type": "credit"
+    },
+    {
+      "id": "ca-simplycash-preferred",
+      "name": "American Express SimplyCash Preferred (Canada)",
+      "country": "CA",
+      "currency": "CAD",
+      "type": "credit"
+    },
+    {
+      "id": "sg-citi-cashbackplus",
+      "name": "Citi Cash Back+ (Singapore)",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "credit"
+    },
+    {
+      "id": "sg-sc-simplycash",
+      "name": "Standard Chartered Simply Cash (Singapore)",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "credit"
+    },
+    {
+      "id": "sg-amex-true",
+      "name": "American Express True Cashback (Singapore)",
+      "country": "SG",
+      "currency": "SGD",
+      "type": "credit"
+    },
+    {
+      "id": "in-hdfc-infinia-metal-edition",
+      "name": "HDFC INFINIA Metal Edition Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-regalia-gold",
+      "name": "HDFC Regalia Gold Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-diners-club-black-metal",
+      "name": "HDFC Diners Club Black Metal Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-diners-club-privilege",
+      "name": "HDFC Diners Club Privilege Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-tata-neu-infinity",
+      "name": "HDFC Tata Neu Infinity Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-moneyback",
+      "name": "HDFC MoneyBack+ Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-freedom",
+      "name": "HDFC Freedom Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-pixel-play",
+      "name": "HDFC PIXEL Play Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-pixel-go",
+      "name": "HDFC PIXEL Go Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-bizblack-metal",
+      "name": "HDFC BizBlack Metal Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-bizpower",
+      "name": "HDFC BizPower Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-hdfc-bizgrow",
+      "name": "HDFC BizGrow Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.hdfc.bank.in/credit-cards",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-ace",
+      "name": "AXIS ACE Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-airtel",
+      "name": "AXIS Airtel Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-atlas",
+      "name": "AXIS ATLAS Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-magnus",
+      "name": "AXIS MAGNUS Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-magnus-for-burgundy",
+      "name": "AXIS MAGNUS for Burgundy Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-select",
+      "name": "AXIS SELECT Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-reserve",
+      "name": "AXIS RESERVE Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-horizon",
+      "name": "AXIS HORIZON Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-olympus",
+      "name": "AXIS OLYMPUS Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-primus",
+      "name": "AXIS PRIMUS Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-flipkart-super-elite",
+      "name": "AXIS Flipkart Super Elite Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-axis-spicejet-voyage",
+      "name": "AXIS SpiceJet Voyage Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/docs/default-source/default-document-library/sosc-credit-cards.pdf",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-simplyclick",
+      "name": "SBI SimplyCLICK Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.sbicard.com/en/personal/credit-cards.html",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-prime",
+      "name": "SBI PRIME Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.sbicard.com/en/personal/credit-cards.html",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-elite",
+      "name": "SBI ELITE Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.sbicard.com/en/personal/credit-cards.html",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-aurum",
+      "name": "SBI AURUM Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.sbicard.com/en/personal/credit-cards.html",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-bpcl-octane",
+      "name": "SBI BPCL OCTANE Credit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "listingSource": "https://www.sbicard.com/en/personal/credit-cards.html",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-icici-debit-extra-coral",
+      "name": "ICICI Coral Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-cards-faqs",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-icici-debit-extra-rubyx",
+      "name": "ICICI Rubyx Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-cards-faqs",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-icici-debit-extra-sapphiro",
+      "name": "ICICI Sapphiro Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-cards-faqs",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-icici-debit-extra-expressions",
+      "name": "ICICI Expressions Debit",
+      "country": "IN",
+      "currency": "INR",
+      "type": "debit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/debit-card/debit-cards-faqs",
+      "status": "listed-only"
+    },
+    {
+      "id": "in-sbi-cashback",
+      "name": "SBI Cashback",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit"
+    },
+    {
+      "id": "gb-chase-debit",
+      "name": "Chase Debit (UK)",
+      "country": "GB",
+      "currency": "GBP",
+      "type": "debit"
+    }
+  ],
+  "rules": [
+    {
+      "id": "bpcl-fuel",
+      "card": "bpcl",
+      "merchants": [
+        "bpcl"
+      ],
+      "methods": [
+        "pos"
+      ],
+      "rate": 0.0325,
+      "cap": 325,
+      "period": "statement cycle",
+      "label": "13 points per ₹100, valued at ₹0.25 each",
+      "note": "Point estimate uses complete ₹100 blocks. Fuel reward cap: 1,300 points per statement cycle. Waiver is separate; GST excluded.",
+      "step": 100,
+      "waiver": true,
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "bpcl-fuel"
+    },
+    {
+      "id": "millennia-partner",
+      "card": "millennia",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "zomato",
+        "uber",
+        "bookmyshow",
+        "cultfit",
+        "sonyliv",
+        "tatacliq"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": 1000,
+      "period": "calendar month",
+      "label": "5% CashPoints on eligible direct online purchases",
+      "note": "Shared ₹1,000 monthly bucket across eligible partners. Non-EMI purchases only; merchant IDs must qualify. Redemption fees/minimums may apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "millennia-partner"
+    },
+    {
+      "id": "swiggy-app",
+      "card": "swiggy",
+      "merchants": [
+        "swiggy",
+        "instamart",
+        "dineout"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.1,
+      "cap": 1500,
+      "period": "billing cycle",
+      "label": "10% cashback on eligible Swiggy app orders",
+      "note": "Food, Instamart and Dineout only. Wallet loads and excluded products do not qualify.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "swiggy-app"
+    },
+    {
+      "id": "amazon-shop",
+      "card": "amazon",
+      "merchants": [
+        "amazon"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.03,
+      "primeRate": 0.05,
+      "cap": null,
+      "period": "uncapped",
+      "label": "Amazon shopping rewards as Amazon Pay balance",
+      "note": "Eligible shopping only. Prime status changes rewards. Gift cards, digital payments and excluded categories need separate rules; this is not statement cashback.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "amazon-shop"
+    },
+    {
+      "id": "flipkart-fk",
+      "card": "flipkart",
+      "merchants": [
+        "flipkart"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": 4000,
+      "period": "statement quarter",
+      "label": "5% cashback on eligible Flipkart purchases",
+      "note": "Separate quarterly cap for this merchant. EMI, gold, gift cards and excluded merchant categories do not qualify.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "flipkart-fk"
+    },
+    {
+      "id": "flipkart-myntra",
+      "card": "flipkart",
+      "merchants": [
+        "myntra"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.075,
+      "cap": 4000,
+      "period": "statement quarter",
+      "label": "7.5% cashback on eligible Myntra purchases",
+      "note": "Separate merchant cap. Excludes EMI, gold and gift cards.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "flipkart-myntra"
+    },
+    {
+      "id": "flipkart-cleartrip",
+      "card": "flipkart",
+      "merchants": [
+        "cleartrip"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": 4000,
+      "period": "statement quarter",
+      "label": "5% cashback on eligible Cleartrip purchases",
+      "note": "Separate merchant cap. Check fare and checkout eligibility; excludes EMI.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "flipkart-cleartrip"
+    },
+    {
+      "id": "neu-upi",
+      "card": "neu",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "retail"
+      ],
+      "methods": [
+        "upi",
+        "neuupi"
+      ],
+      "rate": 0.0025,
+      "neuRate": 0.01,
+      "cap": 500,
+      "period": "calendar month",
+      "label": "Eligible merchant UPI spends, paid as NeuCoins",
+      "note": "0.25% via other UPI IDs; 1% with Tata Neu UPI ID. Shared 500 NeuCoins monthly cap. NeuCoins are restricted rewards, not cash. Fuel, rent, government, wallets, gift cards and EMI excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "neu-upi"
+    },
+    {
+      "id": "us-wf-standard",
+      "card": "us-wf-active",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2% cash rewards",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "us-wf-standard"
+    },
+    {
+      "id": "us-quicksilver-standard",
+      "card": "us-quicksilver",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.015,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.5% cash back",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Capital One Travel and Entertainment portal boosts are outside these merchant routes.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "us-quicksilver-standard"
+    },
+    {
+      "id": "us-freedom-dining",
+      "card": "us-freedom",
+      "merchants": [
+        "restaurant",
+        "drugstore"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.03,
+      "cap": null,
+      "period": "uncapped",
+      "label": "3% on eligible dining and drugstores",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Merchant category coding controls eligibility.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "us-freedom-dining"
+    },
+    {
+      "id": "us-freedom-travel",
+      "card": "us-freedom",
+      "merchants": [
+        "chase-travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": null,
+      "period": "uncapped",
+      "label": "5% through Chase Travel",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Only the Chase Travel portal qualifies for this rate.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "us-freedom-travel"
+    },
+    {
+      "id": "us-freedom-standard",
+      "card": "us-freedom",
+      "merchants": [
+        "grocery",
+        "fuel",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.015,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.5% on other eligible purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "us-freedom-standard"
+    },
+    {
+      "id": "gb-barclay-standard",
+      "card": "gb-barclay-rewards",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0025,
+      "cap": null,
+      "period": "uncapped",
+      "label": "0.25% cashback on eligible purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "gb-barclay-standard"
+    },
+    {
+      "id": "gb-amazon-shopping",
+      "card": "gb-amazon-barclay",
+      "merchants": [
+        "amazon"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.01,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1% Amazon Rewards on eligible Amazon shopping",
+      "note": "Rewards redeem as Amazon gift cards, not cash. Selected Prime shopping events can pay more; promotions are excluded. Account eligibility and merchant terms apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "gb-amazon-shopping"
+    },
+    {
+      "id": "gb-amazon-standard",
+      "card": "gb-amazon-barclay",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0025,
+      "cap": null,
+      "period": "uncapped",
+      "label": "0.25% Amazon Rewards · ongoing rate after month 12",
+      "note": "First 12 months normally earn 0.5% on other eligible purchases; this estimate uses the ongoing rate after month 12. Rewards redeem as Amazon gift cards. Annual fees, interest and promotions excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "gb-amazon-standard"
+    },
+    {
+      "id": "ca-simplycash-fuel",
+      "card": "ca-simplycash",
+      "merchants": [
+        "fuel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2% on eligible Canadian gas station purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Only qualifying standalone Canadian gas stations.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "ca-simplycash-fuel"
+    },
+    {
+      "id": "ca-simplycash-grocery",
+      "card": "ca-simplycash",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": 300,
+      "period": "cardmembership year",
+      "label": "2% on eligible Canadian groceries",
+      "note": "Standalone Canadian grocery stores only; superstores and wholesale clubs are excluded. After the annual grocery cap, the base rate applies. Enter already-earned grocery cashback to refine. Welcome bonuses and card fees excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "fallbackRate": 0.0125,
+      "capBucket": "ca-simplycash-grocery"
+    },
+    {
+      "id": "ca-simplycash-standard",
+      "card": "ca-simplycash",
+      "merchants": [
+        "restaurant",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0125,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.25% on other eligible purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "ca-simplycash-standard"
+    },
+    {
+      "id": "ca-simplycash-preferred-fuel",
+      "card": "ca-simplycash-preferred",
+      "merchants": [
+        "fuel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.04,
+      "cap": null,
+      "period": "uncapped",
+      "label": "4% on eligible Canadian gas station purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Only qualifying standalone Canadian gas stations. The Preferred card has a membership fee; it is not allocated to this transaction.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "ca-simplycash-preferred-fuel"
+    },
+    {
+      "id": "ca-simplycash-preferred-grocery",
+      "card": "ca-simplycash-preferred",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.04,
+      "cap": 1200,
+      "period": "cardmembership year",
+      "label": "4% on eligible Canadian groceries",
+      "note": "Standalone Canadian grocery stores only; superstores and wholesale clubs are excluded. After the annual grocery cap, the base rate applies. Enter already-earned grocery cashback to refine. Welcome bonuses and card fees excluded. The Preferred card has a membership fee; it is not allocated to this transaction.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "fallbackRate": 0.02,
+      "capBucket": "ca-simplycash-preferred-grocery"
+    },
+    {
+      "id": "ca-simplycash-preferred-standard",
+      "card": "ca-simplycash-preferred",
+      "merchants": [
+        "restaurant",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2.0% on other eligible purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. The Preferred card has a membership fee; it is not allocated to this transaction.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "ca-simplycash-preferred-standard"
+    },
+    {
+      "id": "sg-citi-standard",
+      "card": "sg-citi-cashbackplus",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.016,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.6% cashback on eligible retail purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Citi Plus relationship bonuses and sign-up offers excluded. Citi excluded merchant categories and transactions still apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "sg-citi-standard"
+    },
+    {
+      "id": "sg-sc-standard",
+      "card": "sg-sc-simplycash",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.015,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.5% cashback on eligible retail purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Issuer exclusions apply. Optional bank payment facilities and promotions are outside this model.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "sg-sc-standard"
+    },
+    {
+      "id": "sg-amex-standard",
+      "card": "sg-amex-true",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "drugstore",
+        "amazon",
+        "retail",
+        "online-retail",
+        "travel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.015,
+      "cap": null,
+      "period": "uncapped",
+      "label": "1.5% ongoing cashback on eligible purchases",
+      "note": "Eligible net retail purchases only. Welcome bonuses, targeted offers, annual fees, interest and foreign-currency fees are not included; excludes cash advances and cash-like transactions. Introductory enhanced cashback excluded. Eligible merchants must accept American Express.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "sg-amex-standard"
+    },
+    {
+      "id": "in-sbi-cashback-online",
+      "card": "in-sbi-cashback",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "bookmyshow",
+        "tatacliq",
+        "grocery",
+        "restaurant",
+        "retail"
+      ],
+      "methods": [
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": 2000,
+      "period": "statement cycle",
+      "label": "5% cashback on eligible online purchases",
+      "note": "Separate INR 2,000 online and offline caps apply from 1 April 2026. Excludes fuel, utilities, insurance, rent, wallets, education, jewellery, railways, gaming, tolls, government and EMI. Merchant exclusions apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "in-sbi-cashback-online"
+    },
+    {
+      "id": "in-sbi-cashback-offline",
+      "card": "in-sbi-cashback",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "bookmyshow",
+        "tatacliq",
+        "grocery",
+        "restaurant",
+        "retail"
+      ],
+      "methods": [
+        "pos"
+      ],
+      "rate": 0.01,
+      "cap": 2000,
+      "period": "statement cycle",
+      "label": "1% cashback on eligible offline purchases",
+      "note": "Separate INR 2,000 online and offline caps apply from 1 April 2026. Excludes fuel, utilities, insurance, rent, wallets, education, jewellery, railways, gaming, tolls, government and EMI. Merchant exclusions apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "in-sbi-cashback-offline"
+    },
+    {
+      "id": "in-hdfc-debit-retail",
+      "card": "hdfc-debit",
+      "merchants": [
+        "grocery",
+        "restaurant"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "cap": 750,
+      "capBucket": "in-hdfc-debit-shared",
+      "step": 200,
+      "period": "calendar month",
+      "label": "1 cashback point per INR 200 eligible spend",
+      "note": "Shared INR 750 per account/month cap across categories. Eligible MCCs only. Points must be redeemed and can expire; minimum redemption applies. Credit-card bill payments excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "in-hdfc-debit-bills",
+      "card": "hdfc-debit",
+      "merchants": [
+        "utility-telecom"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.01,
+      "cap": 750,
+      "capBucket": "in-hdfc-debit-shared",
+      "step": 100,
+      "period": "calendar month",
+      "label": "1 cashback point per INR 100 eligible spend",
+      "note": "Shared INR 750 per account/month cap across categories. Eligible MCCs only. Points must be redeemed and can expire; minimum redemption applies. Credit-card bill payments excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "gb-chase-debit-cashback",
+      "card": "gb-chase-debit",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "fuel",
+        "transport"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": 20,
+      "requires": "chase-eligible",
+      "period": "calendar month",
+      "label": "2% cashback when monthly qualification is met",
+      "note": "UK/Channel Islands GBP spend only. Previous month requires 15 qualifying payments and GBP 1,000 in saver balances every day. GBP 20 cap is shared if using a Chase credit card too. Activate the eligibility setting only if your app confirms qualification.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      },
+      "capBucket": "gb-chase-debit-cashback"
+    },
+    {
+      "id": "coral-v-retail",
+      "card": "coral-v",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "bookmyshow",
+        "tatacliq",
+        "restaurant",
+        "retail",
+        "eazydiner"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": null,
+      "capBucket": "coral-v-retail",
+      "period": "uncapped",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-v-grocery",
+      "card": "coral-v",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": 100,
+      "capBucket": "coral-v-grocery",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded. Grocery reward estimate limited to INR 20,000 eligible spend per cycle; enter prior earned value to refine.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-v-bills",
+      "card": "coral-v",
+      "merchants": [
+        "utility-telecom",
+        "insurance"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0025,
+      "step": 100,
+      "cap": 100,
+      "capBucket": "coral-v-bills",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "1 point per INR 100 eligible utility/insurance spend, with an ASSUMED INR 0.25 per point. Shared INR 40,000 eligible spend limit per cycle. Redemption fees and minimums excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-v-transport",
+      "card": "coral-v",
+      "merchants": [
+        "uber"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": 50,
+      "capBucket": "coral-v-transport",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded. Transportation estimate limited to INR 10,000 spend per cycle.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-r-retail",
+      "card": "coral-r",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "bookmyshow",
+        "tatacliq",
+        "restaurant",
+        "retail",
+        "eazydiner"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": null,
+      "capBucket": "coral-r-retail",
+      "period": "uncapped",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-r-grocery",
+      "card": "coral-r",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": 100,
+      "capBucket": "coral-r-grocery",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded. Grocery reward estimate limited to INR 20,000 eligible spend per cycle; enter prior earned value to refine.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-r-bills",
+      "card": "coral-r",
+      "merchants": [
+        "utility-telecom",
+        "insurance"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0025,
+      "step": 100,
+      "cap": 100,
+      "capBucket": "coral-r-bills",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "1 point per INR 100 eligible utility/insurance spend, with an ASSUMED INR 0.25 per point. Shared INR 40,000 eligible spend limit per cycle. Redemption fees and minimums excluded.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "coral-r-transport",
+      "card": "coral-r",
+      "merchants": [
+        "uber"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.005,
+      "step": 100,
+      "cap": 50,
+      "capBucket": "coral-r-transport",
+      "period": "statement cycle",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 2 points per INR 100 eligible retail spend. Estimated at an ASSUMED INR 0.25 per point, not a guaranteed issuer cash conversion. Redemption value, fees and minimums vary. Excludes fuel, cash-like transactions, EMI and unverified categories. Milestone and targeted offers excluded. Transportation estimate limited to INR 10,000 spend per cycle.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "neo-retail",
+      "card": "neo",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "bookmyshow",
+        "tatacliq",
+        "restaurant",
+        "retail",
+        "eazydiner",
+        "grocery",
+        "uber"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.001,
+      "step": 200,
+      "cap": null,
+      "capBucket": "neo-retail",
+      "period": "uncapped",
+      "label": "Estimated reward value · valuation assumption",
+      "note": "Earns 1 EDGE point per INR 200 eligible retail spend. Estimated at an ASSUMED INR 0.20 per point, not guaranteed cashback. Actual redemption value and fees vary. Fuel, utility/telecom, insurance, education, rent, wallets, government, gift cards and tolls excluded. Zomato coupons require separate activation and are not included in base points.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "neo-fuel",
+      "card": "neo",
+      "merchants": [
+        "bpcl",
+        "hpcl",
+        "otherfuel"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0,
+      "step": 1,
+      "cap": null,
+      "capBucket": "neo-fuel",
+      "period": "uncapped",
+      "label": "No base reward points on this category",
+      "note": "Axis Neo fuel transactions are excluded from EDGE reward points. This is zero base points, not a guarantee of zero charges. Surcharge refunds, fuel fees and targeted promotions are not included.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    }
+  ],
+  "sources": {
+    "bpcl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
+    "millennia": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/Terms-and-Conditions-Millennia-Credit-Card.pdf",
+    "swiggy": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
+    "amazon": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
+    "flipkart": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf",
+    "neu": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/additional-upi-neucoins-plus-new.pdf",
+    "us-wf-active": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+    "us-quicksilver": "https://www.capitalone.com/credit-cards/quicksilver/",
+    "us-freedom": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+    "gb-barclay-rewards": "https://www.barclaycard.co.uk/personal/credit-cards/rewards-credit-cards",
+    "gb-amazon-barclay": "https://www.barclaycard.co.uk/personal/credit-cards/rewards-credit-cards",
+    "ca-simplycash": "https://www.americanexpress.com/en-ca/benefits/simplycash-card/",
+    "ca-simplycash-preferred": "https://www.americanexpress.com/en-ca/benefits/simplycashpreferred-card/",
+    "sg-citi-cashbackplus": "https://www.citibank.com.sg/credit-cards/cashback/cash-back-plus-card",
+    "sg-sc-simplycash": "https://www.sc.com/sg/credit-cards/simply-cash-credit-card/",
+    "sg-amex-true": "https://www.americanexpress.com/sg/credit-cards/true-cashback-card/",
+    "in-sbi-cashback": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+    "hdfc-debit": "https://www.hdfc.bank.in/debit-cards/easyshop-platinum-debit-card",
+    "gb-chase-debit": "https://www.chase.co.uk/gb/en/support/cashback-general-faq/",
+    "coral-v": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+    "coral-r": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
+    "neo": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card"
+  },
+  "country": "IN",
+  "currency": "INR",
+  "checkedAt": "2026-11-30",
+  "schemaVersion": 2,
+  "version": "2026-11-30.4",
+  "markets": [
+    {
+      "country": "IN",
+      "name": "India",
+      "currency": "INR",
+      "locale": "en-IN",
+      "merchants": [
+        {
+          "id": "bpcl",
+          "name": "BPCL petrol pump",
+          "method": "pos"
+        },
+        {
+          "id": "hpcl",
+          "name": "HPCL petrol pump",
+          "method": "pos"
+        },
+        {
+          "id": "otherfuel",
+          "name": "Other fuel station",
+          "method": "pos"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon · regular shopping",
+          "method": "online"
+        },
+        {
+          "id": "flipkart",
+          "name": "Flipkart",
+          "method": "online"
+        },
+        {
+          "id": "myntra",
+          "name": "Myntra",
+          "method": "online"
+        },
+        {
+          "id": "swiggy",
+          "name": "Swiggy food delivery",
+          "method": "online"
+        },
+        {
+          "id": "instamart",
+          "name": "Swiggy Instamart",
+          "method": "online"
+        },
+        {
+          "id": "dineout",
+          "name": "Swiggy Dineout in-app",
+          "method": "online"
+        },
+        {
+          "id": "zomato",
+          "name": "Zomato",
+          "method": "online"
+        },
+        {
+          "id": "uber",
+          "name": "Uber rides",
+          "method": "online"
+        },
+        {
+          "id": "bookmyshow",
+          "name": "BookMyShow",
+          "method": "online"
+        },
+        {
+          "id": "cleartrip",
+          "name": "Cleartrip",
+          "method": "online"
+        },
+        {
+          "id": "cultfit",
+          "name": "Cult.fit",
+          "method": "online"
+        },
+        {
+          "id": "sonyliv",
+          "name": "Sony LIV",
+          "method": "online"
+        },
+        {
+          "id": "tatacliq",
+          "name": "Tata CLiQ",
+          "method": "online"
+        },
+        {
+          "id": "grocery",
+          "name": "Local grocery shop",
+          "method": "pos"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant",
+          "method": "pos"
+        },
+        {
+          "id": "retail",
+          "name": "Other regular retail",
+          "method": "pos"
+        },
+        {
+          "id": "utility",
+          "name": "Utilities / insurance / rent",
+          "method": "online"
+        },
+        {
+          "id": "eazydiner",
+          "name": "EazyDiner / PayEazy",
+          "method": "online"
+        },
+        {
+          "id": "utility-telecom",
+          "name": "Direct telecom / utility payment",
+          "method": "online"
+        },
+        {
+          "id": "insurance",
+          "name": "Insurance premium",
+          "method": "online"
+        },
+        {
+          "id": "rent",
+          "name": "Rent",
+          "method": "online"
+        },
+        {
+          "id": "railway",
+          "name": "Railway / IRCTC",
+          "method": "online"
+        }
+      ]
+    },
+    {
+      "country": "US",
+      "name": "United States",
+      "currency": "USD",
+      "locale": "en-US",
+      "merchants": [
+        {
+          "id": "grocery",
+          "name": "Standalone supermarket / grocery store",
+          "method": "pos"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant / eligible food delivery",
+          "method": "pos"
+        },
+        {
+          "id": "fuel",
+          "name": "Petrol / gas station",
+          "method": "pos"
+        },
+        {
+          "id": "drugstore",
+          "name": "Drugstore / pharmacy",
+          "method": "pos"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon · regular retail purchase",
+          "method": "online"
+        },
+        {
+          "id": "retail",
+          "name": "Other regular retail",
+          "method": "pos"
+        },
+        {
+          "id": "online-retail",
+          "name": "Other online retail",
+          "method": "online"
+        },
+        {
+          "id": "travel",
+          "name": "Travel booked directly",
+          "method": "online"
+        },
+        {
+          "id": "chase-travel",
+          "name": "Chase Travel portal",
+          "method": "online"
+        }
+      ]
+    },
+    {
+      "country": "GB",
+      "name": "United Kingdom",
+      "currency": "GBP",
+      "locale": "en-GB",
+      "merchants": [
+        {
+          "id": "grocery",
+          "name": "Standalone supermarket / grocery store",
+          "method": "pos"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant / eligible food delivery",
+          "method": "pos"
+        },
+        {
+          "id": "fuel",
+          "name": "Petrol / gas station",
+          "method": "pos"
+        },
+        {
+          "id": "drugstore",
+          "name": "Drugstore / pharmacy",
+          "method": "pos"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon · regular retail purchase",
+          "method": "online"
+        },
+        {
+          "id": "retail",
+          "name": "Other regular retail",
+          "method": "pos"
+        },
+        {
+          "id": "online-retail",
+          "name": "Other online retail",
+          "method": "online"
+        },
+        {
+          "id": "travel",
+          "name": "Travel booked directly",
+          "method": "online"
+        },
+        {
+          "id": "transport",
+          "name": "Everyday public transport",
+          "method": "pos"
+        }
+      ]
+    },
+    {
+      "country": "CA",
+      "name": "Canada",
+      "currency": "CAD",
+      "locale": "en-CA",
+      "merchants": [
+        {
+          "id": "grocery",
+          "name": "Standalone supermarket / grocery store",
+          "method": "pos"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant / eligible food delivery",
+          "method": "pos"
+        },
+        {
+          "id": "fuel",
+          "name": "Petrol / gas station",
+          "method": "pos"
+        },
+        {
+          "id": "drugstore",
+          "name": "Drugstore / pharmacy",
+          "method": "pos"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon · regular retail purchase",
+          "method": "online"
+        },
+        {
+          "id": "retail",
+          "name": "Other regular retail",
+          "method": "pos"
+        },
+        {
+          "id": "online-retail",
+          "name": "Other online retail",
+          "method": "online"
+        },
+        {
+          "id": "travel",
+          "name": "Travel booked directly",
+          "method": "online"
+        }
+      ]
+    },
+    {
+      "country": "SG",
+      "name": "Singapore",
+      "currency": "SGD",
+      "locale": "en-SG",
+      "merchants": [
+        {
+          "id": "grocery",
+          "name": "Standalone supermarket / grocery store",
+          "method": "pos"
+        },
+        {
+          "id": "restaurant",
+          "name": "Restaurant / eligible food delivery",
+          "method": "pos"
+        },
+        {
+          "id": "fuel",
+          "name": "Petrol / gas station",
+          "method": "pos"
+        },
+        {
+          "id": "drugstore",
+          "name": "Drugstore / pharmacy",
+          "method": "pos"
+        },
+        {
+          "id": "amazon",
+          "name": "Amazon · regular retail purchase",
+          "method": "online"
+        },
+        {
+          "id": "retail",
+          "name": "Other regular retail",
+          "method": "pos"
+        },
+        {
+          "id": "online-retail",
+          "name": "Other online retail",
+          "method": "online"
+        },
+        {
+          "id": "travel",
+          "name": "Travel booked directly",
+          "method": "online"
+        }
+      ]
+    }
+  ]
+}

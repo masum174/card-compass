@@ -1,0 +1,14 @@
+const {test}=require('node:test'),assert=require('node:assert/strict');
+const {validateCatalog}=require('../public/catalog-validation.js'),catalog=require('../public/catalog.json');
+const copy=()=>JSON.parse(JSON.stringify(catalog));
+test('published catalog has reviewed rules',()=>assert.equal(validateCatalog(copy()).wallet.length,69));
+test('duplicate cards are rejected',()=>{const c=copy();c.wallet.push(c.wallet[0]);assert.throws(()=>validateCatalog(c));});
+test('missing reward review is rejected',()=>{const c=copy();delete c.rules[0].review;assert.throws(()=>validateCatalog(c));});
+test('unsafe source links are rejected',()=>{const c=copy();c.sources.bpcl='javascript:alert(1)';assert.throws(()=>validateCatalog(c));});
+test('unsupported market fails instead of pretending coverage',()=>{const c=copy();c.country='ZZ';assert.throws(()=>validateCatalog(c));});
+test('invalid monetary rates are rejected',()=>{const c=copy();c.rules[0].rate=10;assert.throws(()=>validateCatalog(c));});
+test('card references must resolve',()=>{const c=copy();c.rules[0].card='missing';assert.throws(()=>validateCatalog(c));});
+
+test('market currency mismatch is rejected',()=>{const c=copy();c.wallet[0].currency='USD';assert.throws(()=>validateCatalog(c));});
+test('unknown market merchant is rejected',()=>{const c=copy();c.rules[0].merchants=['not-listed'];assert.throws(()=>validateCatalog(c));});
+test('inconsistent shared cap is rejected',()=>{const c=copy();const r=c.rules.find(x=>x.id==='in-hdfc-debit-retail');r.cap=751;assert.throws(()=>validateCatalog(c));});
