@@ -40,49 +40,56 @@
       "name": "ICICI Rubyx American Express",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
     },
     {
       "id": "rubyx-m",
       "name": "ICICI Rubyx Mastercard",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
     },
     {
       "id": "hpcl",
       "name": "ICICI HPCL Visa — variant to confirm",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/credit-card/fuel"
     },
     {
       "id": "bob",
       "name": "bobcard Premier RuPay",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.bobcard.co.in/credit-card-types/premier"
     },
     {
       "id": "legend",
       "name": "IndusInd Legend Visa",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.indusind.bank.in/in/en/personal/cards/credit-card/legend-credit-card.html"
     },
     {
       "id": "idfc",
       "name": "IDFC FIRST Millennia Visa",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.idfcfirst.bank.in/credit-card/millennia"
     },
     {
       "id": "myzone",
       "name": "Axis My Zone Visa",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.axis.bank.in/cards/credit-card/axis-bank-my-zone-credit-card"
     },
     {
       "id": "flipkart",
@@ -110,7 +117,8 @@
       "name": "OneCard Visa",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.getonecard.app/credit-card/"
     },
     {
       "id": "hdfc-debit",
@@ -124,28 +132,32 @@
       "name": "ICICI Visa Platinum Debit",
       "country": "IN",
       "currency": "INR",
-      "type": "debit"
+      "type": "debit",
+      "listingSource": "https://www.icici.bank.in/personal-banking/cards/debit-card/platinum-chip-card"
     },
     {
       "id": "idfc-debit",
       "name": "IDFC Visa Classic Debit",
       "country": "IN",
       "currency": "INR",
-      "type": "debit"
+      "type": "debit",
+      "listingSource": "https://www.idfcfirst.bank.in/personal-banking/payments/cards/debit-cards/classic-debit-card"
     },
     {
       "id": "scapia",
       "name": "Scapia Federal RuPay",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.federal.bank.in/scapia"
     },
     {
       "id": "ixigo",
       "name": "AU ixigo Visa",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card"
     },
     {
       "id": "neu",
@@ -166,7 +178,8 @@
       "name": "IndusInd Pinnacle",
       "country": "IN",
       "currency": "INR",
-      "type": "credit"
+      "type": "credit",
+      "listingSource": "https://bank.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html"
     },
     {
       "id": "us-wf-active",
@@ -1542,11 +1555,99 @@
         "status": "source-checked",
         "checkedAt": "2026-11-30"
       }
+    },
+    {
+      "id": "simplysave-bonus",
+      "card": "sbi-save",
+      "merchants": [
+        "grocery",
+        "restaurant"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.016666666666666666,
+      "step": 150,
+      "cap": 1250,
+      "capBucket": "simplysave-bonus",
+      "period": "calendar month",
+      "fallbackRate": 0.0016666666666666668,
+      "label": "10 points per INR 150 on eligible groceries / dining",
+      "note": "Issuer publishes 4 points = INR 1. Accelerated categories share a 5,000 point monthly cap; then 1 point per INR 150. Eligible MCCs only; wholesale exclusions, redemption minimums and fees apply. Prior usage entered as reward value, not points.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "simplysave-base",
+      "card": "sbi-save",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "tatacliq",
+        "retail"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.0016666666666666668,
+      "step": 150,
+      "cap": null,
+      "capBucket": "simplysave-base",
+      "period": "uncapped",
+      "label": "1 point per INR 150 eligible retail spend",
+      "note": "Valued at the issuer-published 4 points = INR 1. Fuel, cash-like transactions, excluded MCCs and fees do not qualify. Redemption thresholds and charges are separate.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "id": "millennia-base",
+      "card": "millennia",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "retail",
+        "instamart",
+        "dineout",
+        "eazydiner",
+        "insurance",
+        "utility-telecom",
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "zomato",
+        "uber",
+        "bookmyshow",
+        "cultfit",
+        "sonyliv",
+        "tatacliq"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.01,
+      "cap": 1000,
+      "capBucket": "millennia-base",
+      "period": "calendar month",
+      "label": "1% CashPoints on eligible other purchases",
+      "note": "Separate INR 1,000/month other-spend bucket. Eligible direct purchases only; excludes fuel, wallet, EMI, rent and government. Online partner 5% rule takes priority where matched. Merchant coding, transaction charges and redemption terms apply.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-11-30"
+      }
     }
   ],
   "sources": {
     "bpcl": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html",
-    "millennia": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/Terms-and-Conditions-Millennia-Credit-Card.pdf",
+    "millennia": "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
     "swiggy": "https://www.hdfc.bank.in/credit-cards/swiggy-hdfc-bank-credit-card",
     "amazon": "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card",
     "flipkart": "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf",
@@ -1566,13 +1667,14 @@
     "gb-chase-debit": "https://www.chase.co.uk/gb/en/support/cashback-general-faq/",
     "coral-v": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
     "coral-r": "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card",
-    "neo": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card"
+    "neo": "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card",
+    "sbi-save": "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html"
   },
   "country": "IN",
   "currency": "INR",
   "checkedAt": "2026-11-30",
   "schemaVersion": 2,
-  "version": "2026-11-30.4",
+  "version": "2026-11-30.5",
   "markets": [
     {
       "country": "IN",

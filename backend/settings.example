@@ -1,0 +1,12 @@
+# Set these privately on your backend host, never in public/config.js or GitHub.
+ALLOWED_ORIGIN=https://masum174.github.io
+BIND_HOST=127.0.0.1
+PORT=8000
+FEEDBACK_DB=/persistent/card-compass/feedback.sqlite3
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=masumvali03@gmail.com
+SMTP_FROM=masumvali03@gmail.com
+SMTP_PASSWORD=SET_PRIVATELY_ON_YOUR_HOST
+# Optional operator-maintained normalized JSON feed:
+CATALOG_FEED_URL=

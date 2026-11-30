@@ -77,4 +77,6 @@ Reward rules can share a capBucket, specify fallbackRate after an accelerated ca
 
 Feedback is a standard POST form to FormSubmit, with the public recipient requested by the project owner. It requires owner email activation before delivery can be confirmed. This project does not claim that activation is complete.
 
-Version 0.5: unsupported cards are disabled in wallet selection; merchant/payment choices are limited to implemented routes. Coral Visa/RuPay and Axis Neo have selected retail calculations. Their point-to-rupee values use explicit illustrative assumptions (INR 0.25 and INR 0.20 respectively), not issuer-guaranteed cashback. Full catalog coverage remains unfinished.
+Version 0.5: all listed cards can be selected; missing routes are identified separately. Coral Visa/RuPay and Axis Neo have selected retail calculations. Their point-to-rupee values use explicit illustrative assumptions (INR 0.25 and INR 0.20 respectively), not issuer-guaranteed cashback. Full catalog coverage remains unfinished.
+
+Version 0.6 restores all listed card and merchant selections. Source-check reports do not automatically approve new calculations. The existing feedback service is retained by owner preference; self-hosted SMTP is optional and not configured.

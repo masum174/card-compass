@@ -42,7 +42,7 @@ https://www.stackeasy.ai/developers/
 Describes a US-focused reward database and access/pricing process. Coverage claims belong to the provider and were not independently audited. It is a candidate source, not an active integration.
 
 ### Issuer sources
-The 22 reward-supported products link to issuer terms in catalog.json. Additional countries need their own verified sources and localized calculation tests.
+The 23 reward-supported products link to issuer terms in catalog.json. Additional countries need their own verified sources and localized calculation tests.
 
 ## What remains for worldwide recommendations
 
@@ -66,4 +66,6 @@ India: existing selected rules plus the April 2026 SBI Cashback caps and HDFC Ea
 
 Additional Indian directory names come from issuer product directories/fee schedules. They are labelled listed-only until rules are verified. See SOURCE-INVENTORY.md for each entry's source and support status.
 
-Version 0.5: unsupported cards are disabled in wallet selection; merchant/payment choices are limited to implemented routes. Coral Visa/RuPay and Axis Neo have selected retail calculations. Their point-to-rupee values use explicit illustrative assumptions (INR 0.25 and INR 0.20 respectively), not issuer-guaranteed cashback. Full catalog coverage remains unfinished.
+Version 0.5: all listed cards can be selected; missing routes are identified separately. Coral Visa/RuPay and Axis Neo have selected retail calculations. Their point-to-rupee values use explicit illustrative assumptions (INR 0.25 and INR 0.20 respectively), not issuer-guaranteed cashback. Full catalog coverage remains unfinished.
+
+Version 0.6 restores all listed card and merchant selections. Source-check reports do not automatically approve new calculations. The existing feedback service is retained by owner preference; self-hosted SMTP is optional and not configured.

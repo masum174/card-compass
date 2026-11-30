@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - 'public/**'
+      - 'backend/**'
+      - 'tests/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 permissions:
@@ -26,6 +28,8 @@ jobs:
           node-version: '22'
       - name: Verify model
         run: node --test tests/*.test.cjs
+      - name: Verify feedback API
+        run: python3 -m unittest discover -s backend -p 'test_*.py'
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
