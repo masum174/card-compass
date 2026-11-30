@@ -9,6 +9,6 @@ try{
  const destination=new URL('../public/catalog.json',import.meta.url);
  const temporary=new URL('../public/catalog.json.tmp',import.meta.url);
  await writeFile(temporary,JSON.stringify(catalog,null,2)+'\n');await rename(temporary,destination);
- await writeFile(new URL('../public/catalog.js',import.meta.url),'(function(root){const catalog='+JSON.stringify(catalog)+';if(typeof module!=="undefined")module.exports=catalog;else root.CompassCatalog=catalog;})(typeof window!=="undefined"?window:globalThis);\n');
+ await writeFile(new URL('../public/catalog-v3.js',import.meta.url),'(function(root){const catalog='+JSON.stringify(catalog)+';if(typeof module!=="undefined")module.exports=catalog;else root.CompassCatalog=catalog;})(typeof window!=="undefined"?window:globalThis);\n');
  console.log('Published '+catalog.wallet.length+' card records, '+catalog.rules.length+' checked rules. Deploy public/ to distribute.');
 }catch(error){console.error(error.message);process.exit(1);}

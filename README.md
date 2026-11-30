@@ -5,10 +5,10 @@ Mobile-friendly credit and debit card comparisons. Enter an amount and merchant;
 ## Current state
 
 - 69 card entries in five issuing markets.
-- Selected reward rules for 23 products; remaining calculations are incomplete.
+- Calculation paths for all 69 listed products: cash-value estimates where a conversion is recorded; reward units otherwise. These cover standard base and selected category routes, not all benefits.
 - Issuer links, review dates, caps, country/currency separation and point-value assumptions are recorded.
-- All cards remain selectable. Missing calculations are identified and are never treated as zero rewards.
-- New source-checked rules: SBI SimplySAVE; broader HDFC Millennia other-spend routes.
+- All cards remain selectable. Every selected card gets a calculation, exclusion, unsupported-route explanation or a specific terms/eligibility check. Missing information is never treated as zero rewards.
+- Version 0.7: 161 reviewed rule records, fuel-waiver bounds, weekday/weekend rewards, conditional account/variant settings and explicit per-card outcomes.
 - Bank HTML/PDF content does not automatically become a trusted financial calculation.
 
 ## Run and test
@@ -43,7 +43,7 @@ The self-hosted API uses SQLite and direct SMTP, without a form-processing vendo
 
 ## Card updates
 
-public/catalog.json is the shared published dataset. On startup the browser fetches it; the bundled fallback is labelled if fetching fails.
+public/catalog.json (schema v3) is the shared published dataset. Older v2 clients must reject it because they cannot distinguish reward units from currency. On startup the browser fetches it; the bundled fallback is labelled if fetching fails.
 
 ```sh
 node scripts/check-issuer-sources.mjs
@@ -54,7 +54,7 @@ The issuer checker fetches known source URLs and saves hashes/statuses to var/is
 
 A manual GitHub Actions workflow named Review issuer source changes runs the same check and makes its report available as an artifact. No recurring schedule is installed.
 
-To add rules, check the issuer source, normalize earn/cap/merchant terms, add regression cases, validate and publish. Every card now has an issuer or product-directory reference, but a reference is not the same as completed calculations.
+To add rules, check the issuer source, normalize earn/cap/merchant terms, add regression cases, validate and publish. Every card has product evidence and a standard earn calculation; detailed scope is recorded on the card. See docs/reward-review-2026-11-30.md for the reviewed coverage and unresolved source conflicts. No source checker automatically approves changed rates.
 
 ## Optional live API
 

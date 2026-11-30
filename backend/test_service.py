@@ -39,7 +39,7 @@ class FeedbackTests(unittest.TestCase):
     def test_rule_request_refreshes_feed_and_persists_work(self):
         result=self.service.request_rules({"cards":["neo"],"country":"IN","merchant":"retail"},"peer")
         self.assertEqual(result["status"],"checked_current_feed")
-        self.assertEqual(result["catalog"]["schemaVersion"],2)
+        self.assertEqual(result["catalog"]["schemaVersion"],3)
         with self.service.connect() as db:self.assertEqual(db.execute("select count(*) from rule_requests").fetchone()[0],1)
     def test_unknown_card_rejected(self):
         with self.assertRaises(module.BadRequest):self.service.request_rules({"cards":["fake"],"country":"IN","merchant":"retail"},"peer")

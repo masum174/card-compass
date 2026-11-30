@@ -136,7 +136,7 @@ class Service:
             if len(raw)>5_000_000:
                 raise RuntimeError("Catalog exceeds size limit")
             catalog = json.loads(raw)
-            if not isinstance(catalog,dict) or catalog.get("schemaVersion")!=2:
+            if not isinstance(catalog,dict) or catalog.get("schemaVersion")!=3:
                 raise RuntimeError("Invalid shared catalog")
             # Browser performs the detailed schema/reference/URL validation too.
             return catalog

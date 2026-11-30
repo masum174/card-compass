@@ -1,7 +1,7 @@
 (function(root){
 function validateCatalog(data){
  const fail=message=>{throw Error('Invalid catalog: '+message);};
- if(!data||data.schemaVersion!==2||!Array.isArray(data.markets)||!data.markets.length)fail('unsupported schema');
+ if(!data||data.schemaVersion!==3||!Array.isArray(data.markets)||!data.markets.length)fail('unsupported schema');
  if(typeof data.version!=='string'||!/^\d{4}-\d{2}-\d{2}/.test(data.checkedAt||''))fail('version and check date required');
  if(!Array.isArray(data.wallet)||!data.wallet.length||data.wallet.length>100000||!Array.isArray(data.rules)||!data.sources)fail('missing records');
  const markets=new Map(),cards=new Map(),rules=new Set(),buckets=new Map();
@@ -16,6 +16,7 @@ function validateCatalog(data){
  if(!markets.has(data.country)||markets.get(data.country).currency!==data.currency)fail('default market mismatch');
  for(const card of data.wallet){
   if(!card||typeof card.id!=='string'||!/^[-a-z0-9]+$/.test(card.id)||cards.has(card.id)||typeof card.name!=='string'||!card.name.trim()||!['credit','debit'].includes(card.type)||!markets.has(card.country)||card.currency!==markets.get(card.country).currency)fail('duplicate or malformed card');
+  if(card.coverage&&(!/^\d{4}-\d{2}-\d{2}$/.test(card.coverage.checkedAt)||!Array.isArray(card.coverage.sources)||!card.coverage.sources.length||card.coverage.sources.some(x=>!https(x))||!Array.isArray(card.coverage.excludedMerchants)||card.coverage.excludedMerchants.some(x=>!markets.get(card.country).merchantIds.has(x))||typeof card.coverage.scope!=='string'))fail('invalid product review');
   if(card.listingSource&&!https(card.listingSource))fail('invalid listing source');cards.set(card.id,card);
  }
  for(const rule of data.rules){
@@ -27,7 +28,16 @@ function validateCatalog(data){
   if(rule.fallbackRate!==undefined&&rule.fallbackRate>rule.rate)fail('overflow rate exceeds main rate');
   if(rule.step!==undefined&&(!Number.isFinite(rule.step)||rule.step<=0))fail('invalid spend block');
   if(typeof rule.label!=='string'||typeof rule.note!=='string'||typeof rule.period!=='string'||!https(data.sources[rule.card]))fail('conditions and HTTPS source required');
-  if(rule.requires&&rule.requires!=='chase-eligible')fail('eligibility condition needs UI support');
+  if(rule.requires&&!['chase-eligible','idfc-salary','hpcl-coral','hpcl-super','rupay-variant'].includes(rule.requires))fail('eligibility condition needs UI support');
+  for(const key of ['weekendRate','plusRate','bonusRate','maxRate'])if(rule[key]!==undefined&&(!Number.isFinite(rule[key])||rule[key]<0||rule[key]>1))fail('invalid conditional rate');
+  for(const key of ['minAmount','roundDown','bonusCap','plusCap','amountRound'])if(rule[key]!==undefined&&(!Number.isFinite(rule[key])||rule[key]<0))fail('invalid calculation bound');
+  if(rule.maxRate!==undefined&&rule.maxRate<rule.rate)fail('invalid reward range');
+  if(rule.pointsOnly!==undefined&&typeof rule.pointsOnly!=='boolean')fail('invalid points-only flag');
+  if(rule.bonusRate!==undefined&&(typeof rule.bonusBucket!=='string'||!Number.isFinite(rule.bonusCap)))fail('bonus cap missing');
+  if(rule.monthlyTier&&(!Number.isFinite(rule.monthlyTier.threshold)||rule.monthlyTier.threshold<=0||!Number.isFinite(rule.monthlyTier.rate)||rule.monthlyTier.rate<rule.rate||rule.monthlyTier.rate>1))fail('invalid spend tier');
+  if(rule.waiverModel){const w=rule.waiverModel;if(!Number.isFinite(w.rate)||w.rate<0||w.rate>1||!Number.isFinite(w.min)||!Number.isFinite(w.max)||w.min<0||w.max<w.min||!Number.isFinite(w.cap)||w.cap<0||typeof w.bucket!=='string'||typeof w.period!=='string')fail('invalid fuel waiver');}
+  if(rule.limits!==undefined&&(!Array.isArray(rule.limits)||rule.limits.some(l=>typeof l.bucket!=='string'||!Number.isFinite(l.cap)||l.cap<0||typeof l.period!=='string')))fail('invalid aggregate cap');
+  if(rule.review?.sources&&(!Array.isArray(rule.review.sources)||rule.review.sources.some(x=>!https(x))))fail('invalid evidence source');
   if(rule.waiver&&rule.card!=='bpcl')fail('new waiver model needs engine support');
   if(!rule.review||rule.review.status!=='source-checked'||!/^\d{4}-\d{2}-\d{2}$/.test(rule.review.checkedAt||''))fail('rule review required');
   const key=rule.capBucket||rule.id,value=JSON.stringify([rule.card,rule.cap,rule.period]);

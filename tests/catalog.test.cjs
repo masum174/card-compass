@@ -12,3 +12,11 @@ test('card references must resolve',()=>{const c=copy();c.rules[0].card='missing
 test('market currency mismatch is rejected',()=>{const c=copy();c.wallet[0].currency='USD';assert.throws(()=>validateCatalog(c));});
 test('unknown market merchant is rejected',()=>{const c=copy();c.rules[0].merchants=['not-listed'];assert.throws(()=>validateCatalog(c));});
 test('inconsistent shared cap is rejected',()=>{const c=copy();const r=c.rules.find(x=>x.id==='in-hdfc-debit-retail');r.cap=751;assert.throws(()=>validateCatalog(c));});
+
+test('old clients cannot opt into a catalog whose reward units they would misprice',()=>{
+ const data=copy();data.schemaVersion=2;assert.throws(()=>validateCatalog(data),/unsupported schema/);
+});
+
+test('v3 bundle matches the published JSON and legacy fallback remains v2-safe',()=>{
+ const current=require('../public/catalog-v3.js'),legacy=require('../public/catalog.js');assert.deepEqual(current,catalog);assert.equal(legacy.schemaVersion,2);assert.ok(legacy.rules.every(r=>!r.pointsOnly&&!r.waiverModel&&!r.monthlyTier));
+});

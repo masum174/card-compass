@@ -17,3 +17,9 @@ test('issuer checker detects page hash changes',async()=>{
  const report=await checkSources(catalog,{fetchImpl:async()=>new Response('new content'),previous:{'https://bank.example/terms':{sha256:'old'}}});
  assert.equal(report.records[0].status,'page_changed');
 });
+test('issuer review includes product PDFs and additional evidence without duplicate requests',async()=>{
+ const {checkSources}=await import('../scripts/check-issuer-sources.mjs');
+ const catalog={wallet:[{id:'a',name:'A',coverage:{sources:['https://bank.example/card','https://bank.example/terms.pdf']}}],sources:{a:'https://bank.example/card'},rules:[{card:'a',review:{sources:['https://bank.example/terms.pdf','https://bank.example/revision.pdf']}}]};
+ const urls=[];const report=await checkSources(catalog,{fetchImpl:async url=>{urls.push(url);return new Response('policy');}});
+ assert.equal(urls.length,3);assert.equal(report.records.length,3);assert.ok(report.records.every(r=>r.cards.length===1));
+});

@@ -61,7 +61,7 @@ A global service also needs localized merchant mapping, dispute/report flows and
 - Obtain real device and native browser checks; phone-sized desktop tests are helpful but not a substitute.
 - Review archived/stale rules, missing reward paths and restricted reward valuations with pilot users.
 
-Live Supabase end-to-end tests are pending because no service URL, browser key or test users were supplied. Five-country starter coverage is implemented; exhaustive global coverage and a live issuer feed remain incomplete.
+Supabase is configured on the deployed site. Real isolated-browser persistence and cross-account RLS checks passed using synthetic users, which were removed without sending emails. Public email delivery still needs custom SMTP. Five-country starter coverage is implemented; exhaustive global coverage and a live issuer feed remain incomplete.
 
 ## Test coverage in this starter
 

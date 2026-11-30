@@ -5,9 +5,9 @@ import path from 'node:path';
 export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
  const urls=new Map(),missing=[];
  for(const card of catalog.wallet){
-  const url=catalog.sources[card.id]||card.listingSource;
-  if(!url){missing.push({id:card.id,name:card.name});continue;}
-  if(!urls.has(url))urls.set(url,[]);urls.get(url).push(card.id);
+  const evidence=[...new Set([catalog.sources[card.id]||card.listingSource,...(card.coverage?.sources||[]),...(catalog.rules||[]).filter(r=>r.card===card.id).flatMap(r=>r.review?.sources||[])].filter(Boolean))];
+  if(!evidence.length){missing.push({id:card.id,name:card.name});continue;}
+  for(const url of evidence){if(!urls.has(url))urls.set(url,[]);if(!urls.get(url).includes(card.id))urls.get(url).push(card.id);}
  }
  const records=[];
  const queue=[...urls];
@@ -16,7 +16,7 @@ export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
    const [url,cards]=queue.shift();
    try{
     if(!url.startsWith('https://'))throw Error('HTTPS source required');
-    const response=await fetchImpl(url,{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'CardCompass-SourceReview/0.6','Accept':'text/html,application/pdf'}});
+    const response=await fetchImpl(url,{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'CardCompass-SourceReview/0.7','Accept':'text/html,application/pdf'}});
     if(!response.ok){records.push({url,cards,status:'fetch_failed',httpStatus:response.status});continue;}
     const reader=response.body.getReader();let bytes=0;const chunks=[];let truncated=false;
     for(;;){const {done,value}=await reader.read();if(done)break;bytes+=value.length;if(bytes>2000000){truncated=true;await reader.cancel();break;}chunks.push(value);}

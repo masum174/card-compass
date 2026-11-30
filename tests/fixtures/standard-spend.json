@@ -1,0 +1,27 @@
+{
+  "description": "Independent expected earn for a domestic 1000-unit retail purchase on 2026-11-30, prior caps/spend zero. Values are cash equivalents unless units is true. Conditional salary eligibility is explicit.",
+  "cases": [
+    ["sbi-save",1.5], ["millennia",10], ["swiggy",10], ["coral-v",5], ["coral-r",5],
+    ["rubyx-a",5], ["rubyx-m",5], ["hpcl",20,true], ["bob",5], ["legend",5],
+    ["idfc",3.75], ["myzone",20,true], ["flipkart",10], ["neo",1], ["amazon",10],
+    ["one",20,true], ["hdfc-debit",5,false,"grocery"], ["icici-debit",5,true], ["idfc-debit",1.5],
+    ["scapia",10], ["ixigo",25,true], ["neu",10], ["bpcl",2.5], ["pinnacle",7.5],
+    ["us-wf-active",20], ["us-quicksilver",15], ["us-freedom",15],
+    ["gb-barclay-rewards",2.5], ["gb-amazon-barclay",2.5],
+    ["ca-simplycash",12.5], ["ca-simplycash-preferred",20],
+    ["sg-citi-cashbackplus",16], ["sg-sc-simplycash",15], ["sg-amex-true",15],
+    ["in-hdfc-infinia-metal-edition",9], ["in-hdfc-regalia-gold",5],
+    ["in-hdfc-diners-club-black-metal",9], ["in-hdfc-diners-club-privilege",4],
+    ["in-hdfc-tata-neu-infinity",15], ["in-hdfc-moneyback",2.5], ["in-hdfc-freedom",0.9],
+    ["in-hdfc-pixel-play",10], ["in-hdfc-pixel-go",10],
+    ["in-hdfc-bizblack-metal",9], ["in-hdfc-bizpower",3.75], ["in-hdfc-bizgrow",2],
+    ["in-axis-ace",15], ["in-axis-airtel",10], ["in-axis-atlas",20,true],
+    ["in-axis-magnus",60,true], ["in-axis-magnus-for-burgundy",60,true], ["in-axis-select",50,true],
+    ["in-axis-reserve",75,true], ["in-axis-horizon",20,true], ["in-axis-olympus",10,true],
+    ["in-axis-primus",10,true], ["in-axis-flipkart-super-elite",20,true], ["in-axis-spicejet-voyage",15,true],
+    ["in-sbi-simplyclick",2.5], ["in-sbi-prime",5], ["in-sbi-elite",5], ["in-sbi-aurum",10],
+    ["in-sbi-bpcl-octane",2.5], ["in-icici-debit-extra-coral",10,true],
+    ["in-icici-debit-extra-rubyx",15,true], ["in-icici-debit-extra-sapphiro",20,true],
+    ["in-icici-debit-extra-expressions",10,true], ["in-sbi-cashback",10], ["gb-chase-debit",20,false,"grocery"]
+  ]
+}
