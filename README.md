@@ -72,7 +72,11 @@ Set rulesApiUrl in public/config.js after hosting. When configured, comparing a 
 3. Add the Supabase project URL and publishable browser key to public/config.js.
 4. Redeploy and verify real sign-in, cross-device sync and user isolation.
 
-No Supabase project is currently configured. Simulated-provider checks passed; real-service checks remain required. Never put a service-role key, SMTP password, PAN, CVV or OTP into the frontend or repository.
+The deployed site uses the Card Compass Supabase project in Mumbai. The browser configuration contains only a public publishable key. Row-level policies restrict wallet access to its owner. Real-service checks passed for wallet persistence, two isolated browser sessions, cross-user read/write denial and anonymous access denial; synthetic accounts were removed without sending emails.
+
+Email login is a limited preview: Supabase’s built-in sender only delivers to organization team members. Configure custom SMTP before enabling public signup (https://supabase.com/docs/guides/auth/auth-smtp). Site and callback URLs are in supabase/config.toml. Guest selections are copied into a new account when it has no saved cloud wallet; an existing cloud wallet takes precedence. Changes save automatically; other devices load the latest wallet on sign-in, page reload or Reload cloud. Simultaneous changes use the last completed save.
+
+Never put a service-role key, SMTP password, PAN, CVV or OTP into the frontend or repository.
 
 ## Structure
 

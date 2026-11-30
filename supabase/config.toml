@@ -1,0 +1,4 @@
+project_id = "card-compass"
+[auth]
+site_url = "https://masum174.github.io/card-compass/"
+additional_redirect_urls = ["https://masum174.github.io/card-compass/", "http://localhost:4174/"]

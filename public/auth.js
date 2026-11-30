@@ -17,6 +17,7 @@
  async function useSession(session,force=false){
   const next=session?.user||null;
   if(!force&&next?.id===user?.id)return;
+  const guestState=!user&&next?app.getState():null;
   const request=++epoch;ready=false;pending=null;user=next;signedIn(!!user);
   app.setProfile(user?.id||'guest');el('account-email-label').textContent=user?.email||'';
   if(!user){lock(false);status('Signed out. Your guest wallet stays on this browser.');return;}
@@ -26,7 +27,10 @@
    if(request!==epoch)return;
    if(error)throw error;
    if(data)app.setProfile(user.id,data.settings);
-   ready=true;status(data?'Your saved wallet is ready.':'Choose your cards in My wallet. Changes will sync to your account.');
+   else if(guestState)app.setProfile(user.id,guestState);
+   ready=true;
+   if(!data){pending={userId:user.id,state:app.getState()};await flush();}
+   else status('Your saved wallet is ready.');
   }catch{if(request===epoch)status('Could not load your cloud wallet. Local copy shown; press Reload cloud before syncing.');}
   finally{if(request===epoch)lock(false);}
  }
@@ -44,7 +48,7 @@
  el('login-form').onsubmit=async e=>{
   e.preventDefault();const button=el('login-submit');button.disabled=true;status('Sending your sign-in link…');
   try{const {error}=await client.auth.signInWithOtp({email:el('login-email').value.trim(),options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true}});
-   status(error?'Could not send link. Check your email address or try again later.':'Check your inbox for a sign-in link, then open it on this device.');
+   status(error?'Could not send link. Email login currently supports project team members only; other addresses need the owner to configure an email sender.':'Check your inbox for a sign-in link, then open it on this device.');
   }catch{status('Could not send link. Check your connection and try again.');}finally{button.disabled=false;}
  };
  el('sign-out').onclick=async()=>{await flush();const {error}=await client.auth.signOut();if(error){status('Sign-out failed. Please retry.');return;}await useSession(null,true);};

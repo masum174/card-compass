@@ -4,6 +4,6 @@ window.CARD_COMPASS_CONFIG = {
   rulesApiUrl: '',
   feedbackApiUrl: '',
   feedbackMode: 'formsubmit',
-  supabaseUrl: '',
-  supabasePublishableKey: ''
+  supabaseUrl: 'https://zwixstmvrfkcniibwpvw.supabase.co',
+  supabasePublishableKey: "sb_publishable_AxOXeesJ3lL2Zef2bRuUiQ_FAw6DFIn"
 };
