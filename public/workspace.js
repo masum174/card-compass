@@ -17,5 +17,5 @@
  let prompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();prompt=e;el('install-app').classList.remove('hidden');});el('install-app').onclick=async()=>{if(prompt){await prompt.prompt();prompt=null;el('install-app').classList.add('hidden');}};
  if('serviceWorker' in navigator)navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(reg=>{const show=()=>{if(reg.waiting){el('update-app').classList.remove('hidden');el('update-app').onclick=()=>{reg.waiting.postMessage('ACTIVATE');};}};show();reg.addEventListener('updatefound',()=>reg.installing?.addEventListener('statechange',show));}).catch(()=>{el('connection-status').textContent+=' Offline installation unavailable on this browser.';});
  let reloading=false;navigator.serviceWorker?.addEventListener('controllerchange',()=>{if(!reloading){reloading=true;location.reload();}});
- dashboard();directory();roi();route('home');
+ dashboard();directory();roi();window.CompassWorkspaceReady=true;
 })();
