@@ -1,37 +1,114 @@
-# Next-phase implementation acceptance report
+# Workbook import and issuer research acceptance — 0.10.0
 
-Generated 2026-12-05. This is a partial implementation of the requested phase, not comprehensive Indian coverage. Existing international markets and stable wallet IDs are preserved.
+Generated 2026-12-05. **Import complete; comprehensive issuer/variant/benefit verification remains partial.** Counts measure directory records, not confirmed distinct issued cards. The original workbook is unchanged.
 
 ## Implemented
 
-Three source-reviewed exact products (HSBC Live+ Visa Infinite and two Amex cards), 10 conditional benefit records, filter/search/sort/period usage controls, card profiles exposing all stored rules/evidence, larger merchant directory with explicit unknown mappings, and offer validation/expiry/capped-discount processing connected to the comparison engine. No production merchant offer has been verified, so the active offer count is zero.
+All 1320 workbook entries are preserved with row IDs, sheet/row provenance and SHA-256. The Indian directory supports issuer/provider, group, research status, My Cards, text/network/row-ID search, sorting, pagination, wallet add/remove and individual profiles. All entries can be saved; unverified identities cannot generate invented rewards or UPI support. Existing wallet IDs and the 11 international records remain intact. Wallet search is paginated; the engine still checks every applicable entry, with expandable unresolved checks.
 
-Source monitoring runs weekly with restored history cache, dated reports and draft source-change candidates. Cache retention is not permanent; reports are retained as workflow artifacts for 90 days. Normalized HTML/numeric hashes help triage changes; PDF hashes and ambiguous changes still require manual review. No rates are automatically extracted/approved.
+This release researched 36 products and adds 74 sourced benefit records. Sources, effective dates, exclusions, conditional spend requirements and unknown network/edition eligibility remain visible. Shared golf round/lesson usage uses one counter. Discontinued Legend lounge access is explicitly zero entitlement. Dated insurance expiry is enforced in the explorer. Standard Chartered Smart statement-cycle caps, Amex Gold point units and RBL World Safari domestic points are implemented; unsupported/historical routes remain explained, not zero-valued.
 
-CI now installs a pinned Playwright runner and Chromium, checks desktop/Android-sized/iPhone-sized layouts plus offline, local profile isolation, wallet persistence and benefits rendering, and uploads portable artifacts before Pages publication. Real auth/RLS testing remains a separate uncompleted integration check.
+Weekly source monitoring now includes benefit PDFs. Changes remain manual-review candidates, never automatic financial-rule approval. Cache history and 90-day workflow artifacts are not permanent storage.
 
-## Indian card counts by issuer
+## Workbook inventory
 
-| Issuer | Records |
+| Group | Entries |
 |---|---:|
-| AU Small Finance Bank | 1 |
-| American Express | 2 |
-| Axis | 15 |
-| BOBCARD | 1 |
-| Federal Bank | 1 |
-| HDFC | 16 |
+| credit | 1108 |
+| debit | 173 |
+| other | 39 |
+
+78 issuer/provider labels and 640 issuer/product families as supplied. Exact network and virtual/UPI combinations are not certified. {"issuer-research-pending":589,"partial-product-evidence":51}. Full family-level queue: [india-research-inventory.json](india-research-inventory.json).
+
+## Indian catalog entries by issuer/provider label
+
+| Group | Entries |
+|---|---:|
+| AU Small Finance Bank | 31 |
+| Airtel Payments Bank | 2 |
+| American Express | 16 |
+| Axis Bank | 133 |
+| BOBCARD | 49 |
+| BPCL | 1 |
+| Bandhan Bank | 11 |
+| Bank of Baroda | 10 |
+| Bank of India | 11 |
+| Bank of Maharashtra | 16 |
+| Barclays Bank India | 1 |
+| BookMyForex (YES Bank / RBL) | 1 |
+| CSB Bank | 5 |
+| Canara Bank | 18 |
+| Central Bank of India | 25 |
+| Citibank India (Axis Migrated) | 1 |
+| City Union Bank | 8 |
+| Cosmos Co-operative Bank | 5 |
+| DBS Bank India | 2 |
+| Deutsche Bank India | 1 |
+| Dhanlaxmi Bank | 1 |
+| ESAF Small Finance Bank | 1 |
+| EbixCash | 1 |
+| Edenred India | 1 |
+| EnKash | 1 |
+| Equitas Small Finance Bank | 8 |
+| Federal Bank | 27 |
+| Fino Payments Bank | 1 |
+| HDFC Bank | 169 |
+| HPCL | 1 |
 | HSBC | 1 |
-| ICICI | 11 |
-| IDFC FIRST | 2 |
-| IndusInd | 2 |
-| OneCard (issuer unspecified) | 1 |
-| SBI | 8 |
+| HSBC India | 19 |
+| Happay (CRED) | 1 |
+| ICICI Bank | 135 |
+| IDBI Bank | 13 |
+| IDFC FIRST Bank | 50 |
+| India Post Payments Bank (IPPB) | 1 |
+| Indian Bank | 11 |
+| Indian Overseas Bank (IOB) | 17 |
+| IndianOil (IOCL) | 1 |
+| IndusInd Bank | 63 |
+| Jammu & Kashmir Bank | 2 |
+| Jana Small Finance Bank | 1 |
+| Janata Sahakari Bank | 2 |
+| Jio Payments Bank | 1 |
+| Karnataka Bank | 10 |
+| Karur Vysya Bank | 2 |
+| Karur Vysya Bank (KVB) | 10 |
+| Kotak Mahindra Bank | 73 |
+| Niyo (SBM Bank India) | 1 |
+| Niyo / Fintech Partner Cards | 2 |
+| OneCard | 3 |
+| Paytm Payments Bank | 2 |
+| Pine Labs (Qwikcilver) | 1 |
+| Pine Labs / LivQuik | 1 |
+| Pluxee (formerly Sodexo) | 1 |
+| Punjab & Sind Bank | 10 |
+| Punjab National Bank (PNB) | 25 |
+| RBL Bank | 42 |
+| RazorpayX | 1 |
+| Reliance BP Mobility (Jio-bp) | 1 |
+| SBI | 16 |
+| SBI Card | 162 |
+| SVC Co-operative Bank | 5 |
+| Saraswat Bank | 4 |
+| Saraswat Co-operative Bank | 1 |
+| South Indian Bank | 10 |
+| Standard Chartered | 22 |
+| Suryoday Small Finance Bank | 1 |
+| TJSB Sahakari Bank | 3 |
+| Tamilnad Mercantile Bank (TMB) | 6 |
+| Thomas Cook India | 2 |
+| UCO Bank | 14 |
+| Ujjivan Small Finance Bank | 2 |
+| Union Bank of India | 15 |
+| Unity Small Finance Bank | 3 |
+| Utkarsh Small Finance Bank | 1 |
+| YES Bank | 34 |
+| Zeta (RBL / IDFC) | 1 |
 
-Total India: 61. All markets: 72.
+India: 1363; all markets: 1374. 64 Indian products have calculation rules; 1273 imported identities still lack independent issuer research. Names/issuer labels are not a count of licensed financial institutions. Alias links do not certify workbook status/editions.
 
-## Indian merchant counts
+## Indian merchants
 
-| Category | Records |
+| Group | Entries |
 |---|---:|
 | amazon | 1 |
 | bookmyshow | 1 |
@@ -62,47 +139,61 @@ Total India: 61. All markets: 72.
 | utility-telecom | 1 |
 | zomato | 1 |
 
-Total: 99. Brand-category suggestions are not verified MCCs or merchant offers. Travel/entertainment/jewellery/healthcare mappings without evidence require explicit category selection.
+99 entries. Merchant category suggestions are not confirmed MCCs or checkout discounts.
 
 ## Benefits and offers
 
-| Verified conditional benefit type | Records |
+| Group | Entries |
 |---|---:|
 | Complimentary memberships | 1 |
-| Domestic airport lounges | 2 |
-| Forex | 1 |
-| Gift vouchers | 1 |
-| International airport lounges | 1 |
-| Milestones | 3 |
-| Welcome and renewal benefits | 1 |
+| Concierge | 3 |
+| Dining | 1 |
+| Domestic airport lounges | 30 |
+| Forex | 7 |
+| Fuel | 1 |
+| Gift vouchers | 2 |
+| Golf coaching | 1 |
+| Golf games | 1 |
+| Groceries | 1 |
+| Insurance | 3 |
+| International airport lounges | 14 |
+| Milestones | 8 |
+| Movies and entertainment | 1 |
+| Shopping | 2 |
+| Welcome and renewal benefits | 7 |
 
-Active verified offers: 0. Issuer-defined annual resets are not assumed to be calendar years. Guest/add-on access remains unknown unless specified.
+83 conditional benefit records, plus 1 discontinued entitlement; 84 reviewed records total. Multiple benefit records can belong to one product. Product-level research is not exact-variant eligibility. Verified active promotional offers: 0; ongoing benefits are not silently relabelled as active bank offers.
 
-## Conflicting and unverified inventory
+## Conflicts and missing evidence
 
-- hsbc-cap: Current Visa Infinite page: INR 1,200 cap; older generic HSBC cashback article: INR 1,000. New variant only is modelled.
-- pinnacle-golf: Product page lists March 2025 allowances; golf programme has a March 2026 revision. No current golf allowance published by this release.
-- ixigo-online-rate: Prior review: AU online notice and co-brand benefits disagree (10 versus 5 points per INR 200); a point range is retained.
-- bizpower-redemption: Prior review: product statement-redemption table and redemption form disagree (INR 0.15 versus INR 0.20); lower product-table value retained.
-- bizgrow-redemption: Prior review: product statement-redemption table and redemption form disagree (INR 0.20 versus INR 0.25); lower product-table value retained.
-- Full product metadata remains incomplete for 58 pre-existing Indian records. See coverage-report.json for exact IDs and missing fields.
-- Existing ixigo online rate and HDFC redemption-value conflicts remain documented in reward-review-2026-11-30.md.
+- **hsbc-cap**: Current Visa Infinite page: INR 1,200 cap; older generic HSBC cashback article: INR 1,000. New variant only is modelled.
+- **pinnacle-golf**: Product page lists March 2025 allowances; golf programme has a March 2026 revision. No current golf allowance published by this release.
+- **ixigo-online-rate**: Prior review: AU online notice and co-brand benefits disagree (10 versus 5 points per INR 200); a point range is retained.
+- **bizpower-redemption**: Prior review: product statement-redemption table and redemption form disagree (INR 0.15 versus INR 0.20); lower product-table value retained.
+- **bizgrow-redemption**: Prior review: product statement-redemption table and redemption form disagree (INR 0.20 versus INR 0.25); lower product-table value retained.
+- **yes-reserv-forex**: Older marketing lists 1.75%; current KFS increases Reserv forex markup to 2% from 15 June 2026. Current KFS used.
+- **yes-marquee-guest-reset**: Guest lounge document lists domestic quota per quarter; September 2026 KFS states two domestic guest visits per calendar year. No guest entitlement published.
+- **hdfc-millennia-debit-lounge**: Eligibility subpage still says INR 5,000, while dated January 2026 terms and current main page require INR 10,000 plus voucher. Current dated rule used.
+- **rbl-overseas-travel-points**: Marketing says no points overseas; detailed terms allow travel-category international points. No overseas points model published; verify applicable terms.
+- **sc-smart-reset**: Smart marketing uses monthly caps, but dated FAQ specifies statement cycle from 25 August 2024; model uses FAQ.
+- **idfc-wealth-railway**: Issuer lounge overview says 4 railway visits per quarter; product FAQ says 4 annually. No numeric railway entitlement published.
+- **sc-ultimate-network**: Workbook claims Visa; current product page states Mastercard. Workbook variant retained as unverified; no network-specific calculations inherited.
+- **workbook-virtual-upi**: Workbook systematically labels Visa/Mastercard/Amex virtual editions as UPI enabled without evidence. These are imported assertions, not verified RuPay credit-card UPI eligibility.
 
-## Pending / partial
+The family inventory lists every unresearched family. Fees, eligibility, network, availability, legacy status and unlisted benefits remain unknown unless separately sourced in a profile. Imported segment and status fields are explicitly workbook claims.
 
-Complete issuer/family/network/legacy/discontinued inventory; all other benefit types and participating venue directories; comprehensive offer acquisition and checkout confirmation UI; custom cards, shared-limit deduplication and upgrade history; a server-authorized admin portal and approval/rollback workflow. The offer processor is tested with synthetic fixtures only and never publishes those fixtures as live offers.
+## Tests and reliability
 
-## Security limitations
+83 Node tests pass locally, including all 1374 products across every supported merchant/payment route, source-row reconciliation, rule boundaries/effective dates, offer expiry, imported UPI claims, benefit expiry and shared quotas. Backend: 9 tests. Browser checks cover 1440/390/375 widths, offline directory/calculation, search beyond the first page, old-wallet migration, imported selection persistence, shared golf persistence, local profile isolation and no horizontal overflow. See the GitHub Pages workflow for the release commit's actual CI outcome and portable screenshots.
 
-- Public email delivery still requires custom SMTP.
-- No new live Supabase RLS test executed in this release; local profile isolation tested separately.
-- No server-authorized admin publishing interface yet.
-- Usage and qualification are user-recorded, not bank-connected.
-- No automatic personalized offer discovery.
-- Old issuer rules retain their prior review dates; they were not all re-verified.
+## Security limitations and remaining work
 
-## Validation
+- All workbook rows are imported; exact product existence, network/edition and status are not verified for most entries.
+- 36 products were researched in this release; this does not mean every benefit of those products was verified.
+- Product-level benefit evidence is not proof that a workbook network/edition exists or qualifies.
+- Import timestamps are not verification dates. Existing rules retain earlier review dates.
+- Public email delivery still requires SMTP configuration.
+- Browser tests cover local profile isolation, not live Supabase RLS or real Android/iOS hardware.
+- No bank-linked usage, permanent source-history database or server-authorized admin publishing portal.
 
-See GitHub Publish workflow for actual unit/backend/browser results for the deployed commit; browser assertions include offline calculations and separate local profile state, not real Android/iOS hardware certification. Artifact paths are relative or environment-configured.
-
-Release validation on 5 December 2026: [GitHub Actions run 47510203190](https://github.com/masum174/card-compass/actions/runs/47510203190) passed 72 Node tests, 9 backend tests and Chromium checks at widths 1440, 390 and 375, then deployed GitHub Pages successfully. Browser coverage includes offline reload/calculation, merchant routing, benefit rendering, wallet persistence and local profile isolation. This is not a live Supabase RLS test or real-device certification.
+Remaining: verify all imported product identities and benefits with issuer evidence; reconcile all networks/editions and obsolete products; populate the remaining benefit types and venue directories; complete verified merchant-offer acquisition/checkout confirmation; custom cards/shared limits/upgrades; restricted admin publishing, permanent source history and rollback. No full card numbers, CVVs, PINs or OTPs are collected by these features.

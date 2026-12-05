@@ -1,21 +1,191 @@
 {
   "generatedAt": "2026-12-05",
-  "catalogVersion": "2026-12-05.1",
-  "indianCards": 61,
-  "allCards": 72,
-  "cardsByIssuer": {
-    "AU Small Finance Bank": 1,
-    "American Express": 2,
-    "Axis": 15,
-    "BOBCARD": 1,
-    "Federal Bank": 1,
-    "HDFC": 16,
-    "HSBC": 1,
-    "ICICI": 11,
-    "IDFC FIRST": 2,
-    "IndusInd": 2,
-    "OneCard (issuer unspecified)": 1,
-    "SBI": 8
+  "catalogVersion": "2026-12-05.2",
+  "workbook": {
+    "sourceFile": "India_Credit_And_Debit_Cards_Master_Directory_Complete.xlsx",
+    "sha256": "135320781ad8305d775c95fc7238c52c190dbf923f311b717520f3ebe56860f3",
+    "rows": 1320,
+    "byType": {
+      "credit": 1108,
+      "debit": 173,
+      "other": 39
+    },
+    "issuerProviderLabels": 78,
+    "productFamilies": 640,
+    "rowsByIssuer": {
+      "AU Small Finance Bank": 31,
+      "Airtel Payments Bank": 2,
+      "American Express": 16,
+      "Axis Bank": 121,
+      "BOBCARD": 48,
+      "BPCL": 1,
+      "Bandhan Bank": 11,
+      "Bank of Baroda": 10,
+      "Bank of India": 11,
+      "Bank of Maharashtra": 16,
+      "Barclays Bank India": 1,
+      "BookMyForex (YES Bank / RBL)": 1,
+      "CSB Bank": 5,
+      "Canara Bank": 18,
+      "Central Bank of India": 25,
+      "Citibank India (Axis Migrated)": 1,
+      "City Union Bank": 8,
+      "Cosmos Co-operative Bank": 5,
+      "DBS Bank India": 2,
+      "Deutsche Bank India": 1,
+      "Dhanlaxmi Bank": 1,
+      "ESAF Small Finance Bank": 1,
+      "EbixCash": 1,
+      "Edenred India": 1,
+      "EnKash": 1,
+      "Equitas Small Finance Bank": 8,
+      "Federal Bank": 26,
+      "Fino Payments Bank": 1,
+      "HDFC Bank": 156,
+      "HPCL": 1,
+      "HSBC India": 19,
+      "Happay (CRED)": 1,
+      "ICICI Bank": 128,
+      "IDBI Bank": 13,
+      "IDFC FIRST Bank": 49,
+      "India Post Payments Bank (IPPB)": 1,
+      "Indian Bank": 11,
+      "Indian Overseas Bank (IOB)": 17,
+      "IndianOil (IOCL)": 1,
+      "IndusInd Bank": 61,
+      "Jammu & Kashmir Bank": 2,
+      "Jana Small Finance Bank": 1,
+      "Janata Sahakari Bank": 2,
+      "Jio Payments Bank": 1,
+      "Karnataka Bank": 10,
+      "Karur Vysya Bank": 2,
+      "Karur Vysya Bank (KVB)": 10,
+      "Kotak Mahindra Bank": 73,
+      "Niyo (SBM Bank India)": 1,
+      "Niyo / Fintech Partner Cards": 2,
+      "OneCard": 2,
+      "Paytm Payments Bank": 2,
+      "Pine Labs (Qwikcilver)": 1,
+      "Pine Labs / LivQuik": 1,
+      "Pluxee (formerly Sodexo)": 1,
+      "Punjab & Sind Bank": 10,
+      "Punjab National Bank (PNB)": 25,
+      "RBL Bank": 42,
+      "RazorpayX": 1,
+      "Reliance BP Mobility (Jio-bp)": 1,
+      "SBI": 16,
+      "SBI Card": 158,
+      "SVC Co-operative Bank": 5,
+      "Saraswat Bank": 4,
+      "Saraswat Co-operative Bank": 1,
+      "South Indian Bank": 10,
+      "Standard Chartered": 22,
+      "Suryoday Small Finance Bank": 1,
+      "TJSB Sahakari Bank": 3,
+      "Tamilnad Mercantile Bank (TMB)": 6,
+      "Thomas Cook India": 2,
+      "UCO Bank": 14,
+      "Ujjivan Small Finance Bank": 2,
+      "Union Bank of India": 15,
+      "Unity Small Finance Bank": 3,
+      "Utkarsh Small Finance Bank": 1,
+      "YES Bank": 34,
+      "Zeta (RBL / IDFC)": 1
+    },
+    "familiesByResearchStatus": {
+      "issuer-research-pending": 589,
+      "partial-product-evidence": 51
+    }
+  },
+  "catalog": {
+    "allEntries": 1374,
+    "indianEntries": 1363,
+    "internationalEntries": 11,
+    "indianEntriesByIssuerLabel": {
+      "AU Small Finance Bank": 31,
+      "Airtel Payments Bank": 2,
+      "American Express": 16,
+      "Axis Bank": 133,
+      "BOBCARD": 49,
+      "BPCL": 1,
+      "Bandhan Bank": 11,
+      "Bank of Baroda": 10,
+      "Bank of India": 11,
+      "Bank of Maharashtra": 16,
+      "Barclays Bank India": 1,
+      "BookMyForex (YES Bank / RBL)": 1,
+      "CSB Bank": 5,
+      "Canara Bank": 18,
+      "Central Bank of India": 25,
+      "Citibank India (Axis Migrated)": 1,
+      "City Union Bank": 8,
+      "Cosmos Co-operative Bank": 5,
+      "DBS Bank India": 2,
+      "Deutsche Bank India": 1,
+      "Dhanlaxmi Bank": 1,
+      "ESAF Small Finance Bank": 1,
+      "EbixCash": 1,
+      "Edenred India": 1,
+      "EnKash": 1,
+      "Equitas Small Finance Bank": 8,
+      "Federal Bank": 27,
+      "Fino Payments Bank": 1,
+      "HDFC Bank": 169,
+      "HPCL": 1,
+      "HSBC": 1,
+      "HSBC India": 19,
+      "Happay (CRED)": 1,
+      "ICICI Bank": 135,
+      "IDBI Bank": 13,
+      "IDFC FIRST Bank": 50,
+      "India Post Payments Bank (IPPB)": 1,
+      "Indian Bank": 11,
+      "Indian Overseas Bank (IOB)": 17,
+      "IndianOil (IOCL)": 1,
+      "IndusInd Bank": 63,
+      "Jammu & Kashmir Bank": 2,
+      "Jana Small Finance Bank": 1,
+      "Janata Sahakari Bank": 2,
+      "Jio Payments Bank": 1,
+      "Karnataka Bank": 10,
+      "Karur Vysya Bank": 2,
+      "Karur Vysya Bank (KVB)": 10,
+      "Kotak Mahindra Bank": 73,
+      "Niyo (SBM Bank India)": 1,
+      "Niyo / Fintech Partner Cards": 2,
+      "OneCard": 3,
+      "Paytm Payments Bank": 2,
+      "Pine Labs (Qwikcilver)": 1,
+      "Pine Labs / LivQuik": 1,
+      "Pluxee (formerly Sodexo)": 1,
+      "Punjab & Sind Bank": 10,
+      "Punjab National Bank (PNB)": 25,
+      "RBL Bank": 42,
+      "RazorpayX": 1,
+      "Reliance BP Mobility (Jio-bp)": 1,
+      "SBI": 16,
+      "SBI Card": 162,
+      "SVC Co-operative Bank": 5,
+      "Saraswat Bank": 4,
+      "Saraswat Co-operative Bank": 1,
+      "South Indian Bank": 10,
+      "Standard Chartered": 22,
+      "Suryoday Small Finance Bank": 1,
+      "TJSB Sahakari Bank": 3,
+      "Tamilnad Mercantile Bank (TMB)": 6,
+      "Thomas Cook India": 2,
+      "UCO Bank": 14,
+      "Ujjivan Small Finance Bank": 2,
+      "Union Bank of India": 15,
+      "Unity Small Finance Bank": 3,
+      "Utkarsh Small Finance Bank": 1,
+      "YES Bank": 34,
+      "Zeta (RBL / IDFC)": 1
+    },
+    "implementedRuleProducts": 75,
+    "indianRuleProducts": 64,
+    "unverifiedImportedIdentities": 1273,
+    "productsResearchedThisRelease": 36
   },
   "merchantsByCategory": {
     "amazon": 1,
@@ -48,16 +218,27 @@
     "zomato": 1
   },
   "indianMerchants": 99,
-  "benefitsByType": {
+  "reviewedBenefitRecords": 84,
+  "conditionalBenefits": 83,
+  "discontinuedBenefits": 1,
+  "conditionalBenefitsByType": {
     "Complimentary memberships": 1,
-    "Domestic airport lounges": 2,
-    "Forex": 1,
-    "Gift vouchers": 1,
-    "International airport lounges": 1,
-    "Milestones": 3,
-    "Welcome and renewal benefits": 1
+    "Concierge": 3,
+    "Dining": 1,
+    "Domestic airport lounges": 30,
+    "Forex": 7,
+    "Fuel": 1,
+    "Gift vouchers": 2,
+    "Golf coaching": 1,
+    "Golf games": 1,
+    "Groceries": 1,
+    "Insurance": 3,
+    "International airport lounges": 14,
+    "Milestones": 8,
+    "Movies and entertainment": 1,
+    "Shopping": 2,
+    "Welcome and renewal benefits": 7
   },
-  "verifiedConditionalBenefits": 10,
   "verifiedActiveOffers": 0,
   "conflicts": [
     {
@@ -126,613 +307,105 @@
         "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/forms-centre/credit-cards/Rewards%20Redemption%20Form.pdf",
         "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
       ]
+    },
+    {
+      "id": "yes-reserv-forex",
+      "cards": [
+        "in-directory-cc-0549"
+      ],
+      "detail": "Older marketing lists 1.75%; current KFS increases Reserv forex markup to 2% from 15 June 2026. Current KFS used.",
+      "sources": [
+        "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
+        "https://www.yes.bank.in/personal-banking/yes-individual/cards/credit-cards"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "yes-marquee-guest-reset",
+      "cards": [
+        "in-directory-cc-0547"
+      ],
+      "detail": "Guest lounge document lists domestic quota per quarter; September 2026 KFS states two domestic guest visits per calendar year. No guest entitlement published.",
+      "sources": [
+        "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT07A77C257C7A4BDD85DB97E51D2B5B8F/native/yesbank_key_fact_statement.pdf",
+        "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT23CDBE6F27E4444AA0A336DDB2885343/native/ybl_yes_bank_domestic_lounge_access.pdf%3Fdownload%3Dfalse"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "hdfc-millennia-debit-lounge",
+      "cards": [
+        "in-directory-dc-0015"
+      ],
+      "detail": "Eligibility subpage still says INR 5,000, while dated January 2026 terms and current main page require INR 10,000 plus voucher. Current dated rule used.",
+      "sources": [
+        "https://www.hdfc.bank.in/debit-cards/millennia-debit-card",
+        "https://www.hdfc.bank.in/debit-cards/millennia-debit-card/eligibility"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "rbl-overseas-travel-points",
+      "cards": [
+        "in-directory-cc-0563"
+      ],
+      "detail": "Marketing says no points overseas; detailed terms allow travel-category international points. No overseas points model published; verify applicable terms.",
+      "sources": [
+        "https://www.rbl.bank.in/personal-banking/cards/credit-cards/world-safari-credit-card",
+        "https://webassets.rbl.bank.in/document/pdfs/terms-world-safari-card.pdf"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "sc-smart-reset",
+      "cards": [
+        "in-directory-cc-0827"
+      ],
+      "detail": "Smart marketing uses monthly caps, but dated FAQ specifies statement cycle from 25 August 2024; model uses FAQ.",
+      "sources": [
+        "https://www.sc.bank.in/credit-cards/smart-card-faqs/",
+        "https://www.sc.bank.in/credit-cards/smart-credit-card/"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "idfc-wealth-railway",
+      "cards": [
+        "in-directory-cc-0429"
+      ],
+      "detail": "Issuer lounge overview says 4 railway visits per quarter; product FAQ says 4 annually. No numeric railway entitlement published.",
+      "sources": [
+        "https://www.idfcfirst.bank.in/credit-card/wealth",
+        "https://www.idfcfirst.bank.in/credit-card/benefits/lounge-access"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "sc-ultimate-network",
+      "cards": [
+        "in-directory-cc-0605"
+      ],
+      "detail": "Workbook claims Visa; current product page states Mastercard. Workbook variant retained as unverified; no network-specific calculations inherited.",
+      "sources": [
+        "https://www.sc.bank.in/credit-cards/ultimate-card/"
+      ],
+      "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "workbook-virtual-upi",
+      "cards": [],
+      "detail": "Workbook systematically labels Visa/Mastercard/Amex virtual editions as UPI enabled without evidence. These are imported assertions, not verified RuPay credit-card UPI eligibility.",
+      "sources": [],
+      "verifiedAt": "2026-12-05"
     }
   ],
-  "unverifiedProfiles": [
-    {
-      "id": "sbi-save",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "millennia",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "swiggy",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "coral-v",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "coral-r",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "rubyx-a",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "rubyx-m",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "hpcl",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "bob",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "legend",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "idfc",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "myzone",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "flipkart",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "neo",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "amazon",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "one",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "hdfc-debit",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "icici-debit",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "idfc-debit",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "scapia",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "ixigo",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "neu",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "bpcl",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "pinnacle",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-infinia-metal-edition",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-regalia-gold",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-diners-club-black-metal",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-diners-club-privilege",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-tata-neu-infinity",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-moneyback",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-freedom",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-pixel-play",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-pixel-go",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-bizblack-metal",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-bizpower",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-hdfc-bizgrow",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-ace",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-airtel",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-atlas",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-magnus",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-magnus-for-burgundy",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-select",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-reserve",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-horizon",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-olympus",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-primus",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-flipkart-super-elite",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-axis-spicejet-voyage",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-simplyclick",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-prime",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-elite",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-aurum",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-bpcl-octane",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-icici-debit-extra-coral",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-icici-debit-extra-rubyx",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-icici-debit-extra-sapphiro",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-icici-debit-extra-expressions",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    },
-    {
-      "id": "in-sbi-cashback",
-      "missing": [
-        "network",
-        "availability",
-        "fees",
-        "verifiedAt",
-        "effectiveFrom"
-      ]
-    }
-  ],
-  "unimplementedBenefitTypes": [
-    "Railway lounges",
-    "Golf games",
-    "Golf coaching",
-    "Movies and entertainment",
-    "Dining",
-    "Groceries",
-    "Shopping",
-    "Fuel",
-    "Flights",
-    "Hotels",
-    "RuPay UPI",
-    "Insurance",
-    "Airport transfers",
-    "Concierge",
-    "Roadside assistance"
-  ],
-  "securityLimitations": [
-    "Public email delivery still requires custom SMTP.",
-    "No new live Supabase RLS test executed in this release; local profile isolation tested separately.",
-    "No server-authorized admin publishing interface yet.",
-    "Usage and qualification are user-recorded, not bank-connected.",
-    "No automatic personalized offer discovery.",
-    "Old issuer rules retain their prior review dates; they were not all re-verified."
+  "limitations": [
+    "All workbook rows are imported; exact product existence, network/edition and status are not verified for most entries.",
+    "36 products were researched in this release; this does not mean every benefit of those products was verified.",
+    "Product-level benefit evidence is not proof that a workbook network/edition exists or qualifies.",
+    "Import timestamps are not verification dates. Existing rules retain earlier review dates.",
+    "Public email delivery still requires SMTP configuration.",
+    "Browser tests cover local profile isolation, not live Supabase RLS or real Android/iOS hardware.",
+    "No bank-linked usage, permanent source-history database or server-authorized admin publishing portal."
   ]
 }

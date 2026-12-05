@@ -5,7 +5,7 @@ import path from 'node:path';
 export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
  const urls=new Map(),missing=[];
  for(const card of catalog.wallet){
-  const evidence=[...new Set([catalog.sources[card.id]||card.listingSource,...(card.coverage?.sources||[]),...(catalog.rules||[]).filter(r=>r.card===card.id).flatMap(r=>r.review?.sources||[])].filter(Boolean))];
+  const evidence=[...new Set([catalog.sources[card.id]||card.listingSource,...(card.coverage?.sources||[]),...(card.issuerEvidence||[]),...(catalog.benefitSources?.[card.id]||[]),...(catalog.rules||[]).filter(r=>r.card===card.id).flatMap(r=>r.review?.sources||[])].filter(Boolean))];
   if(!evidence.length){missing.push({id:card.id,name:card.name});continue;}
   for(const url of evidence){if(!urls.has(url))urls.set(url,[]);if(!urls.get(url).includes(card.id))urls.get(url).push(card.id);}
  }
@@ -41,6 +41,8 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const catalog=JSON.parse(await readFile(new URL('../public/catalog.json',import.meta.url),'utf8'));
  const dir=path.join(root,'var/issuer-checks');await mkdir(dir,{recursive:true});
  let previous={};try{const prior=JSON.parse(await readFile(path.join(dir,'latest.json'),'utf8'));previous=Object.fromEntries(prior.records.filter(r=>r.sha256).map(r=>[r.url,r]));}catch{}
+ const intelligence=JSON.parse(await readFile(new URL('../public/intelligence.json',import.meta.url),'utf8'));
+ catalog.benefitSources=Object.fromEntries(catalog.wallet.map(card=>[card.id,[...new Set(intelligence.benefits.filter(b=>b.card===card.id).flatMap(b=>b.sources))]]));
  const report=await checkSources(catalog,{previous});
  await writeFile(path.join(dir,'history-'+report.checkedAt.replace(/[:.]/g,'-')+'.json'),JSON.stringify(report,null,2)+'\n');
  const candidates=report.records.filter(r=>r.reviewRequired).map(r=>({url:r.url,cards:r.cards,sha256:r.sha256,numericSignals:r.numericSignals,status:'manual-verification-required',proposedRuleChanges:[]}));

@@ -1,3 +1,11 @@
+## 0.10.0 workbook import
+
+Open **More → Indian card directory** to search all 1,320 supplied workbook rows. Imported names, networks, editions and statuses remain unverified assertions unless separately sourced. They are selectable without inventing reward calculations. The workbook is not a verified count of issued Indian products.
+
+The release adds research for 36 products, 74 sourced benefit records, shared golf usage and offline directory support. [Acceptance and limitations](docs/NEXT-PHASE-ACCEPTANCE.md) · [all 640 family research records](docs/india-research-inventory.json).
+
+Reproduce the import with `scripts/extract-india-directory.py INPUT.xlsx data/imports/india-master-directory.json` (Python/openpyxl), then run `node scripts/import-india-directory.mjs`, `node scripts/research-india-benefits.mjs`, `node scripts/publish-catalog.mjs public/catalog.json`, and `node scripts/report-coverage.mjs`. The extraction treats cells as data and never executes workbook content. Review source changes before publishing; this is not automatic financial verification. The original XLSX is unchanged.
+
 # Card Compass
 
 Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.

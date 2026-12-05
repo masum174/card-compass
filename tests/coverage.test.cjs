@@ -1,20 +1,21 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),c=require('../public/engine.js');
 const fixtures=require('./fixtures/standard-spend.json');
-const only=id=>({disabled:c.wallet.filter(x=>x.id!==id).map(x=>x.id)});
+const disabledById=new Map();
+const only=id=>{if(!disabledById.has(id))disabledById.set(id,c.wallet.filter(x=>x.id!==id).map(x=>x.id));return {disabled:disabledById.get(id)};};
 const purchase=(id,extra={})=>({country:c.wallet.find(x=>x.id===id).country,amount:1000,merchant:'retail',method:'pos',date:'2026-11-30',...extra});
 const calculate=(id,extra={},state={})=>c.compare(purchase(id,extra),{...only(id),...state});
-test('independent standard-spend fixtures cover every listed product exactly once',()=>{
- assert.equal(new Set(fixtures.cases.map(x=>x[0])).size,c.wallet.length);
- assert.deepEqual([...fixtures.cases.map(x=>x[0])].sort(),c.wallet.map(x=>x.id).sort());
- for(const [id,value,units=false,merchant='retail'] of fixtures.cases){const r=calculate(id,{merchant,eligibility:{'idfc-salary':true,'chase-eligible':true}});assert.ok(!r.error,id+': '+r.error);const earned=(units?r.points:r.results)[0];assert.ok(earned,id+' should calculate');assert.equal(earned.reward,value,id);}
+test('independent standard-spend fixtures cover every reward-implemented product exactly once',()=>{
+ assert.equal(new Set(fixtures.cases.map(x=>x[0])).size,new Set(c.rules.map(r=>r.card)).size);
+ assert.deepEqual([...fixtures.cases.map(x=>x[0])].sort(),[...new Set(c.rules.map(x=>x.card))].sort());
+ for(const [id,value,units=false,merchant='retail',date='2026-11-30'] of fixtures.cases){const r=calculate(id,{merchant,date,eligibility:{'idfc-salary':true,'chase-eligible':true}});assert.ok(!r.error,id+': '+r.error);const earned=(units?r.points:r.results)[0];assert.ok(earned,id+' should calculate');assert.equal(earned.reward,value,id);}
 });
 test('every listed card × merchant × payment option gets exactly one explained outcome',()=>{
  let count=0;
- for(const card of c.wallet)for(const merchant of c.markets.find(m=>m.country===card.country).merchants)for(const method of ['pos','online','upi','neuupi']){
-  const r=calculate(card.id,{merchant:merchant.id,method});assert.ok(!r.error,card.id+' '+merchant.id+' '+method);assert.equal(r.outcomes.length,1);assert.equal(r.results.length+r.points.length+r.unknown.length,1);
-  assert.ok(r.outcomes[0].reason?.length>10);for(const result of [...r.results,...r.points])assert.ok(Number.isFinite(result.reward)&&result.reward>=0);count++;
+ for(const market of c.markets)for(const merchant of market.merchants)for(const method of ['pos','online','upi','neuupi']){
+  const r=c.compare({country:market.country,amount:1000,merchant:merchant.id,method,date:'2026-12-05'});assert.ok(!r.error,merchant.id+' '+method);const expected=c.wallet.filter(x=>x.country===market.country).length;assert.equal(r.outcomes.length,expected);assert.equal(new Set(r.outcomes.map(o=>o.card.id)).size,expected);assert.equal(r.results.length+r.points.length+r.unknown.length,expected);
+  for(const o of r.outcomes)assert.ok(o.reason?.length>10,o.card.id);for(const result of [...r.results,...r.points])assert.ok(Number.isFinite(result.reward)&&result.reward>=0);count+=expected;
  }
- assert.ok(count>5000);console.log('Checked '+count+' product/category/payment combinations.');
+ assert.ok(count>100000);console.log('Checked '+count+' product/category/payment combinations.');
 });
 test('SimplySAVE / Legend / Flipkart now all calculate regular retail',()=>{
  const ids=['sbi-save','legend','flipkart'],r=c.compare(purchase('legend',{amount:3000}),{disabled:c.wallet.filter(x=>!ids.includes(x.id)).map(x=>x.id)});

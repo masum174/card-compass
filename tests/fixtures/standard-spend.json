@@ -315,6 +315,22 @@
       "in-amex-membership-rewards",
       20,
       true
+    ],
+    [
+      "in-directory-cc-0827",
+      10
+    ],
+    [
+      "in-directory-cc-0527",
+      20,
+      true
+    ],
+    [
+      "in-directory-cc-0563",
+      20,
+      true,
+      "retail",
+      "2026-12-05"
     ]
   ]
 }

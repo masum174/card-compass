@@ -15,12 +15,16 @@ function validateCatalog(data){
  }
  if(!markets.has(data.country)||markets.get(data.country).currency!==data.currency)fail('default market mismatch');
  for(const card of data.wallet){
-  if(!card||typeof card.id!=='string'||!/^[-a-z0-9]+$/.test(card.id)||cards.has(card.id)||typeof card.name!=='string'||!card.name.trim()||!['credit','debit'].includes(card.type)||!markets.has(card.country)||card.currency!==markets.get(card.country).currency)fail('duplicate or malformed card');
+  if(!card||typeof card.id!=='string'||!/^[-a-z0-9]+$/.test(card.id)||cards.has(card.id)||typeof card.name!=='string'||!card.name.trim()||!['credit','debit','prepaid'].includes(card.type)||!markets.has(card.country)||card.currency!==markets.get(card.country).currency)fail('duplicate or malformed card');
   if(card.coverage&&(!/^\d{4}-\d{2}-\d{2}$/.test(card.coverage.checkedAt)||!Array.isArray(card.coverage.sources)||!card.coverage.sources.length||card.coverage.sources.some(x=>!https(x))||!Array.isArray(card.coverage.excludedMerchants)||card.coverage.excludedMerchants.some(x=>!markets.get(card.country).merchantIds.has(x))||typeof card.coverage.scope!=='string'))fail('invalid product review');
+  if(card.provenance&&(!/^(CC|DC|FP)-\d{4}$/.test(card.provenance.sourceId)||!Number.isInteger(card.provenance.row)||card.provenance.row<7||!/^[a-f0-9]{64}$/.test(card.provenance.sha256)))fail('invalid import provenance');
+  if(card.issuerEvidence&&(!Array.isArray(card.issuerEvidence)||card.issuerEvidence.some(x=>!https(x))))fail('invalid issuer evidence');
   if(card.listingSource&&!https(card.listingSource))fail('invalid listing source');cards.set(card.id,card);
  }
  for(const rule of data.rules){
   if(!rule||!cards.has(rule.card)||typeof rule.id!=='string'||rules.has(rule.id))fail('missing card or duplicate rule');rules.add(rule.id);
+  if(cards.get(rule.card).identityStatus==='unverified-import')fail('unverified imported identity cannot have calculation rules');
+  if(rule.effectiveFrom!==undefined&&!/^\d{4}-\d{2}-\d{2}$/.test(rule.effectiveFrom))fail('invalid rule effective date');
   if(rule.priority!==undefined&&(!Number.isSafeInteger(rule.priority)||rule.priority<0))fail('invalid rule priority');
   const market=markets.get(cards.get(rule.card).country);
   if(!Array.isArray(rule.merchants)||!rule.merchants.length||rule.merchants.some(x=>!market.merchantIds.has(x))||!Array.isArray(rule.methods)||!rule.methods.length||rule.methods.some(x=>!['pos','online','upi','neuupi'].includes(x)))fail('merchant/payment route missing');

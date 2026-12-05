@@ -8,7 +8,7 @@ const market=()=>Compass.markets.find(m=>m.country===state.country)||Compass.mar
 const money=n=>new Intl.NumberFormat(market().locale,{style:'currency',currency:market().currency,maximumFractionDigits:2}).format(n);
 function validate(s){
  if(!s||!Array.isArray(s.disabled)||!s.used||typeof s.used!=='object')throw Error('Invalid settings');
- const next={...blankState(),country:Compass.markets.some(m=>m.country===s.country)?s.country:Compass.markets[0].country,cardType:['all','credit','debit'].includes(s.cardType)?s.cardType:'all',walletOnly:s.walletOnly===true};
+ const next={...blankState(),country:Compass.markets.some(m=>m.country===s.country)?s.country:Compass.markets[0].country,cardType:['all','credit','debit','prepaid'].includes(s.cardType)?s.cardType:'all',walletOnly:s.walletOnly===true};
  next.disabled=s.disabled.filter(id=>Compass.wallet.some(c=>c.id===id));
  const known=new Set(Array.isArray(s.knownCards)?s.knownCards:(window.CompassBundledIds||Compass.wallet.map(c=>c.id)));
  for(const card of Compass.wallet)if(!known.has(card.id)&&!next.disabled.includes(card.id))next.disabled.push(card.id);
@@ -70,11 +70,14 @@ function drawWallet(){
  const cards=currentCards();
  $('count').textContent=cards.filter(c=>!state.disabled.includes(c.id)).length;
  $('wallet-market').textContent=flag(state.country)+' '+market().name+' · '+cards.length+' card entries';
- $('cards').innerHTML=cards.map(c=>'<div class="wallet-card" data-name="'+esc(c.name.toLowerCase())+'"><input id="wallet-'+c.id+'" type="checkbox" data-card="'+c.id+'" '+(state.disabled.includes(c.id)?'':'checked')+'><label for="wallet-'+c.id+'">'+esc(c.name)+'<span class="tag">'+esc(c.type||'credit')+' · '+(Compass.rules.some(r=>r.card===c.id)?'Base / category calculations available':'Listed only · reward verification pending')+'</span></label></div>').join('');
+ renderWalletPage();
  $('offer-card').innerHTML='<option value="">Choose a card</option>'+cards.filter(c=>!state.walletOnly||!state.disabled.includes(c.id)).map(c=>'<option value="'+c.id+'">'+esc(c.name)+'</option>').join('');
- applyWalletSearch();
 }
-function applyWalletSearch(){const text=$('wallet-search').value.toLowerCase().trim();document.querySelectorAll('.wallet-card').forEach(card=>card.classList.toggle('hidden',!card.dataset.name.includes(text)));}
+
+let walletPage=0;
+function renderWalletPage(){const q=$('wallet-search').value.toLowerCase().trim(),cards=currentCards().filter(c=>(c.name+' '+(c.issuer||'')+' '+(c.provenance?.sourceId||'')).toLowerCase().includes(q)),size=48;walletPage=Math.min(walletPage,Math.max(0,Math.ceil(cards.length/size)-1));$('cards').innerHTML=cards.slice(walletPage*size,(walletPage+1)*size).map(c=>'<div class="wallet-card" data-name="'+esc(c.name.toLowerCase())+'"><input id="wallet-'+c.id+'" type="checkbox" data-card="'+c.id+'" '+(state.disabled.includes(c.id)?'':'checked')+'><label for="wallet-'+c.id+'">'+esc(c.name)+'<span class="tag">'+esc(c.type)+' · '+(Compass.rules.some(r=>r.card===c.id)?'Published calculation rules':c.identityStatus==='unverified-import'?'Workbook listing · identity and rewards unverified':'Reward calculation pending')+'</span></label></div>').join('')||'<p>No cards match your search.</p>';$('wallet-page').textContent=cards.length+' matches · '+(walletPage+1)+' / '+Math.max(1,Math.ceil(cards.length/size));$('wallet-prev').disabled=walletPage===0;$('wallet-next').disabled=(walletPage+1)*size>=cards.length;}
+function applyWalletSearch(){walletPage=0;renderWalletPage();}
+$('wallet-prev').onclick=()=>{walletPage--;renderWalletPage();};$('wallet-next').onclick=()=>{walletPage++;renderWalletPage();};
 function drawCaps(){
  const buckets=new Map();
  for(const r of currentRules()){
@@ -127,8 +130,9 @@ function compare(){
  }
  if(data.points.length)html+='<div class="panel"><h2>Points and miles earned</h2><p class="hint">Shown separately: reward units from different programmes are not equal in value. Order follows the catalog, not a monetary ranking.</p>'+data.points.map(r=>'<div class="rank-row"><div class="rank-main"><strong>'+esc(cardName(r.card))+'</strong><span class="tag">'+esc(r.rule.label)+'</span></div><strong class="rank-value">'+r.reward.toLocaleString(market().locale)+(r.rewardMax?'–'+r.rewardMax.toLocaleString(market().locale):'')+' units</strong></div>'+explain(r)).join('')+'</div>';
  const unresolved=data.outcomes.filter(o=>!['calculated','points'].includes(o.status));
- if(unresolved.length)html+='<div class="panel unranked"><h2>Other selected card checks</h2>'+unresolved.map(o=>'<div class="card-check"><strong>'+esc(o.card.name)+'</strong><span class="tag">'+esc({'excluded':'Excluded from standard rewards','unsupported-method':'Choose a different payment route','needs-details':'More specific details needed','terms-check':'Merchant terms need confirmation'}[o.status]||o.status)+'</span><p>'+esc(o.reason)+'</p>'+(o.source?'<a href="'+esc(o.source)+'" target="_blank" rel="noopener">Issuer terms ↗</a>':'')+'</div>').join('')+'</div>';
+ if(unresolved.length)html+='<div class="panel unranked"><h2>Other selected card checks</h2>'+unresolved.slice(0,40).map(o=>'<div class="card-check"><strong>'+esc(o.card.name)+'</strong><span class="tag">'+esc({'excluded':'Excluded from standard rewards','unsupported-method':'Choose a different payment route','needs-details':'More specific details needed','terms-check':'Merchant terms need confirmation'}[o.status]||o.status)+'</span><p>'+esc(o.reason)+'</p>'+(o.source?'<a href="'+esc(o.source)+'" target="_blank" rel="noopener">Issuer terms ↗</a>':'')+'</div>').join('')+(unresolved.length>40?'<p>'+unresolved.length+' unresolved entries in total.</p><button id="show-other-checks" type="button">Show all remaining card checks</button>':'')+'</div>';
  $('results').innerHTML=html;
+ if($('show-other-checks'))$('show-other-checks').onclick=()=>{const b=$('show-other-checks'),fragment=document.createDocumentFragment();for(const o of unresolved.slice(40)){const box=document.createElement('div');box.className='card-check';const h=document.createElement('strong'),p=document.createElement('p');h.textContent=o.card.name;p.textContent=o.reason;box.append(h,p);if(o.source){const a=document.createElement('a');a.href=o.source;a.target='_blank';a.rel='noopener';a.textContent='Issuer terms ↗';box.append(a);}fragment.append(box);}b.replaceWith(fragment);};
  if($('view-coverage'))$('view-coverage').onclick=()=>openTab('coverage');
 }
 function openTab(id){document.querySelectorAll('.tab').forEach(s=>s.classList.toggle('hidden',s.id!==id));document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));}

@@ -14,12 +14,13 @@ function compare(input,state={}){
  if(!merchant)return {error:'Choose a merchant or category available in '+market.name+'.'};
  if(!['pos','online','upi','neuupi'].includes(input.method))return {error:'Choose a supported payment method.'};
  if(input.date&&weekend(input.date)===null)return {error:'Choose a valid purchase date.'};
- const active=wallet.filter(c=>(!state.walletOnly||state.portfolio?.[c.id]?.active!==false)&&c.country===country&&c.currency===market.currency&&(!input.cardType||input.cardType==='all'||c.type===input.cardType)&&!(state.disabled||[]).includes(c.id));
+ const disabled=new Set(state.disabled||[]);
+ const active=wallet.filter(c=>(!state.walletOnly||state.portfolio?.[c.id]?.active!==false)&&c.country===country&&c.currency===market.currency&&(!input.cardType||input.cardType==='all'||c.type===input.cardType)&&!disabled.has(c.id));
  const results=[],points=[],outcomes=[];
  try{intelligence.validate({benefits:[],offers:input.verifiedOffers||[]},wallet);}catch{return {error:'Published offer data failed validation.'};}
  function remaining(bucket,cap){const used=state.used?.[bucket];if(used!==undefined&&used!==''&&(!Number.isFinite(Number(used))||Number(used)<0))throw Error('Reward-cap usage must be a non-negative number.');return {amount:cap===null?Infinity:Math.max(0,cap-Number(used||0)),assumed:cap!==null&&(used===undefined||used==='')};}
  try{for(const card of active){
-  const candidates=rules.filter(r=>r.card===card.id&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
+  const candidates=rules.filter(r=>r.card===card.id&&(!r.effectiveFrom||!input.date||input.date>=r.effectiveFrom)&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
   candidates.sort((a,b)=>(b.priority||0)-(a.priority||0)||a.id.localeCompare(b.id));
   const rule=candidates.find(r=>!r.requires||input.eligibility?.[r.requires]===true);
   const override=(input.offers||[]).find(o=>o.card===card.id);
@@ -65,6 +66,8 @@ function compare(input,state={}){
   }
   let status='needs-details',reason;
   if(input.excluded){reason='EMI, wallet, gift-card or cash-like purchase selected. Standard retail rates cannot be applied; use a confirmed checkout benefit.';}
+  else if(rules.some(r=>r.card===card.id&&r.effectiveFrom&&input.date&&input.date<r.effectiveFrom)){status='terms-check';reason='This purchase predates the effective date of the reviewed rule. Historical reward terms are not implemented; no current rate has been substituted.';}
+  else if(card.identityStatus==='unverified-import'){status='identity-unverified';reason='Imported workbook listing. Product existence, network/edition and reward terms have not been independently verified. No rewards or UPI support are inferred; this is not zero rewards.';}
   else if(country==='IN'&&['upi','neuupi'].includes(input.method)&&!card.upi){status='unsupported-method';reason=card.type==='debit'?'This option is RuPay credit-card UPI. Bank-account UPI does not earn debit-card purchase rewards.':'This card/network does not support the selected RuPay credit-card UPI route. Pay directly by card.';}
   else if(candidates.some(r=>r.requires)){reason=candidates.filter(r=>r.requires).map(r=>eligibilityLabels[r.requires]||'Confirm the required account eligibility.').join(' ');}
   else if(input.merchant==='utility'){reason='Choose Direct telecom / utility, Insurance premium or Rent. They have different reward exclusions; the combined bill category is too broad.';}
