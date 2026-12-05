@@ -4,6 +4,7 @@ function validateCatalog(data){
  if(!data||data.schemaVersion!==3||!Array.isArray(data.markets)||!data.markets.length)fail('unsupported schema');
  if(typeof data.version!=='string'||!/^\d{4}-\d{2}-\d{2}/.test(data.checkedAt||''))fail('version and check date required');
  if(!Array.isArray(data.wallet)||!data.wallet.length||data.wallet.length>100000||!Array.isArray(data.rules)||!data.sources)fail('missing records');
+ const brands=new Map();for(const b of data.merchantBrands||[]){if(typeof b.id!=='string'||brands.has(b.id)||typeof b.name!=='string'||!Array.isArray(b.sources)||b.sources.some(s=>{try{return new URL(s).protocol!=='https:';}catch{return true;}}))fail('invalid merchant brand');brands.set(b.id,b);}
  const markets=new Map(),cards=new Map(),rules=new Set(),buckets=new Map();
  const https=value=>{try{const u=new URL(value);return u.protocol==='https:'&&!u.username&&!u.password&&!/["'<>\s]/.test(value);}catch{return false;}};
  for(const market of data.markets){
@@ -13,6 +14,7 @@ function validateCatalog(data){
   for(const merchant of market.merchants){if(!merchant||typeof merchant.id!=='string'||ids.has(merchant.id)||typeof merchant.name!=='string'||!['pos','online','upi','neuupi'].includes(merchant.method))fail('invalid merchant');ids.add(merchant.id);}
   markets.set(market.country,{...market,merchantIds:ids});
  }
+ for(const b of brands.values())if(!markets.has(b.country)||(b.category!==null&&!markets.get(b.country).merchantIds.has(b.category))||!['pos','online','upi','neuupi'].includes(b.method)||(b.allowedMethods&&(!Array.isArray(b.allowedMethods)||!b.allowedMethods.length||!b.allowedMethods.includes(b.method)||b.allowedMethods.some(m=>!['pos','online','upi','neuupi'].includes(m)))))fail('invalid merchant market or payment scope');
  if(!markets.has(data.country)||markets.get(data.country).currency!==data.currency)fail('default market mismatch');
  for(const card of data.wallet){
   if(!card||typeof card.id!=='string'||!/^[-a-z0-9]+$/.test(card.id)||cards.has(card.id)||typeof card.name!=='string'||!card.name.trim()||!['credit','debit','prepaid'].includes(card.type)||!markets.has(card.country)||card.currency!==markets.get(card.country).currency)fail('duplicate or malformed card');
@@ -25,6 +27,7 @@ function validateCatalog(data){
   if(!rule||!cards.has(rule.card)||typeof rule.id!=='string'||rules.has(rule.id))fail('missing card or duplicate rule');rules.add(rule.id);
   if(cards.get(rule.card).identityStatus==='unverified-import')fail('unverified imported identity cannot have calculation rules');
   if(rule.effectiveFrom!==undefined&&!/^\d{4}-\d{2}-\d{2}$/.test(rule.effectiveFrom))fail('invalid rule effective date');
+  if(rule.brands&&(!Array.isArray(rule.brands)||!rule.brands.length||rule.brands.some(id=>!brands.has(id)||brands.get(id).country!==cards.get(rule.card).country)))fail('invalid scoped merchant rule');
   if(rule.priority!==undefined&&(!Number.isSafeInteger(rule.priority)||rule.priority<0))fail('invalid rule priority');
   const market=markets.get(cards.get(rule.card).country);
   if(!Array.isArray(rule.merchants)||!rule.merchants.length||rule.merchants.some(x=>!market.merchantIds.has(x))||!Array.isArray(rule.methods)||!rule.methods.length||rule.methods.some(x=>!['pos','online','upi','neuupi'].includes(x)))fail('merchant/payment route missing');
@@ -33,7 +36,7 @@ function validateCatalog(data){
   if(rule.fallbackRate!==undefined&&rule.fallbackRate>rule.rate)fail('overflow rate exceeds main rate');
   if(rule.step!==undefined&&(!Number.isFinite(rule.step)||rule.step<=0))fail('invalid spend block');
   if(typeof rule.label!=='string'||typeof rule.note!=='string'||typeof rule.period!=='string'||!https(data.sources[rule.card]))fail('conditions and HTTPS source required');
-  if(rule.requires&&!['chase-eligible','idfc-salary','hpcl-coral','hpcl-super','rupay-variant'].includes(rule.requires))fail('eligibility condition needs UI support');
+  if(rule.requires&&!['chase-eligible','idfc-salary','hpcl-coral','hpcl-super','rupay-variant','tata-partner-confirmed'].includes(rule.requires))fail('eligibility condition needs UI support');
   for(const key of ['weekendRate','plusRate','bonusRate','maxRate'])if(rule[key]!==undefined&&(!Number.isFinite(rule[key])||rule[key]<0||rule[key]>1))fail('invalid conditional rate');
   for(const key of ['minAmount','roundDown','bonusCap','plusCap','amountRound'])if(rule[key]!==undefined&&(!Number.isFinite(rule[key])||rule[key]<0))fail('invalid calculation bound');
   if(rule.maxRate!==undefined&&rule.maxRate<rule.rate)fail('invalid reward range');
@@ -48,7 +51,7 @@ function validateCatalog(data){
   const key=rule.capBucket||rule.id,value=JSON.stringify([rule.card,rule.cap,rule.period]);
   if(buckets.has(key)&&buckets.get(key)!==value)fail('inconsistent shared cap');buckets.set(key,value);
  }
- for(let i=0;i<data.rules.length;i++)for(let j=i+1;j<data.rules.length;j++){const a=data.rules[i],b=data.rules[j];if(a.card===b.card&&a.priority!==undefined&&a.priority===b.priority&&a.requires===b.requires&&a.merchants.some(m=>b.merchants.includes(m))&&a.methods.some(m=>b.methods.includes(m)))fail('ambiguous rule overlap');}
+ for(let i=0;i<data.rules.length;i++)for(let j=i+1;j<data.rules.length;j++){const a=data.rules[i],b=data.rules[j];if(a.card===b.card&&a.priority!==undefined&&a.priority===b.priority&&a.requires===b.requires&&a.merchants.some(m=>b.merchants.includes(m))&&a.methods.some(m=>b.methods.includes(m))&&(!a.brands||!b.brands||a.brands.some(id=>b.brands.includes(id))))fail('ambiguous rule overlap');}
  return data;
 }
 if(typeof module!=='undefined')module.exports={validateCatalog};else root.CardCatalogValidation={validateCatalog};

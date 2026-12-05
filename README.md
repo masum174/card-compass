@@ -2,6 +2,12 @@
 
 Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.
 
+## 0.11.0 merchant rankings
+
+Explore opens a store-specific ranking in place. Cash/statement values, restricted rewards, points, and unconfirmed partner opportunities are separated. Zudio’s inconsistent published partner eligibility remains conditional; its NeuCoin redemption restriction is explained separately. Westside, Croma and BigBasket have scoped Tata partner rules; shared caps apply and direct-card acceleration never carries into UPI. The historical ICICI DMart offer expired in 2021 and is excluded.
+
+[Merchant review and limitations](docs/MERCHANT-RANKING-REVIEW.md). [Complete rule audit](public/rule-audit.json) covers every listed card, including entries without rules; fetching a source is not financial verification. Rebuild with `node scripts/review-merchant-rules.mjs`, `node scripts/publish-catalog.mjs public/catalog.json` and `node scripts/audit-card-rules.mjs`. Run all tests before publishing.
+
 ## 0.10.0 workbook import
 
 Open **More → Indian card directory** to search all 1,320 supplied workbook rows. Imported names, networks, editions and statuses remain unverified assertions unless separately sourced. They are selectable without inventing reward calculations. The workbook is not a verified count of issued Indian products.
@@ -12,7 +18,7 @@ Reproduce the import with `scripts/extract-india-directory.py INPUT.xlsx data/im
 
 ## Latest implementation
 
-Version 0.10.0 acceptance evidence and limitations: docs/NEXT-PHASE-ACCEPTANCE.md. Regenerate inventory with `node scripts/report-coverage.mjs`. This release is partial; do not describe the database or Benefits Explorer as exhaustive.
+Version 0.11.0 merchant evidence: docs/MERCHANT-RANKING-REVIEW.md. Version 0.10.0 acceptance evidence and limitations: docs/NEXT-PHASE-ACCEPTANCE.md. Regenerate inventory with `node scripts/report-coverage.mjs`. This release is partial; do not describe the database or Benefits Explorer as exhaustive.
 
 ## Card Compass 2.0 implementation
 

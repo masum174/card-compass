@@ -2,24 +2,34 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
 const assert=require('node:assert/strict');
 (async()=>{
  const browser=await chromium.launch({...(process.env.CHROME_CHANNEL?{channel:process.env.CHROME_CHANNEL}:{}),headless:true});
+ let page;
  try{
-  const context=await browser.newContext({viewport:{width:Number(process.env.VIEWPORT_WIDTH||390),height:844}}),p=await context.newPage(),errors=[];
+  const context=await browser.newContext({viewport:{width:Number(process.env.VIEWPORT_WIDTH||390),height:844}}),p=await context.newPage(),errors=[];page=p;
   await context.addInitScript(({ids})=>{if(!localStorage.getItem('card-compass-v2:guest'))localStorage.setItem('card-compass-v2:guest',JSON.stringify({country:'IN',disabled:ids,knownCards:ids,used:{}}));},{ids:require('../public/catalog.json').wallet.filter(c=>!c.provenance).map(c=>c.id)});
   p.on('pageerror',e=>errors.push(e.message));
-  const ready=()=>p.waitForFunction(()=>window.CompassWorkspaceReady&&window.CompassBenefitsReady&&window.CompassDirectoryReady);
+  const ready=()=>p.waitForFunction(()=>window.CompassWorkspaceReady&&window.CompassBenefitsReady&&window.CompassDirectoryReady&&window.CompassMerchantViewReady);
   const nav=id=>p.locator('nav [data-tab='+id+']').click();
   const benefits=async()=>{await nav('more');await p.locator('#more [data-tab=benefits]').click();};
   const directory=async()=>{await nav('more');await p.locator('#more [data-tab=india-directory]').click();};
   await p.goto(process.env.TEST_URL||'http://localhost:4180');await ready();assert.equal(await p.locator('#owned-total').textContent(),'0');assert.equal(await p.evaluate(()=>{const s=CardCompassApp.getState();return Compass.wallet.filter(c=>c.provenance).every(c=>s.disabled.includes(c.id));}),true,'New imports must not be auto-selected in a migrated wallet');
-  await nav('explore');await p.fill('#merchant-search','Westside');await p.locator('.merchant-tile').click();assert.equal(await p.locator('#merchant').inputValue(),'retail');assert.equal(await p.locator('#compare').isHidden(),false);
+  await p.evaluate(()=>CardCompassApp.updateSettings({walletOnly:true,disabled:Compass.wallet.filter(c=>!['neu','in-hdfc-tata-neu-infinity','in-axis-ace'].includes(c.id)).map(c=>c.id)}));
+  const openStore=async name=>{await nav('explore');await p.fill('#merchant-search',name);await p.locator('.merchant-tile').click();assert.equal(await p.locator('#explore').isHidden(),false);assert.match(await p.locator('#store-title').textContent(),new RegExp(name));};
+  await openStore('Westside');await p.evaluate(()=>CardCompassApp.setProfile('guest'));assert.equal(await p.locator('#store-detail').isHidden(),false,'Same-profile auth initialization must preserve the active store');await p.fill('#store-amount','1000');assert.match(await p.locator('#store-results [data-card-id=in-hdfc-tata-neu-infinity]').textContent(),/50/);
+  await openStore('Zudio');await p.fill('#store-amount','1000');assert.match(await p.locator('#store-results').textContent(),/confirmation required/);assert.equal(await p.locator('#store-method option[value=online]').isDisabled(),true);
+  await p.locator('#store-form details > summary').click();await p.locator('#store-partner').check();assert.equal(await p.locator('#store-results').textContent().then(t=>t.includes('confirmation required')),false);assert.match(await p.locator('#store-results [data-card-id=in-hdfc-tata-neu-infinity]').textContent(),/50/);
+  require('fs').mkdirSync(process.env.ARTIFACT_DIR||'artifacts',{recursive:true});await p.screenshot({path:require('path').join(process.env.ARTIFACT_DIR||'artifacts','zudio-'+(process.env.VIEWPORT_WIDTH||390)+'.png'),fullPage:true});
+  await p.selectOption('#store-method','neuupi');await p.locator('#store-rupay').check();assert.match(await p.locator('#store-results [data-card-id=in-hdfc-tata-neu-infinity]').textContent(),/15/);
+  await openStore('DMart');await p.fill('#store-amount','1000');await p.evaluate(()=>CardCompassApp.updateSettings({disabled:CardCompassApp.getState().disabled.filter(id=>id!=='in-hsbc-live-plus-infinite')}));assert.match(await p.locator('#store-results [data-card-id=in-hsbc-live-plus-infinite]').textContent(),/100/);assert.match(await p.locator('#store-results').textContent(),/Expired 30 June 2021/);
+  await p.evaluate(()=>CardCompassApp.updateSettings({used:{'in-hsbc-live-plus-infinite-accelerated':1200}}));assert.match(await p.locator('#store-results .merchant-rank-group').first().textContent(),/1. AXIS ACE/);
+  await p.evaluate(()=>CardCompassApp.updateSettings({walletOnly:false,disabled:Compass.wallet.map(c=>c.id),used:{}}));
   await p.evaluate(()=>{const s=CardCompassApp.getState();CardCompassApp.updateSettings({disabled:s.disabled.filter(id=>id!=='legend'),portfolio:{legend:{nickname:'Travel',limit:10000,outstanding:1000,dueDate:'2026-12-20',active:true}},ledger:[{id:'example',card:'legend',kind:'spend',amount:100,date:'2026-12-05'}]});});
   await nav('home');assert.match(await p.locator('#portfolio-summary').textContent(),/10.0%/);
   await p.evaluate(()=>{const guest=CardCompassApp.getState();CardCompassApp.setProfile('isolation-a',{...guest,ledger:[{id:'private',card:'legend',kind:'spend',amount:1,date:'2026-12-05'}]});CardCompassApp.setProfile('isolation-b');if(CardCompassApp.getState().ledger.length)throw Error('Local profiles leaked');CardCompassApp.setProfile('guest',guest);});
   await benefits();await p.selectOption('#benefit-mode','all');await p.selectOption('#benefit-type','Domestic airport lounges');assert.match(await p.locator('#benefit-results').textContent(),/Platinum Travel/);
-  await nav('explore');await p.fill('#merchant-search','MakeMyTrip');await p.locator('.merchant-tile').click();assert.equal(await p.locator('#merchant').inputValue(),'');
+  await nav('explore');await p.fill('#merchant-search','MakeMyTrip');await p.locator('.merchant-tile').click();assert.match(await p.locator('#store-title').textContent(),/MakeMyTrip/);assert.equal(await p.locator('#store-category').inputValue(),'');assert.match(await p.locator('#store-results').textContent(),/Choose a merchant or category/);
   await p.evaluate(()=>navigator.serviceWorker.ready);await p.reload();await ready();assert.equal(await p.locator('#owned-total').textContent(),'1');
   await context.setOffline(true);await p.reload();await ready();assert.match(await p.locator('#connection-status').textContent(),/Offline/);
-  await nav('compare');await p.selectOption('#merchant','retail');await p.locator('#form .primary').click();assert.match(await p.locator('#results').textContent(),/IndusInd Legend/);
+  await nav('compare');await p.selectOption('#merchant','retail');await p.locator('#form .primary').click();assert.match(await p.locator('#results').textContent(),/IndusInd Legend/);await openStore('Zudio');assert.match(await p.locator('#store-results').textContent(),/confirmation required/);assert.match(await p.locator('#store-title').textContent(),/Zudio/);
   await directory();assert.match(await p.locator('#india-summary').textContent(),/1320 workbook entries/);
   await p.fill('#india-query','CC-1108');assert.equal(await p.locator('.directory-card').count(),1);await p.locator('.directory-card').getByRole('button',{name:'Add to my wallet',exact:true}).click();
   await p.locator('.directory-card').getByRole('button',{name:'View card profile',exact:true}).click();assert.match(await p.locator('#card-profile-details').textContent(),/No issuer evidence/);assert.equal(await p.locator('#card-profile-details a').count(),0);
@@ -33,5 +43,5 @@ const assert=require('node:assert/strict');
   assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false,'Horizontal overflow');assert.deepEqual(errors,[]);
   console.log('PASS width '+(process.env.VIEWPORT_WIDTH||390)+': routing, offline calculation/directory, wallet and shared benefit persistence, local profile isolation');
   require('fs').mkdirSync(process.env.ARTIFACT_DIR||'artifacts',{recursive:true});await p.screenshot({path:require('path').join(process.env.ARTIFACT_DIR||'artifacts','browser-'+(process.env.VIEWPORT_WIDTH||390)+'.png'),fullPage:true});
- }finally{await browser.close();}
+ }catch(error){if(page){require('fs').mkdirSync(process.env.ARTIFACT_DIR||'artifacts',{recursive:true});await page.screenshot({path:require('path').join(process.env.ARTIFACT_DIR||'artifacts','failure-'+(process.env.VIEWPORT_WIDTH||390)+'.png'),fullPage:true}).catch(()=>{});}throw error;}finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

@@ -1,13 +1,18 @@
 (function(root){
 const catalog=typeof module!=='undefined'?require('./catalog-v3.js'):root.CompassCatalog;
 const {wallet,rules,sources,markets}=catalog;
+const merchantBrands=catalog.merchantBrands||[];
 const intelligence=typeof module!=='undefined'?require('./intelligence-core.js'):(root.CompassIntelligenceCore||{validate(d){if(d.offers?.length)throw Error('Reload to use offers');return d;},offerValue(){return {status:'unavailable'};}});
-const eligibilityLabels={'chase-eligible':'Confirm this month’s Chase UK cashback qualification.','idfc-salary':'Confirm that this Visa Classic debit card has the Classic Plus corporate salary reward programme.','hpcl-coral':'Choose HPCL Coral as your exact ICICI fuel-card variant.','hpcl-super':'Choose HPCL Super Saver as your exact ICICI fuel-card variant.','rupay-variant':'Confirm the RuPay variant under Optional payment details; a Visa card cannot use credit-card UPI.'};
+const eligibilityLabels={'tata-partner-confirmed':'Confirm this exact store transaction qualifies for Tata partner NeuCoins; published Zudio eligibility sources conflict.','chase-eligible':'Confirm this month’s Chase UK cashback qualification.','idfc-salary':'Confirm that this Visa Classic debit card has the Classic Plus corporate salary reward programme.','hpcl-coral':'Choose HPCL Coral as your exact ICICI fuel-card variant.','hpcl-super':'Choose HPCL Super Saver as your exact ICICI fuel-card variant.','rupay-variant':'Confirm the RuPay variant under Optional payment details; a Visa card cannot use credit-card UPI.'};
 function weekend(date){if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))return null;const d=new Date(date+'T12:00:00Z');if(!Number.isFinite(+d)||d.toISOString().slice(0,10)!==date)return null;return [0,6].includes(d.getUTCDay());}
 function compare(input,state={}){
  const country=input.country||catalog.country,market=markets.find(m=>m.country===country);
  if(!market)return {error:'This country is not supported by the reviewed catalog yet.'};
  if(input.currency&&input.currency!==market.currency)return {error:'Choose the transaction amount in '+market.currency+'. Cross-currency comparisons are not supported.'};
+ const brand=input.brandId?merchantBrands.find(b=>b.id===input.brandId):null;
+ if(input.brandId&&(!brand||brand.country!==country))return {error:'Choose a merchant in this country. No substitute has been selected.'};
+ if(brand?.category&&brand.category!==input.merchant)return {error:'This merchant/category combination does not match. Choose its published route or select a different merchant.'};
+ if(brand?.allowedMethods&&!brand.allowedMethods.includes(input.method))return {error:brand.name+' is an in-store comparison. Online purchases or vouchers need their own merchant and terms.'};
  const amount=Number(input.amount);
  if(!Number.isFinite(amount)||amount<=0||amount>10000000)return {error:'Enter an amount greater than 0 and up to 10,000,000 '+market.currency+'.'};
  const merchant=market.merchants.find(m=>m.id===input.merchant);
@@ -20,7 +25,7 @@ function compare(input,state={}){
  try{intelligence.validate({benefits:[],offers:input.verifiedOffers||[]},wallet);}catch{return {error:'Published offer data failed validation.'};}
  function remaining(bucket,cap){const used=state.used?.[bucket];if(used!==undefined&&used!==''&&(!Number.isFinite(Number(used))||Number(used)<0))throw Error('Reward-cap usage must be a non-negative number.');return {amount:cap===null?Infinity:Math.max(0,cap-Number(used||0)),assumed:cap!==null&&(used===undefined||used==='')};}
  try{for(const card of active){
-  const candidates=rules.filter(r=>r.card===card.id&&(!r.effectiveFrom||!input.date||input.date>=r.effectiveFrom)&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
+  const candidates=rules.filter(r=>r.card===card.id&&(!r.brands||r.brands.includes(input.brandId))&&(!r.effectiveFrom||!input.date||input.date>=r.effectiveFrom)&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
   candidates.sort((a,b)=>(b.priority||0)-(a.priority||0)||a.id.localeCompare(b.id));
   const rule=candidates.find(r=>!r.requires||input.eligibility?.[r.requires]===true);
   const override=(input.offers||[]).find(o=>o.card===card.id);
@@ -54,7 +59,7 @@ function compare(input,state={}){
    if(w&&amount>=w.min&&amount<=w.max){const available=remaining(w.bucket,w.cap);waiver=Math.min(amount*w.rate,available.amount);assumption=assumption||available.assumed;if(available.assumed)notes.push('Assumes the '+w.cap+' '+market.currency+' surcharge-waiver cap is available. GST and fuel transaction fees are excluded.');}
   }
   if(!override&&!input.excluded){
-   const eligible=(input.verifiedOffers||[]).map(o=>({offer:o,result:intelligence.offerValue(o,{date:input.date,card:card.id,merchant:input.merchant,method:input.method,amount,confirmed:input.offerEligibility?.[o.id]===true})})).filter(x=>x.result.status==='calculated'&&['instant','coupon','cashback'].includes(x.offer.kind));
+   const eligible=(input.verifiedOffers||[]).map(o=>({offer:o,result:intelligence.offerValue(o,{date:input.date,card:card.id,brandId:input.brandId,merchant:input.merchant,method:input.method,amount,confirmed:input.offerEligibility?.[o.id]===true})})).filter(x=>x.result.status==='calculated'&&['instant','coupon','cashback'].includes(x.offer.kind));
    let best=reward===null?-Infinity:reward+waiver;
    for(const x of eligible){const value=x.offer.stacking==='exclusive'?x.result.discount:!pointsOnly&&reward!==null?reward+waiver+x.result.discount:-Infinity;if(value>best){best=value;appliedOffer=x.offer;}}
    if(appliedOffer){if(appliedOffer.stacking==='exclusive'){reward=best;waiver=0;pointsOnly=false;}else reward=best-waiver;notes.push('Verified '+appliedOffer.kind+' offer '+appliedOffer.id+' applied with '+appliedOffer.stacking+' stacking. No other offer combined.');}
@@ -82,6 +87,6 @@ function compare(input,state={}){
  return {results,points,outcomes,unknown:outcomes.filter(o=>!['calculated','points'].includes(o.status)).map(o=>o.card),amount,country,currency:market.currency};
 }
 function round(n){return Math.round((n+Number.EPSILON)*100)/100;}
-const api={wallet,rules,sources,markets,compare};
+const api={wallet,rules,sources,markets,merchantBrands,compare};
 if(typeof module!=='undefined')module.exports=api;else root.Compass=api;
 })(typeof window!=='undefined'?window:globalThis);

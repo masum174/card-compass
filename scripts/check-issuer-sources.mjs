@@ -9,6 +9,7 @@ export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
   if(!evidence.length){missing.push({id:card.id,name:card.name});continue;}
   for(const url of evidence){if(!urls.has(url))urls.set(url,[]);if(!urls.get(url).includes(card.id))urls.get(url).push(card.id);}
  }
+ for(const brand of catalog.merchantBrands||[])for(const url of brand.sources||[])if(!urls.has(url))urls.set(url,[]);
  const records=[];
  const queue=[...urls];
  async function worker(){
@@ -34,7 +35,7 @@ export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
   }
  }
  await Promise.all(Array.from({length:Math.min(4,queue.length)},worker));
- return {checkedAt:new Date().toISOString(),notice:'Page fetches and hashes are review signals, not approval of reward rules. Dynamic page content can change without a reward-policy change.',records,missingSources:missing};
+ return {checkedAt:new Date().toISOString(),notice:'Page fetches and hashes are review signals, not approval of reward rules. Dynamic page content can change without a reward-policy change.',records:records.map(r=>({...r,brands:(catalog.merchantBrands||[]).filter(b=>b.sources?.includes(r.url)).map(b=>b.id)})),missingSources:missing};
 }
 const root=fileURLToPath(new URL('../',import.meta.url));
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
@@ -45,7 +46,7 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  catalog.benefitSources=Object.fromEntries(catalog.wallet.map(card=>[card.id,[...new Set(intelligence.benefits.filter(b=>b.card===card.id).flatMap(b=>b.sources))]]));
  const report=await checkSources(catalog,{previous});
  await writeFile(path.join(dir,'history-'+report.checkedAt.replace(/[:.]/g,'-')+'.json'),JSON.stringify(report,null,2)+'\n');
- const candidates=report.records.filter(r=>r.reviewRequired).map(r=>({url:r.url,cards:r.cards,sha256:r.sha256,numericSignals:r.numericSignals,status:'manual-verification-required',proposedRuleChanges:[]}));
+ const candidates=report.records.filter(r=>r.reviewRequired).map(r=>({url:r.url,cards:r.cards,brands:r.brands,sha256:r.sha256,numericSignals:r.numericSignals,status:'manual-verification-required',proposedRuleChanges:[]}));
  await writeFile(path.join(dir,'candidate-updates.json'),JSON.stringify({checkedAt:report.checkedAt,candidates,notice:'Source changes only; no financial rule changes are approved or inferred.'},null,2)+'\n');
  await writeFile(path.join(dir,'latest.json'),JSON.stringify(report,null,2)+'\n');
  const summary={cards:catalog.wallet.length,sourceUrls:report.records.length,missingSources:report.missingSources.length,statuses:{}};

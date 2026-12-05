@@ -33711,6 +33711,304 @@
       "step": 100,
       "pointsOnly": true,
       "effectiveFrom": "2026-12-01"
+    },
+    {
+      "id": "merchant-review-neu-westside",
+      "card": "neu",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2% NeuCoins · Westside eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "neu-cycle-total",
+          "cap": 25000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-0"
+      ],
+      "capBucket": "neu-tata"
+    },
+    {
+      "id": "merchant-review-neu-croma",
+      "card": "neu",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2% NeuCoins · Croma eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "neu-cycle-total",
+          "cap": 25000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-19"
+      ],
+      "capBucket": "neu-tata"
+    },
+    {
+      "id": "merchant-review-neu-bigbasket",
+      "card": "neu",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": 1000,
+      "period": "calendar month",
+      "label": "2% NeuCoins · BigBasket eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-plus-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "neu-cycle-total",
+          "cap": 25000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31001,
+      "brands": [
+        "merchant-122"
+      ],
+      "capBucket": "neu-grocery"
+    },
+    {
+      "id": "merchant-review-neu-zudio",
+      "card": "neu",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "label": "2% NeuCoins · Zudio eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ. Zudio eligibility is conflicting across official sources; apply only after transaction-specific confirmation. NeuCoins cannot be spent at Zudio.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.tataneu.com/creditcard/",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.zudio.com/pages/terms-conditions"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "neu-cycle-total",
+          "cap": 25000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-1"
+      ],
+      "capBucket": "neu-tata",
+      "requires": "tata-partner-confirmed"
+    },
+    {
+      "id": "merchant-review-in-hdfc-tata-neu-infinity-westside",
+      "card": "in-hdfc-tata-neu-infinity",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": null,
+      "period": "uncapped",
+      "label": "5% NeuCoins · Westside eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "in-hdfc-tata-neu-infinity-cycle-total",
+          "cap": 50000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-0"
+      ],
+      "capBucket": "in-hdfc-tata-neu-infinity-tata"
+    },
+    {
+      "id": "merchant-review-in-hdfc-tata-neu-infinity-croma",
+      "card": "in-hdfc-tata-neu-infinity",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": null,
+      "period": "uncapped",
+      "label": "5% NeuCoins · Croma eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "in-hdfc-tata-neu-infinity-cycle-total",
+          "cap": 50000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-19"
+      ],
+      "capBucket": "in-hdfc-tata-neu-infinity-tata"
+    },
+    {
+      "id": "merchant-review-in-hdfc-tata-neu-infinity-bigbasket",
+      "card": "in-hdfc-tata-neu-infinity",
+      "merchants": [
+        "grocery"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.05,
+      "cap": 2000,
+      "period": "calendar month",
+      "label": "5% NeuCoins · BigBasket eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.hdfc.bank.in/credit-cards/tata-neu-infinity-hdfc-bank-credit-card"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "in-hdfc-tata-neu-infinity-cycle-total",
+          "cap": 50000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31001,
+      "brands": [
+        "merchant-122"
+      ],
+      "capBucket": "in-hdfc-tata-neu-infinity-grocery"
+    },
+    {
+      "id": "merchant-review-in-hdfc-tata-neu-infinity-zudio",
+      "card": "in-hdfc-tata-neu-infinity",
+      "merchants": [
+        "retail"
+      ],
+      "methods": [
+        "pos"
+      ],
+      "rate": 0.05,
+      "cap": null,
+      "period": "uncapped",
+      "label": "5% NeuCoins · Zudio eligible partner purchase",
+      "note": "Restricted Tata redemption value, not cash or an instant discount. Eligible non-EMI direct-card payments and recognized merchant/terminal IDs only. Claim/expiry, shared card caps and issuer exclusions apply. No extra NeuPass rewards stacked. Values are estimates before issuer per-component integer posting; final NeuCoins may differ. Zudio eligibility is conflicting across official sources; apply only after transaction-specific confirmation. NeuCoins cannot be spent at Zudio.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.tataneu.com/creditcard/",
+          "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+          "https://www.zudio.com/pages/terms-conditions"
+        ]
+      },
+      "benefitKind": "restricted",
+      "limits": [
+        {
+          "bucket": "in-hdfc-tata-neu-infinity-cycle-total",
+          "cap": 50000,
+          "period": "statement cycle"
+        }
+      ],
+      "priority": 31000,
+      "brands": [
+        "merchant-1"
+      ],
+      "capBucket": "in-hdfc-tata-neu-infinity-tata",
+      "requires": "tata-partner-confirmed"
     }
   ],
   "sources": {
@@ -33820,7 +34118,7 @@
   "currency": "INR",
   "checkedAt": "2026-11-30",
   "schemaVersion": 3,
-  "version": "2026-12-05.2",
+  "version": "2026-12-05.3",
   "markets": [
     {
       "country": "IN",
@@ -34151,6 +34449,1507 @@
           "method": "online"
         }
       ]
+    }
+  ],
+  "merchantBrands": [
+    {
+      "id": "merchant-0",
+      "name": "Westside",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "partner-evidence",
+      "sources": [
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf"
+      ],
+      "note": "HDFC lists this Tata partner. Non-EMI direct-card earn requires an eligible merchant/terminal ID. No extra NeuPass loyalty reward is stacked; UPI has separate lower rates.",
+      "offerNotes": [],
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "merchant-1",
+      "name": "Zudio",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [
+        "https://www.tataneu.com/creditcard/",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+        "https://www.zudio.com/pages/terms-conditions"
+      ],
+      "note": "Tata Neu marketing lists Zudio, but HDFC’s published partner-brand annexure omits it. Partner-rate eligibility needs confirmation for the exact transaction. Zudio says NeuCoins cannot be redeemed at its stores; earning and redeeming are different.",
+      "offerNotes": [],
+      "allowedMethods": [
+        "pos",
+        "upi",
+        "neuupi"
+      ],
+      "checkedAt": "2026-12-05",
+      "confirmation": "Confirm only if the issuer or your transaction-specific terms establish partner-rate eligibility at Zudio. Tata ownership alone does not establish it."
+    },
+    {
+      "id": "merchant-2",
+      "name": "Pantaloons",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-3",
+      "name": "Reliance Trends",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-4",
+      "name": "Max Fashion",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-5",
+      "name": "Lifestyle",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-6",
+      "name": "Shoppers Stop",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-7",
+      "name": "H&M",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-8",
+      "name": "Zara",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-9",
+      "name": "Uniqlo",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-10",
+      "name": "Marks & Spencer",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-11",
+      "name": "Levi’s",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-12",
+      "name": "Fabindia",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-13",
+      "name": "Nike",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-14",
+      "name": "Adidas",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-15",
+      "name": "Puma",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-16",
+      "name": "Skechers",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-17",
+      "name": "Bata",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-18",
+      "name": "Decathlon",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-19",
+      "name": "Croma",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "partner-evidence",
+      "sources": [
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf"
+      ],
+      "note": "HDFC lists this Tata partner. Non-EMI direct-card earn requires an eligible merchant/terminal ID. No extra NeuPass loyalty reward is stacked; UPI has separate lower rates.",
+      "offerNotes": [],
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "merchant-20",
+      "name": "Reliance Digital",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-21",
+      "name": "Vijay Sales",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-22",
+      "name": "Apple",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-23",
+      "name": "Samsung",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-24",
+      "name": "IKEA",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-25",
+      "name": "Pepperfry",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-26",
+      "name": "Urban Ladder",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-27",
+      "name": "Lenskart",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-28",
+      "name": "DMart",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [
+        "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dmart-offer"
+      ],
+      "note": "In-store grocery-category estimate; actual store terminal MCC and reward-cap availability matter. DMart Ready online purchases are a separate channel.",
+      "offerNotes": [
+        {
+          "status": "expired",
+          "end": "2021-06-30",
+          "title": "Historical ICICI 5% DMart campaign",
+          "source": "https://www.icici.bank.in/offers/credit-n-debit-card-ofr/dmart-offer",
+          "note": "Expired 30 June 2021. Not included in recommendations."
+        }
+      ],
+      "allowedMethods": [
+        "pos",
+        "upi",
+        "neuupi"
+      ],
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "merchant-29",
+      "name": "Reliance Smart",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-30",
+      "name": "Smart Bazaar",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-31",
+      "name": "Ratnadeep",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-32",
+      "name": "Vijetha",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-33",
+      "name": "More",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-34",
+      "name": "Spencer’s",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-35",
+      "name": "Domino’s",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-36",
+      "name": "Pizza Hut",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-37",
+      "name": "KFC",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-38",
+      "name": "McDonald’s",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-39",
+      "name": "Burger King",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-40",
+      "name": "Subway",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-41",
+      "name": "Starbucks",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-42",
+      "name": "Third Wave Coffee",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-43",
+      "name": "Barbeque Nation",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-44",
+      "name": "Paradise",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-45",
+      "name": "Haldiram’s",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-46",
+      "name": "BPCL petrol pump",
+      "country": "IN",
+      "category": "bpcl",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-47",
+      "name": "HPCL petrol pump",
+      "country": "IN",
+      "category": "hpcl",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-48",
+      "name": "Other fuel station",
+      "country": "IN",
+      "category": "otherfuel",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-49",
+      "name": "Amazon · regular shopping",
+      "country": "IN",
+      "category": "amazon",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-50",
+      "name": "Flipkart",
+      "country": "IN",
+      "category": "flipkart",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-51",
+      "name": "Myntra",
+      "country": "IN",
+      "category": "myntra",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-52",
+      "name": "Swiggy food delivery",
+      "country": "IN",
+      "category": "swiggy",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-53",
+      "name": "Swiggy Instamart",
+      "country": "IN",
+      "category": "instamart",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-54",
+      "name": "Swiggy Dineout in-app",
+      "country": "IN",
+      "category": "dineout",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-55",
+      "name": "Zomato",
+      "country": "IN",
+      "category": "zomato",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-56",
+      "name": "Uber rides",
+      "country": "IN",
+      "category": "uber",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-57",
+      "name": "BookMyShow",
+      "country": "IN",
+      "category": "bookmyshow",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-58",
+      "name": "Cleartrip",
+      "country": "IN",
+      "category": "cleartrip",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-59",
+      "name": "Cult.fit",
+      "country": "IN",
+      "category": "cultfit",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-60",
+      "name": "Sony LIV",
+      "country": "IN",
+      "category": "sonyliv",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-61",
+      "name": "Tata CLiQ",
+      "country": "IN",
+      "category": "tatacliq",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-62",
+      "name": "Local grocery shop",
+      "country": "IN",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-63",
+      "name": "Restaurant",
+      "country": "IN",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-64",
+      "name": "Other regular retail",
+      "country": "IN",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-65",
+      "name": "EazyDiner / PayEazy",
+      "country": "IN",
+      "category": "eazydiner",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-66",
+      "name": "Direct telecom / utility payment",
+      "country": "IN",
+      "category": "utility-telecom",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-67",
+      "name": "Insurance premium",
+      "country": "IN",
+      "category": "insurance",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-68",
+      "name": "Rent",
+      "country": "IN",
+      "category": "rent",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-69",
+      "name": "Railway / IRCTC",
+      "country": "IN",
+      "category": "railway",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-70",
+      "name": "Standalone supermarket / grocery store",
+      "country": "US",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-71",
+      "name": "Restaurant / eligible food delivery",
+      "country": "US",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-72",
+      "name": "Petrol / gas station",
+      "country": "US",
+      "category": "fuel",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-73",
+      "name": "Drugstore / pharmacy",
+      "country": "US",
+      "category": "drugstore",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-74",
+      "name": "Amazon · regular retail purchase",
+      "country": "US",
+      "category": "amazon",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-75",
+      "name": "Other regular retail",
+      "country": "US",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-76",
+      "name": "Other online retail",
+      "country": "US",
+      "category": "online-retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-77",
+      "name": "Travel booked directly",
+      "country": "US",
+      "category": "travel",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-78",
+      "name": "Chase Travel portal",
+      "country": "US",
+      "category": "chase-travel",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-79",
+      "name": "Standalone supermarket / grocery store",
+      "country": "GB",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-80",
+      "name": "Restaurant / eligible food delivery",
+      "country": "GB",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-81",
+      "name": "Petrol / gas station",
+      "country": "GB",
+      "category": "fuel",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-82",
+      "name": "Drugstore / pharmacy",
+      "country": "GB",
+      "category": "drugstore",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-83",
+      "name": "Amazon · regular retail purchase",
+      "country": "GB",
+      "category": "amazon",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-84",
+      "name": "Other regular retail",
+      "country": "GB",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-85",
+      "name": "Other online retail",
+      "country": "GB",
+      "category": "online-retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-86",
+      "name": "Travel booked directly",
+      "country": "GB",
+      "category": "travel",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-87",
+      "name": "Everyday public transport",
+      "country": "GB",
+      "category": "transport",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-88",
+      "name": "Standalone supermarket / grocery store",
+      "country": "CA",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-89",
+      "name": "Restaurant / eligible food delivery",
+      "country": "CA",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-90",
+      "name": "Petrol / gas station",
+      "country": "CA",
+      "category": "fuel",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-91",
+      "name": "Drugstore / pharmacy",
+      "country": "CA",
+      "category": "drugstore",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-92",
+      "name": "Amazon · regular retail purchase",
+      "country": "CA",
+      "category": "amazon",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-93",
+      "name": "Other regular retail",
+      "country": "CA",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-94",
+      "name": "Other online retail",
+      "country": "CA",
+      "category": "online-retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-95",
+      "name": "Travel booked directly",
+      "country": "CA",
+      "category": "travel",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-96",
+      "name": "Standalone supermarket / grocery store",
+      "country": "SG",
+      "category": "grocery",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-97",
+      "name": "Restaurant / eligible food delivery",
+      "country": "SG",
+      "category": "restaurant",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-98",
+      "name": "Petrol / gas station",
+      "country": "SG",
+      "category": "fuel",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-99",
+      "name": "Drugstore / pharmacy",
+      "country": "SG",
+      "category": "drugstore",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-100",
+      "name": "Amazon · regular retail purchase",
+      "country": "SG",
+      "category": "amazon",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-101",
+      "name": "Other regular retail",
+      "country": "SG",
+      "category": "retail",
+      "method": "pos",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-102",
+      "name": "Other online retail",
+      "country": "SG",
+      "category": "online-retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-103",
+      "name": "Travel booked directly",
+      "country": "SG",
+      "category": "travel",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-104",
+      "name": "AJIO",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-105",
+      "name": "Savana",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-106",
+      "name": "NEWME",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-107",
+      "name": "Meesho",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-108",
+      "name": "FirstCry",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-109",
+      "name": "Nykaa",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-110",
+      "name": "Tira",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-111",
+      "name": "Bajaj Electronics",
+      "country": "IN",
+      "category": "retail",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-112",
+      "name": "Tanishq",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-113",
+      "name": "Malabar Gold",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-114",
+      "name": "CaratLane",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-115",
+      "name": "Titan",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-116",
+      "name": "Apollo Pharmacy",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-117",
+      "name": "MedPlus",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-118",
+      "name": "Tata 1mg",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-119",
+      "name": "PharmEasy",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-120",
+      "name": "Blinkit",
+      "country": "IN",
+      "category": "grocery",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-121",
+      "name": "Zepto",
+      "country": "IN",
+      "category": "grocery",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-122",
+      "name": "BigBasket",
+      "country": "IN",
+      "category": "grocery",
+      "method": "online",
+      "status": "partner-evidence",
+      "sources": [
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf"
+      ],
+      "note": "HDFC lists this Tata partner. Non-EMI direct-card earn requires an eligible merchant/terminal ID. No extra NeuPass loyalty reward is stacked; UPI has separate lower rates.",
+      "offerNotes": [],
+      "checkedAt": "2026-12-05"
+    },
+    {
+      "id": "merchant-123",
+      "name": "JioMart",
+      "country": "IN",
+      "category": "grocery",
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-124",
+      "name": "MakeMyTrip",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-125",
+      "name": "Goibibo",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-126",
+      "name": "Yatra",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-127",
+      "name": "EaseMyTrip",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-128",
+      "name": "Agoda",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-129",
+      "name": "Booking.com",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-130",
+      "name": "District",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-131",
+      "name": "PVR INOX",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
+    },
+    {
+      "id": "merchant-132",
+      "name": "Cinepolis",
+      "country": "IN",
+      "category": null,
+      "method": "online",
+      "status": "category-suggestion",
+      "sources": [],
+      "note": "Category is a suggestion, not a verified merchant MCC. General card rewards are not a store-specific discount.",
+      "offerNotes": []
     }
   ]
 }

@@ -162,6 +162,7 @@ window.CardCompassApp={applyCatalog(data){
  Compass.wallet.splice(0,Compass.wallet.length,...next.wallet);
  Compass.rules.splice(0,Compass.rules.length,...next.rules);
  Compass.markets.splice(0,Compass.markets.length,...next.markets);
+ Compass.merchantBrands.splice(0,Compass.merchantBrands.length,...(next.merchantBrands||[]));
  for(const key of Object.keys(Compass.sources))delete Compass.sources[key];
  Object.assign(Compass.sources,next.sources);
  state=validate(state);save();drawCoverage();redraw();

@@ -6,3 +6,7 @@
 .directory-filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}.directory-card{border:1px solid var(--line,#d9e2e7);border-radius:18px;padding:20px;min-width:0;overflow-wrap:anywhere}.directory-card h3{margin-top:0}.directory-card .tools{flex-wrap:wrap}.directory-card .tools button{white-space:normal}#wallet-page{align-self:center}#india-rows{margin-top:24px}#india-pagination{font-weight:600}
 
 #india-rows{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}.directory-filter-details{margin:18px 0}.directory-filter-details summary{cursor:pointer;font-weight:600;padding:12px 0}.directory-filter-details[open] .directory-filters{margin:12px 0}
+
+.store-inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}.store-evidence{display:flex;gap:16px;flex-wrap:wrap;margin:14px 0}.merchant-ranked-card{padding:18px 0;border-bottom:1px solid var(--line,#d9e2e7);overflow-wrap:anywhere}.merchant-ranked-card h4{margin:8px 0;font-size:16px}.merchant-rank-group{margin:30px 0}.merchant-rank-group>h3{font-size:19px}#store-form>.primary{margin-top:18px}#store-results>details{margin:22px 0}#store-detail details p{overflow-wrap:anywhere}#store-detail details a{display:inline-block;margin:8px 14px 8px 0}
+
+.store-top-pick{border:1px solid var(--line,#d9e2e7);border-radius:16px;padding:16px;overflow-wrap:anywhere}.store-top-pick p{margin:8px 0}.store-source-details{margin:14px 0 22px}#store-summary{color:var(--muted,#506374)}

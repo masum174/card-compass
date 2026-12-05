@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-05.2",
+  "version": "2026-12-05.3",
   "benefits": [
     {
       "id": "amex-travel-domestic",
@@ -1770,6 +1770,45 @@
       "detail": "Workbook systematically labels Visa/Mastercard/Amex virtual editions as UPI enabled without evidence. These are imported assertions, not verified RuPay credit-card UPI eligibility.",
       "sources": [],
       "verifiedAt": "2026-12-05"
+    },
+    {
+      "id": "zudio-partner-eligibility",
+      "cards": [
+        "neu",
+        "in-hdfc-tata-neu-infinity"
+      ],
+      "verifiedAt": "2026-12-05",
+      "sources": [
+        "https://www.tataneu.com/creditcard/",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/TATA_Neu_List_Brands.pdf",
+        "https://www.zudio.com/pages/terms-conditions"
+      ],
+      "detail": "Tata Neu partner marketing lists Zudio; HDFC published partner annexure omits it. Conditional earning shown separately until transaction-specific eligibility confirmed. Zudio terms exclude NeuCoin redemption, which does not itself exclude card earning."
+    },
+    {
+      "id": "neu-upi-cap-sources",
+      "cards": [
+        "neu",
+        "in-hdfc-tata-neu-infinity"
+      ],
+      "verifiedAt": "2026-12-05",
+      "sources": [
+        "https://www.tataneu.com/creditcard/",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/tata_neu_plus_card_faq.pdf"
+      ],
+      "detail": "Co-brand marketing FAQ mentions 700 NeuCoins UPI cap; HDFC terms/FAQ specify 500. Existing 500 ceiling retained; no direct-card partner acceleration is applied to UPI."
+    },
+    {
+      "id": "neu-integer-posting",
+      "cards": [
+        "neu",
+        "in-hdfc-tata-neu-infinity"
+      ],
+      "verifiedAt": "2026-12-05",
+      "sources": [
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/tata-neu-plus-hdfc-bank-credit-card/pdfs/tata_neu_infinity_card_tnc.pdf"
+      ],
+      "detail": "Infinity terms say nearest round down for base component but examples include nearest-integer rounding. Nominal restricted-value estimates are shown before issuer per-component integer posting, not exact final NeuCoins."
     }
   ],
   "airports": [],
