@@ -44,3 +44,7 @@ Source monitoring covers issuer/card and merchant evidence URLs and records fetc
 ## Reliability
 
 93 Node tests validate all-card outcome completeness, scoped merchant isolation, cap sharing/exhaustion, UPI separation, date/offer expiry, unknown merchants and source validation. Nine backend tests remain intact. Browser checks cover desktop / Android-sized / iPhone-sized widths, in-place store rankings, same-profile auth initialization, offline calculations and directory access, wallet migration/persistence and local profile isolation. Real-device certification and a new live Supabase RLS test are not claimed.
+
+## Confirmed release validation
+
+[GitHub Actions run 47515557546](https://github.com/masum174/card-compass/actions/runs/47515557546) passed for commit `38e43df`: 93 Node tests, 9 backend tests, browser checks at 1440, 390 and 375 pixels including offline merchant ranking, and GitHub Pages deployment. Portable Zudio and directory screenshots are in the browser-artifacts download.
