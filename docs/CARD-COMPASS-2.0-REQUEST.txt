@@ -1,0 +1,1301 @@
+Card Compass 2.0 — Complete Product Enhancement Roadmap
+I would evolve Card Compass into a comprehensive credit card intelligence platform for India, while retaining your existing international comparison functionality.
+
+It should become a single place where users can discover cards, manage their existing cards, maximize rewards, find offers and utilize every eligible complimentary benefit.
+
+Your biggest differentiator should be accuracy, personalization and actionable recommendations, rather than simply having a large credit card database.
+
+1. Complete application navigation
+◈ Card Compass 2.0
+Your ultimate credit card companion
+
+PERSONAL FINANCE
+Dashboard
+
+
+My Wallet
+
+
+Best Card
+
+
+All Cards
+
+
+Compare
+
+
+My Rewards
+
+
+
+EXPLORE BENEFITS
+Shopping
+
+
+Dining
+
+
+Groceries
+
+
+Movies
+
+
+Lounges
+
+
+Golf
+
+
+Fuel
+
+
+Travel
+
+
+Hotels
+
+
+UPI
+
+
+Forex
+
+
+Insurance
+
+
+Freebies
+
+
+Offers
+
+
+Milestones
+
+
+
+MANAGE
+Bills
+
+
+Alerts
+
+
+Wishlist
+
+
+Settings
+
+
+Knowledge
+
+
+Account
+
+
+
+Proposed interface for the enhanced application.
+On mobile, use five main bottom navigation buttons: Home, Compare, Wallet, Benefits and More. The individual benefit tabs can be accessed through the Benefits section, avoiding an overcrowded navigation bar.
+
+2. Personal dashboard
+The home screen should immediately provide useful information without requiring the user to navigate through multiple screens.
+MY PERSONAL DASHBOARDYour credit card overview
+
+
+Active credit cards17
+
+
+Monthly spending budget₹20,000
+
+
+Potential monthly savings₹1,250
+
+
+Upcoming paymentsView bills
+
+
+
+Quick actions
+Shopping
+
+
+Dining
+
+
+Fuel
+
+
+Lounges
+
+
+Movies
+
+
+Golf
+
+
+Offers
+
+
+Find card
+
+
+
+Illustrative dashboard using your approximate portfolio and budget. Savings are estimates, not actual tracked earnings.
+Dashboard requirements
+- Total active and inactive cards.
+- Total credit limits and utilization.
+- Lifetime-free versus paid cards.
+- Monthly and annual savings.
+- Upcoming payment due dates.
+- Unused movie, golf and lounge entitlements.
+- Expiring offers.
+- Upcoming annual fee charges.
+- Latest card benefit changes and devaluations.
+- Frequently used merchants.
+- Quick best-card recommendations.
+- Recently added credit cards.
+- Personalized suggestions for unused benefits.
+
+3. Complete Indian credit card database
+Your current repository has 69 international card entries. The Indian catalog should be expanded systematically, covering available, invitation-only, legacy and discontinued cards separately.
+Bank / issuer	Product families to research
+HDFC Bank	Infinia, Diners, Regalia, Millennia, Swiggy, MoneyBack+, Freedom, Tata Neu, Marriott, PIXEL, business cards
+ICICI Bank	Emeralde, Sapphiro, Rubyx, Coral, Platinum, Amazon Pay, HPCL, MakeMyTrip
+Axis Bank	Magnus, Burgundy, Atlas, Horizon, Reserve, Olympus, Select, Rewards, Privilege, Neo, My Zone, Ace, Airtel, Flipkart
+SBI Card	AURUM, ELITE, PRIME, Cashback, SimplySAVE, SimplyCLICK, BPCL, OCTANE, travel and co-branded cards
+IndusInd Bank	Pinnacle, Legend, Tiger, EazyDiner, Avios, Pioneer and other variants
+BOBCARD	Eterna, Premier, Select, Easy and co-branded cards
+IDFC FIRST Bank	Mayura, Ashva, Wealth, Select, Millennia, Classic, WOW and co-branded cards
+HSBC	Live+, TravelOne, Visa Platinum and premium variants
+American Express	Platinum, Platinum Travel, Platinum Reserve, Gold Charge, Membership Rewards, SmartEarn
+Kotak Mahindra	League, PVR INOX, Royale, Zen, White and other products
+RBL Bank	PLAY, ShopRite, World Safari, IndianOil and other products
+AU Small Finance Bank	ixigo, Zenith, Zenith+, Vetta, LIT and other products
+YES Bank	Marquee, Reserv, Elite, Select and other products
+Federal Bank	Scapia, Celesta, Imperio, Signet and partnerships
+Standard Chartered	Ultimate, Smart, Rewards, EaseMyTrip and other variants
+Other issuers	OneCard, CSB, South Indian Bank, Karnataka Bank, Canara Bank, PNB, Union Bank, Indian Bank, Bank of India, UCO Bank and others
+
+This is a research inventory, not a claim that every named product is currently open for applications.
+Every card must have these fields
+Group	Required information
+Identification	Card name, issuer, country, product variant, network
+Availability	Active, discontinued, invitation-only, legacy
+Fees	Joining fee, annual fee, GST, fee waiver
+Eligibility	Income, employment and relationship requirements where published
+Rewards	Base earning rate, accelerated rate, points multiplier
+Redemption	Cash value, vouchers, airline miles, hotel points
+Travel	Lounge access, forex charges, travel privileges
+Lifestyle	Golf, movies, dining, memberships
+Financial terms	Interest, late fees, cash withdrawal charges
+Milestones	Spend requirements and reward values
+Evidence	Official URL, review date, effective date
+Accuracy	Verified, conditional, conflicting, pending verification
+
+Do not combine Visa, Mastercard, RuPay and American Express variants when their benefits differ.
+
+4. Smart Best Card Finder
+This should be the core feature of Card Compass.
+
+The user should provide only a category, merchant and bill amount. Additional information should be requested only when it affects eligibility.
+Find the best card
+
+My cardsAll cards
+
+Merchant / spending categoryGroceries
+Purchase amount (₹)
+
+Rank 1HSBC Live+
+10.00% estimated reward rate
+₹250.00
+
+
+
+
+Rank 2SBI SimplySAVE
+1.67% estimated reward rate
+₹41.67
+
+
+
+
+Illustrative calculator using selected previously discussed rules. Both modes share the same sample dataset. The production engine must verify all caps, rounding, merchant eligibility and current rates.
+Calculation enhancements
+The engine should consider:
+- Cashback percentage.
+- Reward-point earning blocks and rounding.
+- Cash-equivalent reward value.
+- Airline and hotel redemption value separately.
+- Instant discount.
+- Coupon discount.
+- Minimum purchase amount.
+- Maximum discount cap.
+- Monthly, quarterly and yearly caps.
+- Merchant category codes (MCC).
+- Online versus offline purchases.
+- UPI versus direct card payments.
+- Credit card network restrictions.
+- Weekday and weekend offers.
+- Account-specific eligibility.
+- EMI and non-EMI discounts.
+- Convenience fees.
+- Fuel surcharge waivers.
+- Forex charges.
+- Offer stacking restrictions.
+- Milestone progress.
+- Membership requirements such as Amazon Prime.
+Never simply rank cards by advertised cashback percentage. Rank by the actual estimated net benefit for that transaction.
+
+5. Comprehensive merchant and brand directory
+This is one of the biggest additions I would make to your application.
+Merchant directory
+194 sample entries
+
+Fashion & clothing
+Westside
+Zudio
+Pantaloons
+Reliance Trends
+Max Fashion
+Lifestyle
+Shoppers Stop
+H&M
+Zara
+Uniqlo
+Marks & Spencer
+Levi's
+Allen Solly
+Van Heusen
+Peter England
+Louis Philippe
+US Polo Assn.
+Fabindia
+Biba
+W for Woman
+Manyavar
+Myntra
+AJIO
+Savana
+NEWME
+Snitch
+Bewakoof
+The Souled Store
+
+
+
+Footwear & sports
+Nike
+Adidas
+Puma
+Skechers
+Bata
+Woodland
+Red Tape
+Metro Shoes
+Mochi
+Decathlon
+ASICS
+New Balance
+Campus
+Crocs
+
+
+
+Groceries & supermarkets
+DMart
+Reliance Smart
+Smart Bazaar
+Ratnadeep
+Vijetha
+More
+Spencer's
+FreshToHome
+Licious
+BigBasket
+Blinkit
+Zepto
+Instamart
+JioMart
+
+
+
+Online marketplaces
+Amazon
+Flipkart
+Meesho
+Tata CLiQ
+FirstCry
+Snapdeal
+ONDC
+
+
+
+Beauty & personal care
+Nykaa
+Purplle
+Tira
+Sephora
+Health & Glow
+Mamaearth
+Minimalist
+Myntra Beauty
+
+
+
+Electronics & appliances
+Croma
+Reliance Digital
+Vijay Sales
+Bajaj Electronics
+Apple
+Samsung
+OnePlus
+Xiaomi
+iQOO
+Dell
+HP
+Lenovo
+ASUS
+Sony
+LG
+Bosch
+IFB
+
+
+
+Restaurants & cafés
+Swiggy
+Zomato
+EazyDiner
+District
+Domino's
+Pizza Hut
+KFC
+McDonald's
+Burger King
+Subway
+Starbucks
+Third Wave Coffee
+Barbeque Nation
+Absolute Barbecues
+Chutneys
+Paradise
+Bikanervala
+Haldiram's
+
+
+
+Travel & flights
+MakeMyTrip
+Goibibo
+Cleartrip
+EaseMyTrip
+Yatra
+ixigo
+Agoda
+Booking.com
+Skyscanner
+IRCTC
+redBus
+AbhiBus
+IndiGo
+Air India
+Akasa Air
+Emirates
+Qatar Airways
+
+
+
+Hotels & resorts
+Taj
+Vivanta
+Marriott
+ITC Hotels
+Hyatt
+Hilton
+Accor
+Novotel
+Radisson
+Lemon Tree
+OYO
+Club Mahindra
+
+
+
+Movies & subscriptions
+BookMyShow
+District
+PVR INOX
+Cinepolis
+Netflix
+Amazon Prime
+JioHotstar
+Sony LIV
+ZEE5
+Spotify
+YouTube Premium
+
+
+
+Fuel & transport
+BPCL
+HPCL
+IndianOil
+Shell
+Nayara
+Jio-bp
+Uber
+Ola
+Rapido
+Namma Yatri
+FASTag
+
+
+
+Health & fitness
+Apollo Pharmacy
+MedPlus
+Tata 1mg
+PharmEasy
+Netmeds
+Cult.fit
+HealthifyMe
+Decathlon
+
+
+
+Jewellery & accessories
+Tanishq
+Malabar Gold
+Kalyan Jewellers
+Joyalukkas
+CaratLane
+Bluestone
+Mia
+Titan
+Fastrack
+Lenskart
+
+
+
+Home & furniture
+IKEA
+Home Centre
+HomeTown
+Pepperfry
+Urban Ladder
+Wakefit
+Duroflex
+Sleepwell
+
+
+
+Utilities & telecom
+Airtel
+Jio
+Vi
+BSNL
+Electricity
+Water bills
+Gas bills
+Broadband
+DTH
+Insurance
+Education fees
+
+
+
+Proposed merchant coverage. The presence of a brand does not mean a verified card-specific offer is available.
+Merchant database requirements
+Every merchant should have its parent company, aliases, category, country, website, payment channels, applicable MCCs where known and offer history.
+
+For example, selecting Westside should show:
+- Active bank-specific discounts.
+- Applicable credit cards from the user's wallet.
+- Standard offline shopping rewards.
+- Gift voucher savings through authorized portals.
+- Minimum spending requirements.
+- Applicable coupon codes.
+- Online and offline offer differences.
+If no Westside-specific offer is verified, show eligible general shopping rewards instead of inventing an offer.
+
+6. Dedicated domestic and international lounge section
+This should be a separate major feature.
+Airport Lounge Explorer
+Domestic lounges
+Explore Indian airport access
+
+International lounges
+Explore worldwide access
+
+
+Example from your wallet
+IndusInd Pinnacle Visa Signature
+Domestic allowance1/quarter
+
+International allowance1/quarter
+
+
+Domestic: Credit card, subject to spending criteria.
+
+International: Priority Pass, subject to applicable terms.
+Based on your bank-issued welcome letter.
+
+Lounge-specific functionality
+Feature	Description
+Airport search	Search by airport name or IATA code
+Terminal filter	Domestic/international terminal
+Lounge directory	Participating lounge names
+Card eligibility	Show all eligible owned cards
+Access network	Priority Pass, DreamFolks, LoungeKey, Visa, Mastercard, RuPay
+Visit allowance	Monthly, quarterly, yearly or unlimited
+Spend requirement	Previous month/quarter spending threshold
+Guest access	Complimentary or chargeable
+Add-on cards	Separate or shared entitlement
+Access fee	Applicable validation or visit charges
+Lounge usage	Optional tracking of visits used
+Reset dates	Next entitlement renewal
+Operating hours	Where reliably available
+Booking	Official lounge or issuer links
+
+A user traveling from Hyderabad to Delhi should be able to select the airport and terminal and immediately discover which owned cards can provide access, subject to current eligibility.
+
+7. Dedicated golf section
+The Golf tab should cover complimentary games, lessons and golf-related privileges.
+Information	Required functionality
+Golf games	Number of complimentary rounds
+Golf lessons	Complimentary coaching allowance
+Frequency	Monthly, quarterly or annual
+Spend eligibility	Required retail spending
+Golf courses	Participating clubs and cities
+Booking	Advance booking procedure
+Equipment	Whether included or separately charged
+Guest charges	Applicable fee
+Cancellation	Cancellation and no-show charges
+Insurance	Hole-in-one and other applicable coverage
+Availability	Subject to booking slots
+Source	Official golf program terms
+
+Golf Privileges Explorer
+
+Complimentary games
+Golf coaching
+Hyderabad
+My cards
+
+
+IndusInd Pinnacle Visa Signature
+
+Complimentary golf privileges and coaching.
+Exact allowance and participating courses must be verified against the current program terms.Official IndusInd golf portal
+
+
+8. Dedicated movies and entertainment section
+This should be especially useful for users with multiple movie-benefit cards.
+
+Include BookMyShow, District, PVR INOX, Cinepolis and other supported booking channels.
+Required field	Example format
+Benefit type	Free ticket, BOGO, percentage discount
+Discount amount	₹ per ticket or transaction
+Tickets allowed	Number per booking
+Usage limit	Number of bookings per month
+Minimum tickets	Required quantity
+Minimum purchase	Required bill amount
+Booking platform	BookMyShow / District / PVR
+Coupon code	Where officially published
+Card network	Eligible Visa/Mastercard/Amex variants
+Convenience charges	Included or excluded
+Offer quota	First-come-first-served if applicable
+Expiry	Offer validity
+Spend threshold	Previous spending if required
+
+The calculator should accept the number of tickets and individual ticket price and show the cheapest total booking amount across eligible cards.
+
+9. Dedicated dining section
+Include both general restaurant cashback and restaurant-specific discounts.
+Dining features
+- EazyDiner and PayEazy offers.
+- Swiggy Dineout.
+- Zomato and District dining offers.
+- Hotel dining discounts.
+- Buffet and fine dining discounts.
+- Food delivery cashback.
+- Complimentary dining memberships.
+- Restaurant-specific promotions.
+- Minimum bill requirements.
+- Maximum discount limits.
+- City and restaurant filters.
+The engine should compare final payable amounts, not just advertised discounts. For example, a 20% dining discount capped at ₹500 may be better than a 10% cashback card for certain bills, but not for every transaction.
+
+10. Dedicated fuel optimization section
+Support all major petrol pump brands, including BPCL, HPCL, IndianOil, Shell, Nayara and Jio-bp.
+Fuel savings calculator
+Illustrative SBI BPCL Regular exampleFuel purchase₹2,000
+
+
+
+
+Estimated reward value
+
+₹65.00
+
+Conditional surcharge waiver
+
+₹20.00
+
+Total potential benefit
+₹85.00
+
+Assumes eligible BPCL fuel, unused caps and qualifying surcharge. GST and other charges are excluded.
+The fuel engine should distinguish reward points, direct cashback, surcharge reversal, eligible petrol pump terminals, fuel wallets, transaction size restrictions and redemption methods.
+
+It should also recommend the best petrol pump and card combination.
+
+11. Travel, hotels and forex
+Create dedicated views for each of these benefits rather than grouping everything under generic travel purchases.
+Section	Information to include
+Flights	Airline offers, booking portals, direct bookings, instant discounts
+Hotels	Hotel discounts, memberships, complimentary nights
+Airline miles	Transfer partners, transfer ratios, annual limits
+Hotel points	Hotel partners, redemption rules
+Forex	Forex markup, GST, foreign transaction costs
+Railways	IRCTC rewards, railway surcharge waivers, railway lounges
+Bus travel	redBus, AbhiBus and applicable portal benefits
+Travel insurance	Trip delay, baggage loss, cancellation and accident cover
+Airport transfers	Complimentary chauffeur or cab services
+Meet and assist	Airport assistance services
+Travel memberships	Priority Pass and applicable loyalty memberships
+
+Travel-point values should be shown separately from guaranteed cashback. Allow users to configure their own estimated value per airline mile or hotel point.
+
+12. Freebies and complimentary benefits
+This could become one of Card Compass's strongest differentiators.
+Movie tickets
+Find eligible cards
+
+Airport lounges
+Find eligible cards
+
+Golf games
+Find eligible cards
+
+Golf lessons
+Find eligible cards
+
+Hotel nights
+Find eligible cards
+
+Dining memberships
+Find eligible cards
+
+OTT subscriptions
+Find eligible cards
+
+Shopping vouchers
+Find eligible cards
+
+Airport transfers
+Find eligible cards
+
+Premium memberships
+Find eligible cards
+
+Concierge
+Find eligible cards
+
+Roadside assistance
+Find eligible cards
+
+Wellness benefits
+Find eligible cards
+
+Travel services
+Find eligible cards
+
+
+Every complimentary privilege should clearly state whether it is unconditional, spending-based, renewal-based, a welcome gift or a temporary promotional offer.
+
+13. UPI credit card section
+The application should include a specific RuPay credit card comparison engine.
+
+Include:
+- RuPay credit card eligibility.
+- Merchant QR payments.
+- Applicable UPI apps.
+- UPI transaction reward rates.
+- Small transaction exclusions.
+- UPI-specific cashback caps.
+- Merchant category restrictions.
+- Unsupported person-to-person payments.
+- Special co-branded UPI reward programs.
+- Differences between physical card and UPI earning rates.
+Your BOBCARD Premier RuPay is an example where the payment route matters.
+
+14. Live Offers Hub
+This should be a central place for discovering currently verified bank offers.
+Offers Hub
+
+Fashion offers
+
+
+Mobile offers
+
+
+Electronics offers
+
+
+Flight offers
+
+
+Hotel offers
+
+
+Restaurant offers
+
+
+Movie offers
+
+
+Grocery offers
+
+
+
+Proposed offers interface; promotions need issuer verification before publication.
+Every offer record needs
+Field	Purpose
+Merchant	Where the offer applies
+Bank	Eligible issuing bank
+Cards	Exact eligible products
+Offer type	Cashback, discount, EMI, voucher
+Discount	Fixed amount or percentage
+Maximum benefit	Discount ceiling
+Minimum spend	Eligibility amount
+Coupon	Applicable code
+Start and end dates	Validity
+Usage frequency	Per card, account or transaction
+Exclusions	Ineligible cards and products
+Stackable	Whether other offers can be combined
+Source	Official terms
+Last verified	Freshness
+Status	Active, expired, upcoming or unverified
+
+Expired offers must automatically disappear from the active recommendations but remain available in offer history.
+
+15. My Wallet enhancements
+The existing checkbox-based wallet is a good starting point, but it needs to become a full card-management interface.
+My Wallet
+INDUSIND PINNACLE
+
+•••• •••• ••••
+
+VISA Signature
+
+IndusInd Pinnacle
+Visa SignatureActive
+Lounges · Golf · Rewards
+
+
+HSBC LIVE+
+
+•••• •••• ••••
+
+HSBC
+
+HSBC Live+
+Cashback credit cardActive
+Groceries · Dining · Delivery
+
+
+SBI BPCL
+
+•••• •••• ••••
+
+BPCL
+
+SBI BPCL Regular
+Fuel credit cardActive
+Fuel · Rewards
+
+Illustrative card tiles, not actual card images or payment credentials.
+Wallet functionality should include exact variants, card nicknames, masked card numbers, expiry dates, card limits, billing dates, due dates, actual annual fees, lifetime-free status, activation status, upgrade history, shared credit limits and personal notes.
+
+Allow users to add a missing card as a custom entry even if it is not yet in the public catalog.
+
+16. Credit card comparison and acquisition advisor
+Apart from recommending which existing card to use, Card Compass should help users decide whether to acquire a new card.
+Comparison features
+- Select two to five cards.
+- Side-by-side reward comparison.
+- Annual fee recovery analysis.
+- Welcome benefits.
+- Lounge and movie benefits.
+- Golf privileges.
+- Forex comparison.
+- Income eligibility.
+- Lifetime-free availability, where confirmed.
+- Estimated yearly savings based on spending patterns.
+- Overlap with existing cards.
+- Upgrade and downgrade alternatives.
+For example, when a user already owns BOBCARD Premier and is considering Eterna, show what additional benefits Eterna brings instead of just listing its advertised benefits.
+
+17. Annual fee and ROI calculator
+Is this paid card worth it?
+Monthly eligible spending₹15,000
+
+
+
+Cashback rate (%)
+
+Monthly reward cap (₹)
+
+Annual fee before GST (₹)
+
+
+
+Annual cashback₹12,000
+
+Annual fee with GST₹1,179
+
+
+Annual net cashback₹10,821
+
+Assumes fully eligible purchases, 18% GST on the fee and no annual fee waiver. Incremental savings versus existing cards should be calculated separately.
+
+18. Bills, spending and reward management
+Make this optional. Some users only want recommendations, while others want complete financial tracking.
+
+Include transaction history, monthly expenditure, statement amounts, payment due dates, outstanding balances, earned cashback, earned points, reward expiry dates, annual spending milestones and fee waiver progress.
+
+Also support manual entry and CSV/Excel statement imports, without requiring users to provide banking passwords or OTPs.
+
+₹0₹3K₹6K₹9K₹12KGroceriesOnline shoppingFood & dining
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Example using your previously provided monthly spending budget.
+19. Smart notifications
+Notifications should be configurable so users only receive useful alerts.
+Notification	Example
+Payment reminder	Credit card statement due soon
+Lounge reset	New quarterly entitlement available
+Movie expiry	Unused monthly movie offer
+Golf reminder	Complimentary coaching entitlement
+Offer alert	Verified bank discount at a preferred merchant
+Milestone	Remaining amount for annual fee waiver
+Reward expiry	Points expiring soon
+Devaluation	Bank reduces cashback or privileges
+New product	Newly launched credit card
+Card expiry	Replacement card expected
+Fee reminder	Annual renewal fee approaching
+
+Do not encourage unnecessary spending just to reach milestones or unlock benefits.
+
+20. Credit card knowledge centre
+Build an educational section covering:
+- Credit card fundamentals.
+- Interest-free periods.
+- Statement dates and due dates.
+- Minimum due versus total outstanding.
+- Credit utilization and credit scores.
+- Credit card rewards.
+- Cashback calculations.
+- Airport lounge usage.
+- Priority Pass charges.
+- Reward-point conversions.
+- Credit card UPI.
+- Forex and dynamic currency conversion.
+- EMI charges.
+- Safe gift voucher purchasing.
+- Annual fee waivers.
+- Card upgrades and closures.
+- Fraud prevention.
+- Legitimate reward optimization strategies.
+- Common mistakes and hidden charges.
+This could also improve the application's usefulness for beginners and public search visibility.
+
+21. AI-powered credit card assistant
+Add a natural-language assistant that uses the verified Card Compass database.
+
+Example questions:
+I am buying clothes worth ₹5,000 at Westside. Which of my cards should I use?
+
+Which of my cards provides international lounge access?
+
+What complimentary benefits do I have this month?
+
+Which card should I use for ₹3,000 petrol at BPCL?
+
+Is BOBCARD Eterna worth adding to my wallet?
+
+The assistant must retrieve applicable structured rules and use the existing deterministic calculation engine.
+
+AI should explain and interpret the rules, not invent cashback rates or independently perform unsupported reward calculations.
+
+22. Data architecture improvements
+Your current project uses catalog.json, catalog-v3.js and a JavaScript comparison engine. Keep that foundation, but separate the increasingly complex datasets.
+#chatgpt-mermaid-_r_1ll_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-_r_1ll_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1ll_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-_r_1ll_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-_r_1ll_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-_r_1ll_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-_r_1ll_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-_r_1ll_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-_r_1ll_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-_r_1ll_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_1ll_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_1ll_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-_r_1ll_ p{margin:0;}#chatgpt-mermaid-_r_1ll_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-_r_1ll_ .label text,#chatgpt-mermaid-_r_1ll_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .node rect,#chatgpt-mermaid-_r_1ll_ .node circle,#chatgpt-mermaid-_r_1ll_ .node ellipse,#chatgpt-mermaid-_r_1ll_ .node polygon,#chatgpt-mermaid-_r_1ll_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .rough-node .label text,#chatgpt-mermaid-_r_1ll_ .node .label text,#chatgpt-mermaid-_r_1ll_ .image-shape .label,#chatgpt-mermaid-_r_1ll_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-_r_1ll_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .rough-node .label,#chatgpt-mermaid-_r_1ll_ .node .label,#chatgpt-mermaid-_r_1ll_ .image-shape .label,#chatgpt-mermaid-_r_1ll_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-_r_1ll_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-_r_1ll_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_1ll_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-_r_1ll_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-_r_1ll_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_1ll_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-_r_1ll_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_1ll_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-_r_1ll_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-_r_1ll_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-_r_1ll_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-_r_1ll_ .icon-shape,#chatgpt-mermaid-_r_1ll_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-_r_1ll_ .icon-shape p,#chatgpt-mermaid-_r_1ll_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-_r_1ll_ .icon-shape .label rect,#chatgpt-mermaid-_r_1ll_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-_r_1ll_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-_r_1ll_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-_r_1ll_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node rect,#chatgpt-mermaid-_r_1ll_ [data-look="neo"].cluster rect,#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-_r_1ll_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-_r_1ll_-gradient);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-_r_1ll_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-_r_1ll_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1ll_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-_r_1ll_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-_r_1ll_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_1ll_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-_r_1ll_ .node tspan[font-weight="normal"],#chatgpt-mermaid-_r_1ll_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-_r_1ll_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .node rect,#chatgpt-mermaid-_r_1ll_ .node circle,#chatgpt-mermaid-_r_1ll_ .node ellipse,#chatgpt-mermaid-_r_1ll_ .node polygon,#chatgpt-mermaid-_r_1ll_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-_r_1ll_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-_r_1ll_ .mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-_r_1ll_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-_r_1ll_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-_r_1ll_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Card Compass UIRecommendation EngineBenefit ExplorerPersonal WalletReward RulesMerchant OffersBenefit CatalogLounge and Golf DirectoryUser ProfilesVerified Card CatalogOfficial Source RegistrySupabase RLSReview and PublishingPipeline
+
+
+
+
+
+Proposed datasets
+Dataset	Purpose
+issuers	Banks and card issuers
+cards	Credit and debit card products
+card_variants	Networks and product variants
+reward_rules	Cashback and earning logic
+redemption_rules	Cash, miles, points and vouchers
+benefits	Golf, movies, lounges and lifestyle
+merchants	Brands, aliases and categories
+offers	Temporary merchant promotions
+airports	Airport and terminal information
+lounges	Participating airport lounges
+golf_courses	Participating golf clubs
+memberships	Complimentary subscription benefits
+milestones	Spending-based rewards
+insurance	Coverage and exclusions
+fees	Charges and waiver conditions
+sources	Official supporting evidence
+benefit_versions	Historical changes
+user_wallet	Personally owned cards
+user_transactions	Optional spending records
+user_benefit_usage	Optional benefit consumption
+
+You do not necessarily need all of these as separate physical database tables initially. They can start as validated JSON datasets and migrate to PostgreSQL when required.
+
+23. Automated data updates and DevOps pipeline
+Considering your existing GitHub Actions implementation, I would extend the pipeline instead of creating unnecessary new infrastructure.
+1. Scheduled source collection
+   Fetch official issuer pages, terms, PDFs and offers.
+2. Change detection
+   Detect changed rates, limits, dates and eligibility conditions.
+3. Candidate extraction
+   Create structured proposed updates with supporting evidence.
+4. Data validation
+   Validate schema, source links, dates, units and reward calculations.
+5. Manual review
+   Approve or reject uncertain changes.
+6. Regression testing
+   Run calculation, eligibility, cap and mobile UI tests.
+7. Catalog publication
+   Publish the validated version through GitHub Actions.
+8. Monitoring
+   Track broken sources, stale rules, failures and devaluations.
+
+DevOps features
+- Scheduled issuer source checks.
+- Persistent source hash history.
+- Meaningful content comparison.
+- Offer expiry validation.
+- Automated candidate pull requests.
+- Manual approval before financial rule publication.
+- Versioned catalog releases.
+- Automatic regression testing.
+- Deployment rollback.
+- Broken source reporting.
+- Stale benefit detection.
+- Dependency vulnerability checks.
+- Secret scanning.
+- Release notes.
+- Deployment health checks.
+Your existing source checker is already a useful foundation for this workflow.
+
+24. Security and privacy improvements
+Since your repository is public and your application could eventually handle personal financial metadata, security should be treated as a major requirement.
+Security requirement	Implementation direction
+Authentication	Supabase Auth
+User isolation	Row-level security
+Sensitive credentials	Separate trusted password manager
+API secrets	Server-side environment variables
+Transport security	HTTPS
+Session management	Secure authentication flow
+Data validation	Strict schemas
+XSS protection	Safe rendering and escaping
+Content Security Policy	Restrict executable scripts and connections
+Dependency integrity	Pin and review external dependencies
+Rate limiting	Authentication, feedback and APIs
+Data export	User-controlled backups
+Data deletion	Delete account and associated data
+Privacy policy	Clearly explain collected information
+Audit logging	Administrative data changes
+
+Do not store CVVs, full card numbers, card PINs, OTPs or internet banking credentials in the public repository, normal browser storage or ordinary Supabase wallet records.
+
+The application can remain extremely useful without taking on the risks of being a payment credential vault.
+
+25. Mobile app and offline functionality
+You do not need to immediately build separate Android and iOS applications.
+
+Make Card Compass an installable PWA first.
+Android
+Install from supported browser
+
+iPhone
+Add to Home Screen
+
+
+PWA requirements
+- Web app manifest.
+- Service worker.
+- App icons.
+- Responsive mobile interface.
+- Offline reward calculations.
+- Cached verified catalog.
+- Catalog version management.
+- Update notification.
+- Dark mode.
+- Accessible text and controls.
+- Fast initial loading.
+- Offline indicator.
+- Last successful data synchronization date.
+The application should remain usable with the last verified catalog when internet access is unavailable.
+
+26. Testing and accuracy requirements
+Given that incorrect calculations could cost users money, the project needs comprehensive automated testing.
+Test category	Coverage
+Unit testing	Reward formulas and eligibility
+Boundary testing	Minimum spends and maximum caps
+Regression testing	Known verified examples
+Merchant testing	Online/offline and category mappings
+Variant testing	Visa, Mastercard, RuPay, Amex
+Currency testing	Country and currency separation
+Offer testing	Start dates, expiry and usage limits
+Lounge testing	Quarter resets and guest eligibility
+Golf testing	Games and lesson limits
+Security testing	Authentication and user isolation
+Mobile testing	Android and iPhone screen sizes
+Offline testing	PWA caching and calculations
+Accessibility	Keyboard navigation and readable contrast
+Performance	Large catalog search and ranking
+
+One specific improvement to review in your existing engine is its selection of the first matching eligible reward rule. As the catalog grows, explicit rule priority, overlap detection and benefit stacking logic will be important to avoid incorrect recommendations.
+
+27. Admin portal
+Build a restricted administrator interface that allows you to manage the platform without manually editing large JSON files.
+Admin functionality	Purpose
+Add issuer	Register a new bank
+Add card	Create a product record
+Manage variants	Associate networks and card types
+Add reward rule	Configure cashback and caps
+Add benefit	Configure lounge, movie and golf privileges
+Add merchant	Create brand and alias mappings
+Add offer	Publish verified promotions
+Review sources	Inspect changed issuer terms
+Preview calculations	Test before publishing
+Approve updates	Control financial data publication
+Import data	CSV, Excel and JSON
+Export catalog	Download master dataset
+Rollback	Restore previous catalog version
+Feedback management	Review user-reported inaccuracies
+
+The admin portal should require separate authorization from normal user accounts.
+
+28. Technology stack
+I would avoid a full rewrite at this stage.
+Component	Recommendation
+Existing UI	Retain and modularize
+Frontend language	JavaScript, gradually migrate complex modules to TypeScript
+Frontend framework	Consider React if UI complexity becomes difficult to manage
+Calculation engine	Existing deterministic JavaScript engine
+Database	Supabase PostgreSQL
+Authentication	Existing Supabase Auth
+Offline storage	IndexedDB
+Mobile installation	PWA
+Static hosting	Existing GitHub Pages
+Backend	Existing Python service or Supabase Edge Functions where needed
+Automation	GitHub Actions
+Unit testing	Existing Node.js test runner
+Browser testing	Playwright
+Data validation	JSON Schema or equivalent typed validation
+Monitoring	GitHub Actions reports and application error monitoring
+AI assistant	Retrieval over verified structured data
+
+You can keep initial infrastructure costs low. External API usage, email delivery, database growth and large-scale monitoring may introduce costs later.
+
+29. Implementation roadmap and priorities
+1
+
+
+
+Phase 1 · P0Data accuracy and Indian catalog
+Correct existing calculation and variant issues
+
+Add HSBC Live+ and missing Indian cards
+
+Expand merchant directory
+
+Establish verified card and benefit schemas
+
+Add effective dates and source references
+
+
+
+2
+
+
+
+Phase 2 · P0Benefits encyclopedia
+Dedicated lounges section
+
+Dedicated golf and movie sections
+
+Dining, fuel, travel, UPI and forex sections
+
+Insurance, memberships and freebies
+
+Card-level benefits pages
+
+
+
+3
+
+
+
+Phase 3 · P1Intelligent recommendations
+Advanced best-card finder
+
+Merchant-specific offer engine
+
+Multiple card rankings
+
+Cash versus travel redemption
+
+Card acquisition and ROI comparison
+
+
+
+4
+
+
+
+Phase 4 · P1Personal wallet experience
+Personal dashboard
+
+Editable owned-card details
+
+Optional benefit usage tracking
+
+Bills and reward tracking
+
+Notification preferences
+
+
+
+5
+
+
+
+Phase 5 · P1Mobile and automation
+Installable PWA
+
+Offline calculations
+
+Scheduled source checks
+
+Admin portal
+
+Catalog publishing and rollback
+
+
+
+6
+
+
+Phase 6 · P2Advanced platform capabilities
+AI credit card assistant
+
+Airport and golf course directories
+
+Advanced analytics
+
+Multi-country catalog expansion
+
+Public product readiness
+
+
+
+
+
+30. Interactive development checklist
+Card Compass development tracker
+0/41
+
+
+
+0% completed in this checklist
+Core database
+[ ] Complete Indian issuer inventory
+[ ] Research card product variants
+[ ] Verify reward rates and redemption values
+[ ] Verify fees, caps and exclusions
+[ ] Add official sources and effective dates
+[ ] Maintain discontinued card records
+
+Benefits
+[ ] Domestic lounge finder
+[ ] International lounge finder
+[ ] Golf games and coaching
+[ ] Movie ticket calculator
+[ ] Dining offers
+[ ] Fuel rewards and waivers
+[ ] Travel and hotel benefits
+[ ] Forex comparison
+[ ] UPI rewards
+[ ] Insurance and memberships
+
+Merchant intelligence
+[ ] Comprehensive merchant directory
+[ ] Merchant aliases and categories
+[ ] Online/offline payment distinction
+[ ] Verified merchant offers
+[ ] Offer expiry and stacking rules
+[ ] Multiple-card benefit ranking
+
+User experience
+[ ] Personal dashboard
+[ ] Enhanced card wallet
+[ ] Card comparison
+[ ] Annual fee ROI calculator
+[ ] Reward and bill tracking
+[ ] Smart notifications
+[ ] Dark mode
+[ ] Mobile PWA
+[ ] Offline functionality
+
+Engineering
+[ ] Modular data schemas
+[ ] Rule conflict detection
+[ ] Admin dashboard
+[ ] Scheduled source monitoring
+[ ] Manual approval workflow
+[ ] Regression tests
+[ ] Browser tests
+[ ] Security review
+[ ] Catalog versioning and rollback
+[ ] Documentation
+ Copy development checklist
+
+My recommended product vision
+
+Card Compass
+The right card. For every spend. Every benefit.
+Discover • Compare • Save • Maximize
+I would position Card Compass as more than a cashback calculator or credit card comparison website. It should become a credit card encyclopedia, personal wallet manager, offer discovery platform and intelligent rewards optimizer.
+
+Your immediate priority should be accurate Indian card coverage and dedicated benefit sections, followed by merchant-specific offers and personalization. A smaller verified database is more valuable than thousands of unverified records.

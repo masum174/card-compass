@@ -21,6 +21,7 @@ function validateCatalog(data){
  }
  for(const rule of data.rules){
   if(!rule||!cards.has(rule.card)||typeof rule.id!=='string'||rules.has(rule.id))fail('missing card or duplicate rule');rules.add(rule.id);
+  if(rule.priority!==undefined&&(!Number.isSafeInteger(rule.priority)||rule.priority<0))fail('invalid rule priority');
   const market=markets.get(cards.get(rule.card).country);
   if(!Array.isArray(rule.merchants)||!rule.merchants.length||rule.merchants.some(x=>!market.merchantIds.has(x))||!Array.isArray(rule.methods)||!rule.methods.length||rule.methods.some(x=>!['pos','online','upi','neuupi'].includes(x)))fail('merchant/payment route missing');
   if(typeof rule.rate!=='number'||!Number.isFinite(rule.rate)||rule.rate<0||rule.rate>1||!(rule.cap===null||(typeof rule.cap==='number'&&Number.isFinite(rule.cap)&&rule.cap>=0)))fail('invalid rate or cap');
@@ -43,6 +44,7 @@ function validateCatalog(data){
   const key=rule.capBucket||rule.id,value=JSON.stringify([rule.card,rule.cap,rule.period]);
   if(buckets.has(key)&&buckets.get(key)!==value)fail('inconsistent shared cap');buckets.set(key,value);
  }
+ for(let i=0;i<data.rules.length;i++)for(let j=i+1;j<data.rules.length;j++){const a=data.rules[i],b=data.rules[j];if(a.card===b.card&&a.priority!==undefined&&a.priority===b.priority&&a.requires===b.requires&&a.merchants.some(m=>b.merchants.includes(m))&&a.methods.some(m=>b.methods.includes(m)))fail('ambiguous rule overlap');}
  return data;
 }
 if(typeof module!=='undefined')module.exports={validateCatalog};else root.CardCatalogValidation={validateCatalog};

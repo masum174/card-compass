@@ -81,3 +81,6 @@ test('HDFC metal/premium variants do not inherit a fuel waiver from a different 
  assert.equal(calculate('millennia',{merchant:'bpcl',amount:3000}).results[0].waiver,30);
  assert.equal(calculate('in-hdfc-infinia-metal-edition',{merchant:'bpcl',amount:6000}).results[0].waiver,60);
 });
+
+test('explicit priority preserves intended rewards when storage order changes',()=>{const before=calculate('millennia',{merchant:'amazon',method:'online'}).results[0].reward;const saved=[...c.rules];try{c.rules.reverse();assert.equal(calculate('millennia',{merchant:'amazon',method:'online'}).results[0].reward,before);}finally{c.rules.splice(0,c.rules.length,...saved);}});
+test('inactive owned cards are excluded in wallet mode',()=>assert.equal(c.compare(purchase('legend'),{...only('legend'),walletOnly:true,portfolio:{legend:{active:false}}}).results.length,0));

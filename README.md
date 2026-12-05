@@ -2,6 +2,14 @@
 
 Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.
 
+## Card Compass 2.0 implementation
+
+The full requested roadmap is preserved in docs/CARD-COMPASS-2.0-REQUEST.txt. Version 0.8.0 ships the first working foundation, not the entire roadmap. See docs/2.0-STATUS.md for implemented and outstanding work.
+
+New: Home / Compare / Wallet / Explore / More navigation, a searchable category-suggestion merchant directory, optional wallet metadata and manual spending/reward/benefit records, an annual-fee planning calculator, explicit reward priority/overlap validation, dark appearance, and installable offline comparisons. Existing international issuing markets remain available. Personal data is never stored in service-worker caches.
+
+Browser checks: install Playwright separately and run `PLAYWRIGHT_MODULE=/absolute/path/to/playwright TEST_URL=http://localhost:4180 node scripts/test-browser-foundation.cjs` with the local server running. Checks include merchant fallback, wallet metadata, offline reload and mobile overflow. The browser script is optional; unit tests have no dependency installation requirement.
+
 ## Current state
 
 - 69 card entries in five issuing markets.

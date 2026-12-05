@@ -11,6 +11,6 @@
   status.textContent='Bundled starter catalog · shared update unavailable. Rules checked '+window.CompassCatalog.checkedAt+'.';
  }
  try{
-  for(const path of ['engine.js','app.js','rules-client.js','feedback.js','auth.js'])await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=path+'?v=0.7.0';script.onload=()=>{if(path==='app.js')document.querySelector('#form button[type=submit]').disabled=false;resolve();};script.onerror=reject;document.body.appendChild(script);});
+  for(const path of ['merchants.js','engine.js','app.js','rules-client.js','feedback.js','auth.js','workspace.js','portfolio.js'])await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=path+'?v=0.8.0';script.onload=()=>{if(path==='app.js')document.querySelector('#form button[type=submit]').disabled=false;resolve();};script.onerror=reject;document.body.appendChild(script);});
  }catch{status.textContent='App files could not load. Reload the page or check the deployment.';}
 })();

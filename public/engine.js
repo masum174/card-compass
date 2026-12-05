@@ -13,11 +13,12 @@ function compare(input,state={}){
  if(!merchant)return {error:'Choose a merchant or category available in '+market.name+'.'};
  if(!['pos','online','upi','neuupi'].includes(input.method))return {error:'Choose a supported payment method.'};
  if(input.date&&weekend(input.date)===null)return {error:'Choose a valid purchase date.'};
- const active=wallet.filter(c=>c.country===country&&c.currency===market.currency&&(!input.cardType||input.cardType==='all'||c.type===input.cardType)&&!(state.disabled||[]).includes(c.id));
+ const active=wallet.filter(c=>(!state.walletOnly||state.portfolio?.[c.id]?.active!==false)&&c.country===country&&c.currency===market.currency&&(!input.cardType||input.cardType==='all'||c.type===input.cardType)&&!(state.disabled||[]).includes(c.id));
  const results=[],points=[],outcomes=[];
  function remaining(bucket,cap){const used=state.used?.[bucket];if(used!==undefined&&used!==''&&(!Number.isFinite(Number(used))||Number(used)<0))throw Error('Reward-cap usage must be a non-negative number.');return {amount:cap===null?Infinity:Math.max(0,cap-Number(used||0)),assumed:cap!==null&&(used===undefined||used==='')};}
  try{for(const card of active){
   const candidates=rules.filter(r=>r.card===card.id&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
+  candidates.sort((a,b)=>(b.priority||0)-(a.priority||0)||a.id.localeCompare(b.id));
   const rule=candidates.find(r=>!r.requires||input.eligibility?.[r.requires]===true);
   const override=(input.offers||[]).find(o=>o.card===card.id);
   let reward=null,waiver=0,notes=[],assumption=false,pointsOnly=false;

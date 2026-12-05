@@ -3,7 +3,7 @@
  const config=window.CARD_COMPASS_CONFIG||{},el=id=>document.getElementById(id),app=window.CardCompassApp;
  const status=text=>{el('account-status').textContent=text;};
  let client,user=null,epoch=0,ready=false,pending=null,saving=null;
- function lock(value){['wallet','form','country'].forEach(id=>{if(el(id))el(id).inert=value;});}
+ function lock(value){['wallet','form','country','home','more','explore'].forEach(id=>{if(el(id))el(id).inert=value;});}
  function signedIn(value){el('signed-out').classList.toggle('hidden',value);el('signed-in').classList.toggle('hidden',!value);}
  async function flush(){
   if(saving)return saving;

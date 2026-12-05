@@ -20,3 +20,5 @@ test('old clients cannot opt into a catalog whose reward units they would mispri
 test('v3 bundle matches the published JSON and legacy fallback remains v2-safe',()=>{
  const current=require('../public/catalog-v3.js'),legacy=require('../public/catalog.js');assert.deepEqual(current,catalog);assert.equal(legacy.schemaVersion,2);assert.ok(legacy.rules.every(r=>!r.pointsOnly&&!r.waiverModel&&!r.monthlyTier));
 });
+
+test('ambiguous equal-priority overlaps are rejected',()=>{const data=copy(),a=data.rules.find(r=>r.id==='millennia-partner'),b=data.rules.find(r=>r.id==='millennia-base');b.priority=a.priority;assert.throws(()=>validateCatalog(data),/ambiguous rule overlap/);});

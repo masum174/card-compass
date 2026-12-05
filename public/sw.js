@@ -1,0 +1,6 @@
+const CACHE='compass-shell-0.8.0';
+const files=['./','index.html','styles.css?v=0.8.0','catalog-v3.js?v=0.8.0','config.js?v=0.8.0','catalog-validation.js?v=0.8.0','bootstrap.js?v=0.8.0',...['merchants','engine','app','rules-client','feedback','auth','workspace','portfolio'].map(x=>x+'.js?v=0.8.0'),'manifest.webmanifest','icon.svg'];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(files))));
+self.addEventListener('message',e=>{if(e.data==='ACTIVATE')self.skipWaiting();});
+// Keep older shell caches until their open clients have finished. Never cache account/API responses.
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(self.registration.scope.replace(location.origin,'')))return;const relative=u.pathname.slice(new URL(self.registration.scope).pathname.length);if(e.request.mode==='navigate'){e.respondWith(fetch(e.request).catch(()=>caches.open(CACHE).then(c=>c.match('index.html'))));return;}if(!files.some(f=>new URL(f,self.registration.scope).href===u.href))return;e.respondWith(caches.open(CACHE).then(async c=>(await c.match(e.request))||fetch(e.request)));});

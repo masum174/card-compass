@@ -1498,7 +1498,8 @@
           "https://www.idfcfirst.bank.in/credit-card/millennia"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 10000
     },
     {
       "id": "bpcl-fuel",
@@ -1523,7 +1524,8 @@
           "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html"
         ]
       },
-      "capBucket": "bpcl-fuel"
+      "capBucket": "bpcl-fuel",
+      "priority": 9999
     },
     {
       "id": "millennia-partner",
@@ -1556,7 +1558,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "capBucket": "millennia-partner"
+      "capBucket": "millennia-partner",
+      "priority": 9998
     },
     {
       "id": "swiggy-app",
@@ -1582,7 +1585,8 @@
         ]
       },
       "capBucket": "swiggy-app",
-      "minAmount": 249
+      "minAmount": 249,
+      "priority": 9997
     },
     {
       "id": "amazon-shop",
@@ -1607,7 +1611,8 @@
         ]
       },
       "capBucket": "amazon-shop",
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9996
     },
     {
       "id": "flipkart-fk",
@@ -1630,7 +1635,8 @@
           "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf"
         ]
       },
-      "capBucket": "flipkart-fk"
+      "capBucket": "flipkart-fk",
+      "priority": 9995
     },
     {
       "id": "flipkart-myntra",
@@ -1653,7 +1659,8 @@
           "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf"
         ]
       },
-      "capBucket": "flipkart-myntra"
+      "capBucket": "flipkart-myntra",
+      "priority": 9994
     },
     {
       "id": "flipkart-cleartrip",
@@ -1676,7 +1683,8 @@
           "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf"
         ]
       },
-      "capBucket": "flipkart-cleartrip"
+      "capBucket": "flipkart-cleartrip",
+      "priority": 9993
     },
     {
       "id": "neu-upi",
@@ -1713,7 +1721,8 @@
           "cap": 25000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9992
     },
     {
       "id": "us-wf-standard",
@@ -1744,7 +1753,8 @@
           "https://creditcards.wellsfargo.com/active-cash-credit-card/"
         ]
       },
-      "capBucket": "us-wf-standard"
+      "capBucket": "us-wf-standard",
+      "priority": 9991
     },
     {
       "id": "us-quicksilver-standard",
@@ -1775,7 +1785,8 @@
           "https://www.capitalone.com/credit-cards/quicksilver/"
         ]
       },
-      "capBucket": "us-quicksilver-standard"
+      "capBucket": "us-quicksilver-standard",
+      "priority": 9990
     },
     {
       "id": "us-freedom-dining",
@@ -1801,7 +1812,8 @@
           "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0509_Web.pdf"
         ]
       },
-      "capBucket": "us-freedom-dining"
+      "capBucket": "us-freedom-dining",
+      "priority": 9989
     },
     {
       "id": "us-freedom-travel",
@@ -1826,7 +1838,8 @@
           "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0509_Web.pdf"
         ]
       },
-      "capBucket": "us-freedom-travel"
+      "capBucket": "us-freedom-travel",
+      "priority": 9988
     },
     {
       "id": "us-freedom-standard",
@@ -1856,7 +1869,8 @@
           "https://asset.chase.com/content/dam/card/rulesregulations/en/RPA0509_Web.pdf"
         ]
       },
-      "capBucket": "us-freedom-standard"
+      "capBucket": "us-freedom-standard",
+      "priority": 9987
     },
     {
       "id": "gb-barclay-standard",
@@ -1887,7 +1901,8 @@
           "https://www.barclaycard.co.uk/personal/credit-cards/barclaycard-rewards"
         ]
       },
-      "capBucket": "gb-barclay-standard"
+      "capBucket": "gb-barclay-standard",
+      "priority": 9986
     },
     {
       "id": "gb-amazon-shopping",
@@ -1913,7 +1928,8 @@
         ]
       },
       "capBucket": "gb-amazon-shopping",
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9985
     },
     {
       "id": "gb-amazon-standard",
@@ -1945,7 +1961,8 @@
         ]
       },
       "capBucket": "gb-amazon-standard",
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9984
     },
     {
       "id": "ca-simplycash-fuel",
@@ -1970,7 +1987,8 @@
           "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/50426700_104135_SC_SCP_CMA_EN_final.pdf"
         ]
       },
-      "capBucket": "ca-simplycash-fuel"
+      "capBucket": "ca-simplycash-fuel",
+      "priority": 9983
     },
     {
       "id": "ca-simplycash-grocery",
@@ -1996,7 +2014,8 @@
         ]
       },
       "fallbackRate": 0.0125,
-      "capBucket": "ca-simplycash-grocery"
+      "capBucket": "ca-simplycash-grocery",
+      "priority": 9982
     },
     {
       "id": "ca-simplycash-standard",
@@ -2026,7 +2045,8 @@
           "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/50426700_104135_SC_SCP_CMA_EN_final.pdf"
         ]
       },
-      "capBucket": "ca-simplycash-standard"
+      "capBucket": "ca-simplycash-standard",
+      "priority": 9981
     },
     {
       "id": "ca-simplycash-preferred-fuel",
@@ -2051,7 +2071,8 @@
           "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/Sep-2026-CMA-FCAC-Buckslip/50464123-50498176-0926-Simplycash-Preferred-Online-CMA-EN.pdf"
         ]
       },
-      "capBucket": "ca-simplycash-preferred-fuel"
+      "capBucket": "ca-simplycash-preferred-fuel",
+      "priority": 9980
     },
     {
       "id": "ca-simplycash-preferred-grocery",
@@ -2077,7 +2098,8 @@
         ]
       },
       "fallbackRate": 0.02,
-      "capBucket": "ca-simplycash-preferred-grocery"
+      "capBucket": "ca-simplycash-preferred-grocery",
+      "priority": 9979
     },
     {
       "id": "ca-simplycash-preferred-standard",
@@ -2107,7 +2129,8 @@
           "https://www.americanexpress.com/content/dam/amex/ca/en/legal/cardmember-agreement/pdf/Sep-2026-CMA-FCAC-Buckslip/50464123-50498176-0926-Simplycash-Preferred-Online-CMA-EN.pdf"
         ]
       },
-      "capBucket": "ca-simplycash-preferred-standard"
+      "capBucket": "ca-simplycash-preferred-standard",
+      "priority": 9978
     },
     {
       "id": "sg-citi-standard",
@@ -2139,7 +2162,8 @@
           "https://www.citibank.com.sg/credit-cards/cashback/cashback-plus-card/pdf/cashback-plus-card-members-agreement.pdf"
         ]
       },
-      "capBucket": "sg-citi-standard"
+      "capBucket": "sg-citi-standard",
+      "priority": 9977
     },
     {
       "id": "sg-sc-standard",
@@ -2171,7 +2195,8 @@
           "https://www.sc.com/content/dam/sc/sg/en/terms-and-conditions/docs/scb-cc-tc.pdf"
         ]
       },
-      "capBucket": "sg-sc-standard"
+      "capBucket": "sg-sc-standard",
+      "priority": 9976
     },
     {
       "id": "sg-amex-standard",
@@ -2205,7 +2230,8 @@
       },
       "capBucket": "sg-amex-standard",
       "amountRound": 1,
-      "roundDown": 0.01
+      "roundDown": 0.01,
+      "priority": 9975
     },
     {
       "id": "in-sbi-cashback-online",
@@ -2239,7 +2265,8 @@
           "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf"
         ]
       },
-      "capBucket": "in-sbi-cashback-online"
+      "capBucket": "in-sbi-cashback-online",
+      "priority": 9974
     },
     {
       "id": "in-sbi-cashback-offline",
@@ -2273,7 +2300,8 @@
           "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf"
         ]
       },
-      "capBucket": "in-sbi-cashback-offline"
+      "capBucket": "in-sbi-cashback-offline",
+      "priority": 9973
     },
     {
       "id": "in-hdfc-debit-retail",
@@ -2299,7 +2327,8 @@
         "sources": [
           "https://www.hdfc.bank.in/debit-cards/easyshop-platinum-debit-card"
         ]
-      }
+      },
+      "priority": 9972
     },
     {
       "id": "in-hdfc-debit-bills",
@@ -2324,7 +2353,8 @@
         "sources": [
           "https://www.hdfc.bank.in/debit-cards/easyshop-platinum-debit-card"
         ]
-      }
+      },
+      "priority": 9971
     },
     {
       "id": "gb-chase-debit-cashback",
@@ -2352,7 +2382,8 @@
           "https://www.chase.co.uk/gb/en/support/cashback-general-faq/"
         ]
       },
-      "capBucket": "gb-chase-debit-cashback"
+      "capBucket": "gb-chase-debit-cashback",
+      "priority": 9970
     },
     {
       "id": "coral-v-retail",
@@ -2388,7 +2419,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9969
     },
     {
       "id": "coral-v-grocery",
@@ -2413,7 +2445,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9968
     },
     {
       "id": "coral-v-bills",
@@ -2439,7 +2472,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9967
     },
     {
       "id": "coral-v-transport",
@@ -2464,7 +2498,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9966
     },
     {
       "id": "coral-r-retail",
@@ -2500,7 +2535,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9965
     },
     {
       "id": "coral-r-grocery",
@@ -2525,7 +2561,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9964
     },
     {
       "id": "coral-r-bills",
@@ -2551,7 +2588,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9963
     },
     {
       "id": "coral-r-transport",
@@ -2576,7 +2614,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/coral-credit-card"
         ]
-      }
+      },
+      "priority": 9962
     },
     {
       "id": "neo-retail",
@@ -2614,7 +2653,8 @@
         "sources": [
           "https://www.axis.bank.in/cards/credit-card/axis-bank-neo-credit-card"
         ]
-      }
+      },
+      "priority": 9961
     },
     {
       "id": "simplysave-bonus",
@@ -2642,7 +2682,8 @@
         "sources": [
           "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html"
         ]
-      }
+      },
+      "priority": 9960
     },
     {
       "id": "simplysave-base",
@@ -2681,7 +2722,8 @@
         "sources": [
           "https://www.sbicard.com/en/personal/credit-cards/simplysave-sbi-card.html"
         ]
-      }
+      },
+      "priority": 9959
     },
     {
       "id": "millennia-base",
@@ -2723,7 +2765,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
-      }
+      },
+      "priority": 9958
     },
     {
       "id": "sbi-save-surcharge",
@@ -2755,7 +2798,8 @@
         "cap": 100,
         "bucket": "sbi-save-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9957
     },
     {
       "id": "swiggy-online",
@@ -2782,7 +2826,8 @@
           "https://www.hdfc.bank.in/tamil/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-18092026.pdf"
         ]
       },
-      "minAmount": 100
+      "minAmount": 100,
+      "priority": 9956
     },
     {
       "id": "swiggy-other",
@@ -2816,7 +2861,8 @@
           "https://www.hdfc.bank.in/tamil/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/swiggy-hdfc-bank-credit-card/pdf/terms-and-conditions-swiggy-hdfc-bank-credit-card-18092026.pdf"
         ]
       },
-      "minAmount": 100
+      "minAmount": 100,
+      "priority": 9955
     },
     {
       "id": "amazon-other",
@@ -2856,7 +2902,8 @@
           "https://www.icici.bank.in/about-us/news-room/2025/amazon-pay-and-icici-bank-renew-partnership-enhance-indias-most-adopted-co-branded-credit-card"
         ]
       },
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9954
     },
     {
       "id": "flipkart-preferred",
@@ -2881,7 +2928,8 @@
         "sources": [
           "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf"
         ]
-      }
+      },
+      "priority": 9953
     },
     {
       "id": "flipkart-other",
@@ -2915,7 +2963,8 @@
         "sources": [
           "https://www.axis.bank.in/docs/default-source/default-document-library/cashback-tncs---final.pdf"
         ]
-      }
+      },
+      "priority": 9952
     },
     {
       "id": "flipkart-surcharge",
@@ -2947,7 +2996,8 @@
         "cap": 400,
         "bucket": "flipkart-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9951
     },
     {
       "id": "rubyx-a-retail",
@@ -2983,7 +3033,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
         ]
-      }
+      },
+      "priority": 9950
     },
     {
       "id": "rubyx-a-surcharge",
@@ -3015,7 +3066,8 @@
         "cap": 500,
         "bucket": "rubyx-a-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9949
     },
     {
       "id": "rubyx-m-retail",
@@ -3051,7 +3103,8 @@
         "sources": [
           "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
         ]
-      }
+      },
+      "priority": 9948
     },
     {
       "id": "rubyx-m-surcharge",
@@ -3083,7 +3136,8 @@
         "cap": 500,
         "bucket": "rubyx-m-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9947
     },
     {
       "id": "hpcl-points",
@@ -3124,7 +3178,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9946
     },
     {
       "id": "bob-base",
@@ -3164,7 +3219,8 @@
           "https://www.bobcard.co.in/credit-card-types/premier"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9945
     },
     {
       "id": "bob-dining",
@@ -3189,7 +3245,8 @@
         ]
       },
       "step": 100,
-      "fallbackRate": 0.005
+      "fallbackRate": 0.005,
+      "priority": 9944
     },
     {
       "id": "bob-surcharge",
@@ -3221,7 +3278,8 @@
         "cap": 250,
         "bucket": "bob-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9943
     },
     {
       "id": "legend-base",
@@ -3264,7 +3322,8 @@
         ]
       },
       "weekendRate": 0.01,
-      "step": 100
+      "step": 100,
+      "priority": 9942
     },
     {
       "id": "pinnacle-base",
@@ -3292,7 +3351,8 @@
           "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9941
     },
     {
       "id": "pinnacle-online",
@@ -3332,7 +3392,8 @@
           "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9940
     },
     {
       "id": "pinnacle-travel",
@@ -3359,7 +3420,8 @@
           "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9939
     },
     {
       "id": "idfc-base",
@@ -3405,7 +3467,8 @@
         "threshold": 20000,
         "rate": 0.0125
       },
-      "step": 200
+      "step": 200,
+      "priority": 9938
     },
     {
       "id": "idfc-surcharge",
@@ -3438,7 +3501,8 @@
         "cap": 200,
         "bucket": "idfc-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9937
     },
     {
       "id": "myzone-points",
@@ -3479,7 +3543,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9936
     },
     {
       "id": "myzone-surcharge",
@@ -3511,7 +3576,8 @@
         "cap": 400,
         "bucket": "myzone-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9935
     },
     {
       "id": "one-points",
@@ -3553,7 +3619,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 50
+      "step": 50,
+      "priority": 9934
     },
     {
       "id": "icici-debit-points",
@@ -3595,7 +3662,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9933
     },
     {
       "id": "in-icici-debit-extra-coral-points",
@@ -3637,7 +3705,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9932
     },
     {
       "id": "in-icici-debit-extra-rubyx-points",
@@ -3679,7 +3748,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9931
     },
     {
       "id": "in-icici-debit-extra-sapphiro-points",
@@ -3721,7 +3791,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9930
     },
     {
       "id": "in-icici-debit-extra-expressions-points",
@@ -3763,7 +3834,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9929
     },
     {
       "id": "idfc-debit-base",
@@ -3790,7 +3862,8 @@
         ]
       },
       "requires": "idfc-salary",
-      "step": 150
+      "step": 150,
+      "priority": 9928
     },
     {
       "id": "idfc-debit-online",
@@ -3829,7 +3902,8 @@
         ]
       },
       "requires": "idfc-salary",
-      "step": 150
+      "step": 150,
+      "priority": 9927
     },
     {
       "id": "scapia-rupay",
@@ -3876,7 +3950,8 @@
         ]
       },
       "minAmount": 500.01,
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9926
     },
     {
       "id": "ixigo-points",
@@ -3905,7 +3980,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9925
     },
     {
       "id": "ixigo-online",
@@ -3947,7 +4023,8 @@
       },
       "pointsOnly": true,
       "step": 200,
-      "maxRate": 0.05
+      "maxRate": 0.05,
+      "priority": 9924
     },
     {
       "id": "ixigo-surcharge",
@@ -3981,7 +4058,8 @@
         "cap": 250,
         "bucket": "ixigo-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9923
     },
     {
       "id": "neu-direct",
@@ -4029,7 +4107,8 @@
           "cap": 25000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9922
     },
     {
       "id": "neu-tata",
@@ -4062,7 +4141,8 @@
           "cap": 25000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9921
     },
     {
       "id": "neu-surcharge",
@@ -4097,7 +4177,8 @@
         "bucket": "neu-waiver",
         "period": "statement cycle"
       },
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9920
     },
     {
       "id": "in-hdfc-infinia-metal-edition-base",
@@ -4139,7 +4220,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 150
+      "step": 150,
+      "priority": 9919
     },
     {
       "id": "in-hdfc-infinia-metal-edition-surcharge",
@@ -4173,7 +4255,8 @@
         "cap": 1000,
         "bucket": "in-hdfc-infinia-metal-edition-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9918
     },
     {
       "id": "in-hdfc-regalia-gold-base",
@@ -4215,7 +4298,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 9917
     },
     {
       "id": "in-hdfc-diners-club-black-metal-base",
@@ -4257,7 +4341,8 @@
           "https://www.hdfc.bank.in/hindi/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/diners-club-black-metal-edition-credit-card/diners-club-metal-tandc.pdf"
         ]
       },
-      "step": 150
+      "step": 150,
+      "priority": 9916
     },
     {
       "id": "in-hdfc-diners-club-privilege-base",
@@ -4299,7 +4384,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 9915
     },
     {
       "id": "in-hdfc-bizblack-metal-base",
@@ -4341,7 +4427,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 150
+      "step": 150,
+      "priority": 9914
     },
     {
       "id": "in-hdfc-bizpower-base",
@@ -4384,7 +4471,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 9913
     },
     {
       "id": "in-hdfc-bizgrow-base",
@@ -4426,7 +4514,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 9912
     },
     {
       "id": "in-hdfc-bizgrow-surcharge",
@@ -4460,7 +4549,8 @@
         "cap": 250,
         "bucket": "in-hdfc-bizgrow-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9911
     },
     {
       "id": "in-hdfc-diners-club-black-metal-dining",
@@ -4495,7 +4585,8 @@
           "cap": 22500,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9910
     },
     {
       "id": "in-hdfc-tata-neu-infinity-base",
@@ -4543,7 +4634,8 @@
           "cap": 50000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9909
     },
     {
       "id": "in-hdfc-tata-neu-infinity-tata",
@@ -4576,7 +4668,8 @@
           "cap": 50000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9908
     },
     {
       "id": "in-hdfc-tata-neu-infinity-surcharge",
@@ -4611,7 +4704,8 @@
         "bucket": "in-hdfc-tata-neu-infinity-waiver",
         "period": "statement cycle"
       },
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9907
     },
     {
       "id": "in-hdfc-moneyback-base",
@@ -4651,7 +4745,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 200
+      "step": 200,
+      "priority": 9906
     },
     {
       "id": "in-hdfc-moneyback-partner",
@@ -4688,7 +4783,8 @@
           "cap": 3750,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9905
     },
     {
       "id": "in-hdfc-moneyback-surcharge",
@@ -4723,7 +4819,8 @@
         "cap": 250,
         "bucket": "in-hdfc-moneyback-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9904
     },
     {
       "id": "in-hdfc-freedom-base",
@@ -4762,7 +4859,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
       },
-      "step": 150
+      "step": 150,
+      "priority": 9903
     },
     {
       "id": "in-hdfc-freedom-partner",
@@ -4798,7 +4896,8 @@
           "cap": 2250,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9902
     },
     {
       "id": "in-hdfc-freedom-surcharge",
@@ -4832,7 +4931,8 @@
         "cap": 250,
         "bucket": "in-hdfc-freedom-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9901
     },
     {
       "id": "in-hdfc-pixel-play-base",
@@ -4876,7 +4976,8 @@
       },
       "minAmount": 100,
       "roundDown": 1,
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9900
     },
     {
       "id": "in-hdfc-pixel-play-surcharge",
@@ -4909,7 +5010,8 @@
         "cap": 250,
         "bucket": "in-hdfc-pixel-play-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9899
     },
     {
       "id": "in-hdfc-pixel-go-base",
@@ -4953,7 +5055,8 @@
       },
       "minAmount": 100,
       "roundDown": 1,
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9898
     },
     {
       "id": "in-hdfc-pixel-go-surcharge",
@@ -4986,7 +5089,8 @@
         "cap": 250,
         "bucket": "in-hdfc-pixel-go-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9897
     },
     {
       "id": "in-axis-select-points",
@@ -5026,7 +5130,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9896
     },
     {
       "id": "in-axis-select-surcharge",
@@ -5058,7 +5163,8 @@
         "cap": 400,
         "bucket": "in-axis-select-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9895
     },
     {
       "id": "in-axis-reserve-points",
@@ -5098,7 +5204,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9894
     },
     {
       "id": "in-axis-reserve-surcharge",
@@ -5130,7 +5237,8 @@
         "cap": 400,
         "bucket": "in-axis-reserve-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9893
     },
     {
       "id": "in-axis-magnus-points",
@@ -5170,7 +5278,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9892
     },
     {
       "id": "in-axis-magnus-surcharge",
@@ -5202,7 +5311,8 @@
         "cap": 400,
         "bucket": "in-axis-magnus-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9891
     },
     {
       "id": "in-axis-magnus-for-burgundy-points",
@@ -5242,7 +5352,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9890
     },
     {
       "id": "in-axis-magnus-for-burgundy-surcharge",
@@ -5274,7 +5385,8 @@
         "cap": 400,
         "bucket": "in-axis-magnus-for-burgundy-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9889
     },
     {
       "id": "in-axis-atlas-points",
@@ -5314,7 +5426,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9888
     },
     {
       "id": "in-axis-atlas-surcharge",
@@ -5346,7 +5459,8 @@
         "cap": 400,
         "bucket": "in-axis-atlas-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9887
     },
     {
       "id": "in-axis-horizon-points",
@@ -5386,7 +5500,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9886
     },
     {
       "id": "in-axis-horizon-surcharge",
@@ -5418,7 +5533,8 @@
         "cap": 400,
         "bucket": "in-axis-horizon-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9885
     },
     {
       "id": "in-axis-olympus-points",
@@ -5458,7 +5574,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9884
     },
     {
       "id": "in-axis-olympus-surcharge",
@@ -5490,7 +5607,8 @@
         "cap": 400,
         "bucket": "in-axis-olympus-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9883
     },
     {
       "id": "in-axis-primus-points",
@@ -5530,7 +5648,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9882
     },
     {
       "id": "in-axis-ace-base",
@@ -5568,7 +5687,8 @@
         "sources": [
           "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
         ]
-      }
+      },
+      "priority": 9881
     },
     {
       "id": "in-axis-ace-food",
@@ -5592,7 +5712,8 @@
         "sources": [
           "https://www.axis.bank.in/cards/credit-card/axis-bank-ace-credit-card"
         ]
-      }
+      },
+      "priority": 9880
     },
     {
       "id": "in-axis-ace-surcharge",
@@ -5624,7 +5745,8 @@
         "cap": 500,
         "bucket": "in-axis-ace-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9879
     },
     {
       "id": "in-axis-airtel-base",
@@ -5664,7 +5786,8 @@
           "https://cug.axis.bank.in/cards/credit-card/airtel-axis-bank-credit-card",
           "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-airtel-cbcc-cvp.pdf"
         ]
-      }
+      },
+      "priority": 9878
     },
     {
       "id": "in-axis-airtel-zomato",
@@ -5690,7 +5813,8 @@
         ]
       },
       "minAmount": 499,
-      "benefitKind": "restricted"
+      "benefitKind": "restricted",
+      "priority": 9877
     },
     {
       "id": "in-axis-airtel-surcharge",
@@ -5723,7 +5847,8 @@
         "cap": 500,
         "bucket": "in-axis-airtel-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9876
     },
     {
       "id": "in-axis-flipkart-super-elite-points",
@@ -5764,7 +5889,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 100
+      "step": 100,
+      "priority": 9875
     },
     {
       "id": "in-axis-flipkart-super-elite-flipkart",
@@ -5791,7 +5917,8 @@
       "pointsOnly": true,
       "step": 100,
       "plusRate": 0.12,
-      "plusCap": 300
+      "plusCap": 300,
+      "priority": 9874
     },
     {
       "id": "in-axis-spicejet-voyage-points",
@@ -5828,7 +5955,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9873
     },
     {
       "id": "in-sbi-simplyclick-base",
@@ -5856,7 +5984,8 @@
           "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/personal/credit-cards/value-savings/simplyclick/simplyclick-sbi-card-rp-tnc.pdf"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9872
     },
     {
       "id": "in-sbi-simplyclick-surcharge",
@@ -5890,7 +6019,8 @@
         "cap": 100,
         "bucket": "in-sbi-simplyclick-waiver",
         "period": "statement cycle"
-      }
+      },
+      "priority": 9871
     },
     {
       "id": "in-sbi-prime-base",
@@ -5929,7 +6059,8 @@
           "https://www.sbicard.com/en/cardholder-agreement.page"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9870
     },
     {
       "id": "in-sbi-prime-categories",
@@ -5957,7 +6088,8 @@
         ]
       },
       "fallbackRate": 0.005,
-      "step": 100
+      "step": 100,
+      "priority": 9869
     },
     {
       "id": "in-sbi-elite-base",
@@ -5997,7 +6129,8 @@
           "https://www.sbicard.com/en/cardholder-agreement.page"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9868
     },
     {
       "id": "in-sbi-elite-categories",
@@ -6024,7 +6157,8 @@
         ]
       },
       "fallbackRate": 0.005,
-      "step": 100
+      "step": 100,
+      "priority": 9867
     },
     {
       "id": "in-sbi-aurum-base",
@@ -6066,7 +6200,8 @@
           "https://www.sbicard.com/en/cardholder-agreement.page"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9866
     },
     {
       "id": "in-sbi-bpcl-octane-base",
@@ -6105,7 +6240,8 @@
           "https://www.sbicard.com/en/cardholder-agreement.page"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9865
     },
     {
       "id": "in-sbi-bpcl-octane-categories",
@@ -6133,7 +6269,8 @@
         ]
       },
       "fallbackRate": 0.0025,
-      "step": 100
+      "step": 100,
+      "priority": 9864
     },
     {
       "id": "bpcl-base",
@@ -6171,7 +6308,8 @@
           "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9863
     },
     {
       "id": "bpcl-categories",
@@ -6198,7 +6336,8 @@
         ]
       },
       "fallbackRate": 0.0025,
-      "step": 100
+      "step": 100,
+      "priority": 9862
     },
     {
       "id": "in-sbi-bpcl-octane-fuel",
@@ -6230,7 +6369,8 @@
         "bucket": "in-sbi-bpcl-octane-waiver",
         "period": "statement cycle"
       },
-      "step": 100
+      "step": 100,
+      "priority": 9861
     },
     {
       "id": "in-hdfc-infinia-metal-edition-grocery",
@@ -6263,7 +6403,8 @@
           "cap": 60000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9860
     },
     {
       "id": "in-hdfc-regalia-gold-grocery",
@@ -6296,7 +6437,8 @@
           "cap": 10000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9859
     },
     {
       "id": "in-hdfc-diners-club-black-metal-grocery",
@@ -6330,7 +6472,8 @@
           "cap": 22500,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9858
     },
     {
       "id": "in-hdfc-diners-club-privilege-grocery",
@@ -6363,7 +6506,8 @@
           "cap": 10000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9857
     },
     {
       "id": "in-hdfc-bizblack-metal-grocery",
@@ -6396,7 +6540,8 @@
           "cap": 45000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9856
     },
     {
       "id": "in-hdfc-bizpower-grocery",
@@ -6430,7 +6575,8 @@
           "cap": 9000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9855
     },
     {
       "id": "in-hdfc-bizgrow-grocery",
@@ -6463,7 +6609,8 @@
           "cap": 3000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9854
     },
     {
       "id": "in-hdfc-moneyback-grocery",
@@ -6497,7 +6644,8 @@
           "cap": 3750,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9853
     },
     {
       "id": "in-hdfc-freedom-grocery",
@@ -6530,7 +6678,8 @@
           "cap": 2250,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9852
     },
     {
       "id": "in-hdfc-tata-neu-infinity-grocery",
@@ -6563,7 +6712,8 @@
           "cap": 50000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9851
     },
     {
       "id": "neu-grocery",
@@ -6596,7 +6746,8 @@
           "cap": 25000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9850
     },
     {
       "id": "in-sbi-simplyclick-online",
@@ -6637,7 +6788,8 @@
         ]
       },
       "step": 100,
-      "fallbackRate": 0.0025
+      "fallbackRate": 0.0025,
+      "priority": 9849
     },
     {
       "id": "in-hdfc-tata-neu-infinity-upi",
@@ -6674,7 +6826,8 @@
           "cap": 50000,
           "period": "statement cycle"
         }
-      ]
+      ],
+      "priority": 9848
     },
     {
       "id": "hpcl-coral-fuel",
@@ -6698,7 +6851,8 @@
           "https://www.icici.bank.in/personal-banking/cards/credit-card/hpcl-super-saver"
         ]
       },
-      "requires": "hpcl-coral"
+      "requires": "hpcl-coral",
+      "priority": 9847
     },
     {
       "id": "hpcl-super-fuel",
@@ -6722,7 +6876,8 @@
           "https://www.icici.bank.in/personal-banking/cards/credit-card/hpcl-super-saver"
         ]
       },
-      "requires": "hpcl-super"
+      "requires": "hpcl-super",
+      "priority": 9846
     },
     {
       "id": "hpcl-super-grocery",
@@ -6748,7 +6903,8 @@
         ]
       },
       "step": 100,
-      "requires": "hpcl-super"
+      "requires": "hpcl-super",
+      "priority": 9845
     },
     {
       "id": "hpcl-coral-grocery",
@@ -6775,7 +6931,8 @@
       },
       "step": 100,
       "pointsOnly": true,
-      "requires": "hpcl-coral"
+      "requires": "hpcl-coral",
+      "priority": 9844
     },
     {
       "id": "legend-bills",
@@ -6803,7 +6960,8 @@
           "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9843
     },
     {
       "id": "pinnacle-bills",
@@ -6832,7 +6990,8 @@
           "https://www.indusind.bank.in/in/en/personal/revision-indusInd-bank-credit-card-rewards-program.html"
         ]
       },
-      "step": 100
+      "step": 100,
+      "priority": 9842
     },
     {
       "id": "in-axis-spicejet-voyage-food-entertainment",
@@ -6859,7 +7018,8 @@
         ]
       },
       "pointsOnly": true,
-      "step": 200
+      "step": 200,
+      "priority": 9841
     },
     {
       "id": "millennia-surcharge",
@@ -6892,7 +7052,8 @@
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/millennia-credit-card/pdf/millennia-tnc-20th-jul26.pdf",
           "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
         ]
-      }
+      },
+      "priority": 9840
     }
   ],
   "sources": {

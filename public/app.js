@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const flags={IN:'🇮🇳',US:'🇺🇸',GB:'🇬🇧',CA:'🇨🇦',SG:'🇸🇬'};
 const flag=country=>flags[country]||country.replace(/[A-Z]/g,c=>String.fromCodePoint(c.charCodeAt(0)+127397));
-const blankState=()=>({country:Compass.markets[0].country,cardType:'all',eligibility:{},spend:{},disabled:Compass.wallet.map(c=>c.id),used:{},walletOnly:false,knownCards:Compass.wallet.map(c=>c.id)});
+const blankState=()=>({country:Compass.markets[0].country,cardType:'all',eligibility:{},spend:{},portfolio:{},ledger:[],disabled:Compass.wallet.map(c=>c.id),used:{},walletOnly:false,knownCards:Compass.wallet.map(c=>c.id)});
 let state=blankState(),storageOK=true,profileKey='card-compass-v2:guest';
 const market=()=>Compass.markets.find(m=>m.country===state.country)||Compass.markets[0];
 const money=n=>new Intl.NumberFormat(market().locale,{style:'currency',currency:market().currency,maximumFractionDigits:2}).format(n);
@@ -19,6 +19,14 @@ function validate(s){
  }
  for(const key of ['chase-eligible','idfc-salary','hpcl-coral','hpcl-super','flipkart-plus','rupay-variant'])next.eligibility[key]=s.eligibility?.[key]===true;
  for(const [key,value] of Object.entries(s.spend||{}))if(Compass.wallet.some(c=>c.id===key)&&(value===''||(Number.isFinite(Number(value))&&Number(value)>=0)))next.spend[key]=value;
+ for(const [id,m] of Object.entries(s.portfolio||{})){
+  if(!Compass.wallet.some(c=>c.id===id)||!m||typeof m!=='object')continue;
+  const meta={nickname:String(m.nickname||'').slice(0,50),active:m.active!==false,ltf:m.ltf===true};
+  for(const key of ['limit','outstanding','annualFee'])if(m[key]!==''&&m[key]!==undefined&&Number.isFinite(+m[key])&&+m[key]>=0&&+m[key]<=100000000)meta[key]=+m[key];
+  if(/^\d{4}-\d{2}-\d{2}$/.test(m.dueDate||''))meta.dueDate=m.dueDate;
+  next.portfolio[id]=meta;
+ }
+ next.ledger=(Array.isArray(s.ledger)?s.ledger:[]).filter(r=>r&&Compass.wallet.some(c=>c.id===r.card)&&['spend','cashback','points','benefit'].includes(r.kind)&&Number.isFinite(+r.amount)&&+r.amount>=0&&+r.amount<=100000000&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')).slice(-1000).map(r=>({id:String(r.id).slice(0,80),card:r.card,kind:r.kind,amount:+r.amount,date:r.date}));
  return next;
 }
 try{const saved=JSON.parse(localStorage.getItem(profileKey));if(saved)state=validate(saved);}catch{storageOK=false;}
@@ -151,5 +159,5 @@ window.CardCompassApp={applyCatalog(data){
  for(const key of Object.keys(Compass.sources))delete Compass.sources[key];
  Object.assign(Compass.sources,next.sources);
  state=validate(state);save();drawCoverage();redraw();
-},getState:()=>JSON.parse(JSON.stringify(state)),setProfile(id,remote){profileKey='card-compass-v2:'+id;try{const local=localStorage.getItem(profileKey);state=remote?validate(remote):local?validate(JSON.parse(local)):blankState();localStorage.setItem(profileKey,JSON.stringify(state));}catch(e){if(remote)throw e;state=blankState();storageOK=false;}redraw();}};
+},updateSettings(patch){state=validate({...state,...patch});save();redraw();},getState:()=>JSON.parse(JSON.stringify(state)),setProfile(id,remote){profileKey='card-compass-v2:'+id;try{const local=localStorage.getItem(profileKey);state=remote?validate(remote):local?validate(JSON.parse(local)):blankState();localStorage.setItem(profileKey,JSON.stringify(state));}catch(e){if(remote)throw e;state=blankState();storageOK=false;}redraw();}};
 drawCoverage();redraw();
