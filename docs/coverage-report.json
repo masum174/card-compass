@@ -407,5 +407,21 @@
     "Public email delivery still requires SMTP configuration.",
     "Browser tests cover local profile isolation, not live Supabase RLS or real Android/iOS hardware.",
     "No bank-linked usage, permanent source-history database or server-authorized admin publishing portal."
-  ]
+  ],
+  "releaseValidation": {
+    "commit": "7daa00e",
+    "ciRun": "https://github.com/masum174/card-compass/actions/runs/47513377493",
+    "nodeTests": 83,
+    "backendTests": 9,
+    "browserViewportWidths": [
+      1440,
+      390,
+      375
+    ],
+    "offlineChecks": "passed",
+    "localProfileIsolation": "passed",
+    "liveSupabaseRLS": "not tested",
+    "realDeviceCertification": "not performed",
+    "pagesDeployment": "success"
+  }
 }

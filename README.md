@@ -1,3 +1,7 @@
+# Card Compass
+
+Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.
+
 ## 0.10.0 workbook import
 
 Open **More → Indian card directory** to search all 1,320 supplied workbook rows. Imported names, networks, editions and statuses remain unverified assertions unless separately sourced. They are selectable without inventing reward calculations. The workbook is not a verified count of issued Indian products.
@@ -6,13 +10,9 @@ The release adds research for 36 products, 74 sourced benefit records, shared go
 
 Reproduce the import with `scripts/extract-india-directory.py INPUT.xlsx data/imports/india-master-directory.json` (Python/openpyxl), then run `node scripts/import-india-directory.mjs`, `node scripts/research-india-benefits.mjs`, `node scripts/publish-catalog.mjs public/catalog.json`, and `node scripts/report-coverage.mjs`. The extraction treats cells as data and never executes workbook content. Review source changes before publishing; this is not automatic financial verification. The original XLSX is unchanged.
 
-# Card Compass
-
-Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.
-
 ## Latest implementation
 
-Version 0.9.0 acceptance evidence and limitations: docs/NEXT-PHASE-ACCEPTANCE.md. Regenerate inventory with `node scripts/report-coverage.mjs`. This release is partial; do not describe the database or Benefits Explorer as exhaustive.
+Version 0.10.0 acceptance evidence and limitations: docs/NEXT-PHASE-ACCEPTANCE.md. Regenerate inventory with `node scripts/report-coverage.mjs`. This release is partial; do not describe the database or Benefits Explorer as exhaustive.
 
 ## Card Compass 2.0 implementation
 

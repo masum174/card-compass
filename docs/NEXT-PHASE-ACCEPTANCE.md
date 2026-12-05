@@ -197,3 +197,7 @@ The family inventory lists every unresearched family. Fees, eligibility, network
 - No bank-linked usage, permanent source-history database or server-authorized admin publishing portal.
 
 Remaining: verify all imported product identities and benefits with issuer evidence; reconcile all networks/editions and obsolete products; populate the remaining benefit types and venue directories; complete verified merchant-offer acquisition/checkout confirmation; custom cards/shared limits/upgrades; restricted admin publishing, permanent source history and rollback. No full card numbers, CVVs, PINs or OTPs are collected by these features.
+
+## Confirmed deployed checks
+
+[GitHub Actions run 47513377493](https://github.com/masum174/card-compass/actions/runs/47513377493) passed for commit `7daa00e`: 83 Node tests, 9 backend tests, and Chromium checks at 1440, 390 and 375 pixels, followed by successful GitHub Pages deployment. Screenshots are in the browser-artifacts download.
