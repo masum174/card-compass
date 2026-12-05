@@ -1,5 +1,5 @@
-const CACHE='compass-shell-0.8.1';
-const files=['./','index.html','styles.css?v=0.8.1','catalog-v3.js?v=0.8.1','config.js?v=0.8.1','catalog-validation.js?v=0.8.1','bootstrap.js?v=0.8.1',...['merchants','engine','app','rules-client','feedback','auth','workspace','portfolio'].map(x=>x+'.js?v=0.8.1'),'manifest.webmanifest','icon.svg'];
+const CACHE='compass-shell-0.9.0';
+const files=['./','index.html','styles.css?v=0.9.0','catalog-v3.js?v=0.9.0','config.js?v=0.9.0','catalog-validation.js?v=0.9.0','bootstrap.js?v=0.9.0',...['intelligence','intelligence-core','benefits','merchants','engine','app','rules-client','feedback','auth','workspace','portfolio'].map(x=>x+'.js?v=0.9.0'),'manifest.webmanifest','icon.svg'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(files))));
 self.addEventListener('message',e=>{if(e.data==='ACTIVATE')self.skipWaiting();});
 // Keep older shell caches until their open clients have finished. Never cache account/API responses.

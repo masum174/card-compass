@@ -2,6 +2,10 @@
 
 Mobile-friendly credit and debit card comparisons. Enter an amount and merchant; choose an issuing country once. Wallet selection is optional and all listed cards can be selected.
 
+## Latest implementation
+
+Version 0.9.0 acceptance evidence and limitations: docs/NEXT-PHASE-ACCEPTANCE.md. Regenerate inventory with `node scripts/report-coverage.mjs`. This release is partial; do not describe the database or Benefits Explorer as exhaustive.
+
 ## Card Compass 2.0 implementation
 
 The full requested roadmap is preserved in docs/CARD-COMPASS-2.0-REQUEST.txt. Version 0.8.0 ships the first working foundation, not the entire roadmap. See docs/2.0-STATUS.md for implemented and outstanding work.

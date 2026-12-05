@@ -1472,6 +1472,107 @@
         "scope": "Base and selected category rewards reviewed. Extra points from account tiers, selected packs, birthday, milestone and temporary checkout offers are excluded unless explicitly shown.",
         "excludedMerchants": []
       }
+    },
+    {
+      "id": "in-hsbc-live-plus-infinite",
+      "name": "HSBC Live+ Visa Infinite",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "issuer": "HSBC",
+      "network": "Visa Infinite",
+      "availability": "available",
+      "fees": {
+        "joining": 999,
+        "annual": 999,
+        "taxIncluded": false,
+        "waiver": null
+      },
+      "eligibility": "Indian resident; published age, income and supported-city conditions apply.",
+      "effectiveFrom": null,
+      "verifiedAt": "2026-12-05",
+      "listingSource": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+      "coverage": {
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hsbc.bank.in/credit-cards/products/live-plus/"
+        ],
+        "scope": "Current named product only; excludes targeted offers, fees and milestone stacking.",
+        "excludedMerchants": [
+          "bpcl",
+          "hpcl",
+          "otherfuel",
+          "rent"
+        ]
+      }
+    },
+    {
+      "id": "in-amex-platinum-travel",
+      "name": "American Express Platinum Travel",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "issuer": "American Express",
+      "network": "American Express",
+      "availability": "applications-paused",
+      "fees": {
+        "joining": 5000,
+        "annual": 5000,
+        "taxIncluded": false,
+        "waiver": null
+      },
+      "eligibility": "New applications currently paused by issuer; existing cardholder terms apply.",
+      "effectiveFrom": null,
+      "verifiedAt": "2026-12-05",
+      "listingSource": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+      "coverage": {
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
+        ],
+        "scope": "Current named product only; excludes targeted offers, fees and milestone stacking.",
+        "excludedMerchants": [
+          "bpcl",
+          "hpcl",
+          "otherfuel",
+          "insurance",
+          "utility-telecom"
+        ]
+      }
+    },
+    {
+      "id": "in-amex-membership-rewards",
+      "name": "American Express Membership Rewards",
+      "country": "IN",
+      "currency": "INR",
+      "type": "credit",
+      "issuer": "American Express",
+      "network": "American Express",
+      "availability": "applications-paused",
+      "fees": {
+        "joining": 1000,
+        "annual": 4500,
+        "taxIncluded": false,
+        "waiver": null
+      },
+      "eligibility": "New applications currently paused by issuer; existing cardholder terms apply.",
+      "effectiveFrom": null,
+      "verifiedAt": "2026-12-05",
+      "listingSource": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/",
+      "coverage": {
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+        ],
+        "scope": "Current named product only; excludes targeted offers, fees and milestone stacking.",
+        "excludedMerchants": [
+          "bpcl",
+          "hpcl",
+          "otherfuel",
+          "insurance",
+          "utility-telecom"
+        ]
+      }
     }
   ],
   "rules": [
@@ -7054,6 +7155,146 @@
         ]
       },
       "priority": 9840
+    },
+    {
+      "id": "in-hsbc-live-plus-infinite-accelerated",
+      "card": "in-hsbc-live-plus-infinite",
+      "merchants": [
+        "grocery",
+        "restaurant",
+        "swiggy",
+        "zomato",
+        "instamart"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.1,
+      "cap": 1200,
+      "period": "statement month",
+      "priority": 19839,
+      "label": "10% eligible category cashback · shared INR 1,200 cap",
+      "note": "Current Visa Infinite product page lists these categories. Issuer MCC exclusions apply; general shopping category is not a merchant-specific offer. Older issuer article still lists INR 1,000 for dining/groceries only; do not apply this variant to an older programme without confirmation. Shopping and utility MCC detail is not yet reconciled, so those routes are withheld rather than generalized.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hsbc.bank.in/credit-cards/products/live-plus/"
+        ]
+      }
+    },
+    {
+      "id": "in-hsbc-live-plus-infinite-base",
+      "card": "in-hsbc-live-plus-infinite",
+      "merchants": [
+        "bookmyshow",
+        "sonyliv",
+        "cleartrip"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.015,
+      "cap": null,
+      "period": "uncapped",
+      "priority": 19838,
+      "label": "1.5% eligible other purchases",
+      "note": "Exclusions apply; no instant discount, coupon or foreign-currency value assumed.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.hsbc.bank.in/credit-cards/products/live-plus/"
+        ]
+      }
+    },
+    {
+      "id": "in-amex-platinum-travel-base",
+      "card": "in-amex-platinum-travel",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "uber",
+        "bookmyshow",
+        "cleartrip",
+        "cultfit",
+        "sonyliv",
+        "tatacliq",
+        "grocery",
+        "restaurant",
+        "retail",
+        "eazydiner",
+        "railway"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "priority": 19837,
+      "label": "1 Membership Rewards point / INR 50 · reward units only",
+      "note": "No cash conversion assumed. Excludes fuel, insurance, utilities, cash and POS EMI. Milestone and welcome benefits are separate.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/"
+        ]
+      },
+      "step": 50,
+      "pointsOnly": true
+    },
+    {
+      "id": "in-amex-membership-rewards-base",
+      "card": "in-amex-membership-rewards",
+      "merchants": [
+        "amazon",
+        "flipkart",
+        "myntra",
+        "swiggy",
+        "instamart",
+        "dineout",
+        "zomato",
+        "uber",
+        "bookmyshow",
+        "cleartrip",
+        "cultfit",
+        "sonyliv",
+        "tatacliq",
+        "grocery",
+        "restaurant",
+        "retail",
+        "eazydiner",
+        "railway"
+      ],
+      "methods": [
+        "pos",
+        "online"
+      ],
+      "rate": 0.02,
+      "cap": null,
+      "period": "uncapped",
+      "priority": 19836,
+      "label": "1 Membership Rewards point / INR 50 · reward units only",
+      "note": "No cash conversion assumed. Excludes fuel, insurance, utilities, cash and POS EMI. Milestone and welcome benefits are separate.",
+      "review": {
+        "status": "source-checked",
+        "checkedAt": "2026-12-05",
+        "sources": [
+          "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
+        ]
+      },
+      "step": 50,
+      "pointsOnly": true
     }
   ],
   "sources": {
@@ -7125,13 +7366,16 @@
     "in-sbi-prime": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-prime.html",
     "in-sbi-elite": "https://www.sbicard.com/en/personal/credit-cards/sbi-card-elite.html",
     "in-sbi-aurum": "https://www.sbicard.com/en/personal/credit-cards/lifestyle/aurum-card.page",
-    "in-sbi-bpcl-octane": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html"
+    "in-sbi-bpcl-octane": "https://www.sbicard.com/en/personal/credit-cards/bpcl-sbi-card-octane.html",
+    "in-hsbc-live-plus-infinite": "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+    "in-amex-platinum-travel": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+    "in-amex-membership-rewards": "https://www.americanexpress.com/in/credit-cards/membership-rewards-card/"
   },
   "country": "IN",
   "currency": "INR",
   "checkedAt": "2026-11-30",
   "schemaVersion": 3,
-  "version": "2026-11-30.6",
+  "version": "2026-12-05.1",
   "markets": [
     {
       "country": "IN",

@@ -1,5 +1,7 @@
 name: Review issuer source changes
 on:
+  schedule:
+    - cron: '30 2 * * 1'
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,9 +13,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/cache/restore@v4
+        with:
+          path: var/issuer-checks
+          key: issuer-history-${{ github.run_id }}
+          restore-keys: issuer-history-
       - run: node scripts/check-issuer-sources.mjs
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: var/issuer-checks
+          key: issuer-history-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
           name: issuer-source-review
-          path: var/issuer-checks/latest.json
-          retention-days: 30
+          path: var/issuer-checks/
+          retention-days: 90

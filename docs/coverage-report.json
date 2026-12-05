@@ -1,0 +1,738 @@
+{
+  "generatedAt": "2026-12-05",
+  "catalogVersion": "2026-12-05.1",
+  "indianCards": 61,
+  "allCards": 72,
+  "cardsByIssuer": {
+    "AU Small Finance Bank": 1,
+    "American Express": 2,
+    "Axis": 15,
+    "BOBCARD": 1,
+    "Federal Bank": 1,
+    "HDFC": 16,
+    "HSBC": 1,
+    "ICICI": 11,
+    "IDFC FIRST": 2,
+    "IndusInd": 2,
+    "OneCard (issuer unspecified)": 1,
+    "SBI": 8
+  },
+  "merchantsByCategory": {
+    "amazon": 1,
+    "bookmyshow": 1,
+    "bpcl": 1,
+    "cleartrip": 1,
+    "cultfit": 1,
+    "dineout": 1,
+    "eazydiner": 1,
+    "entertainment": 3,
+    "flipkart": 1,
+    "grocery": 12,
+    "healthcare": 4,
+    "hpcl": 1,
+    "instamart": 1,
+    "insurance": 1,
+    "jewellery": 4,
+    "myntra": 1,
+    "otherfuel": 1,
+    "railway": 1,
+    "rent": 1,
+    "restaurant": 12,
+    "retail": 37,
+    "sonyliv": 1,
+    "swiggy": 1,
+    "tatacliq": 1,
+    "travel": 6,
+    "uber": 1,
+    "utility-telecom": 1,
+    "zomato": 1
+  },
+  "indianMerchants": 99,
+  "benefitsByType": {
+    "Complimentary memberships": 1,
+    "Domestic airport lounges": 2,
+    "Forex": 1,
+    "Gift vouchers": 1,
+    "International airport lounges": 1,
+    "Milestones": 3,
+    "Welcome and renewal benefits": 1
+  },
+  "verifiedConditionalBenefits": 10,
+  "verifiedActiveOffers": 0,
+  "conflicts": [
+    {
+      "id": "hsbc-cap",
+      "cards": [
+        "in-hsbc-live-plus-infinite"
+      ],
+      "status": "version-conflict",
+      "detail": "Current Visa Infinite page: INR 1,200 cap; older generic HSBC cashback article: INR 1,000. New variant only is modelled.",
+      "sources": [
+        "https://www.hsbc.bank.in/credit-cards/products/live-plus/",
+        "https://www.hsbc.bank.in/credit-cards/how-does-cashback-work/"
+      ]
+    },
+    {
+      "id": "pinnacle-golf",
+      "cards": [
+        "pinnacle"
+      ],
+      "status": "pending-reconciliation",
+      "detail": "Product page lists March 2025 allowances; golf programme has a March 2026 revision. No current golf allowance published by this release.",
+      "sources": [
+        "https://bank.indusind.bank.in/in/en/personal/cards/credit-card/pinnacle-world-credit-card.html",
+        "https://bank.indusind.bank.in/content/dam/indusind-corporate/Other/Golf-T-C-doc.pdf"
+      ]
+    },
+    {
+      "id": "ixigo-online-rate",
+      "cards": [
+        "ixigo"
+      ],
+      "status": "conflicting",
+      "verifiedAt": "2026-11-30",
+      "detail": "Prior review: AU online notice and co-brand benefits disagree (10 versus 5 points per INR 200); a point range is retained.",
+      "sources": [
+        "https://www.au.bank.in/personal-banking/credit-cards/ixigo-au-credit-card",
+        "https://www.au.bank.in/tnc/2025/ixigo-revision-of-ixigo-au-credit-card-usage-terms-condition.pdf",
+        "https://www.ixigo.com/travel-credit-card/rewards-and-benefits"
+      ]
+    },
+    {
+      "id": "bizpower-redemption",
+      "cards": [
+        "in-hdfc-bizpower"
+      ],
+      "status": "conflicting",
+      "verifiedAt": "2026-11-30",
+      "detail": "Prior review: product statement-redemption table and redemption form disagree (INR 0.15 versus INR 0.20); lower product-table value retained.",
+      "sources": [
+        "https://www.hdfc.bank.in/business-credit-cards/biz-power-credit-card",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/forms-centre/credit-cards/Rewards%20Redemption%20Form.pdf",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/biz-power-credit-card/biz-power-rewards-programme-tnc.pdf",
+        "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+      ]
+    },
+    {
+      "id": "bizgrow-redemption",
+      "cards": [
+        "in-hdfc-bizgrow"
+      ],
+      "status": "conflicting",
+      "verifiedAt": "2026-11-30",
+      "detail": "Prior review: product statement-redemption table and redemption form disagree (INR 0.20 versus INR 0.25); lower product-table value retained.",
+      "sources": [
+        "https://www.hdfc.bank.in/business-credit-cards/biz-grow-credit-card",
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/forms-centre/credit-cards/Rewards%20Redemption%20Form.pdf",
+        "https://www.hdfc.bank.in/malayalam/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/personal-mitc/mitc-in-english.pdf"
+      ]
+    }
+  ],
+  "unverifiedProfiles": [
+    {
+      "id": "sbi-save",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "millennia",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "swiggy",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "coral-v",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "coral-r",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "rubyx-a",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "rubyx-m",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "hpcl",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "bob",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "legend",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "idfc",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "myzone",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "flipkart",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "neo",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "amazon",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "one",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "hdfc-debit",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "icici-debit",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "idfc-debit",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "scapia",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "ixigo",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "neu",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "bpcl",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "pinnacle",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-infinia-metal-edition",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-regalia-gold",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-diners-club-black-metal",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-diners-club-privilege",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-tata-neu-infinity",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-moneyback",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-freedom",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-pixel-play",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-pixel-go",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-bizblack-metal",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-bizpower",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-hdfc-bizgrow",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-ace",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-airtel",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-atlas",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-magnus",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-magnus-for-burgundy",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-select",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-reserve",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-horizon",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-olympus",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-primus",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-flipkart-super-elite",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-axis-spicejet-voyage",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-simplyclick",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-prime",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-elite",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-aurum",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-bpcl-octane",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-icici-debit-extra-coral",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-icici-debit-extra-rubyx",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-icici-debit-extra-sapphiro",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-icici-debit-extra-expressions",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    },
+    {
+      "id": "in-sbi-cashback",
+      "missing": [
+        "network",
+        "availability",
+        "fees",
+        "verifiedAt",
+        "effectiveFrom"
+      ]
+    }
+  ],
+  "unimplementedBenefitTypes": [
+    "Railway lounges",
+    "Golf games",
+    "Golf coaching",
+    "Movies and entertainment",
+    "Dining",
+    "Groceries",
+    "Shopping",
+    "Fuel",
+    "Flights",
+    "Hotels",
+    "RuPay UPI",
+    "Insurance",
+    "Airport transfers",
+    "Concierge",
+    "Roadside assistance"
+  ],
+  "securityLimitations": [
+    "Public email delivery still requires custom SMTP.",
+    "No new live Supabase RLS test executed in this release; local profile isolation tested separately.",
+    "No server-authorized admin publishing interface yet.",
+    "Usage and qualification are user-recorded, not bank-connected.",
+    "No automatic personalized offer discovery.",
+    "Old issuer rules retain their prior review dates; they were not all re-verified."
+  ]
+}

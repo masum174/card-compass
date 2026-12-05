@@ -23,3 +23,5 @@ test('issuer review includes product PDFs and additional evidence without duplic
  const urls=[];const report=await checkSources(catalog,{fetchImpl:async url=>{urls.push(url);return new Response('policy');}});
  assert.equal(urls.length,3);assert.equal(report.records.length,3);assert.ok(report.records.every(r=>r.cards.length===1));
 });
+
+test('normalized issuer content distinguishes whitespace-only edits',async()=>{const {checkSources}=await import('../scripts/check-issuer-sources.mjs'),catalog={wallet:[{id:'x',name:'X'}],sources:{x:'https://bank.example/terms'}};const a=await checkSources(catalog,{fetchImpl:async()=>new Response('<main>Reward 10 points</main>',{headers:{'content-type':'text/html'}})});const b=await checkSources(catalog,{previous:{'https://bank.example/terms':a.records[0]},fetchImpl:async()=>new Response('<main> Reward   10 points </main>',{headers:{'content-type':'text/html'}})});assert.equal(b.records[0].semanticChange,false);assert.equal(b.records[0].reviewRequired,false);});

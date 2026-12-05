@@ -30,6 +30,23 @@ jobs:
         run: node --test tests/*.test.cjs
       - name: Verify feedback API
         run: python3 -m unittest discover -s backend -p 'test_*.py'
+      - name: Install pinned browser test runner
+        run: npm install --no-save --package-lock=false --ignore-scripts playwright@1.58.2
+      - name: Install Chromium
+        run: npx playwright install --with-deps chromium
+      - name: Browser checks on desktop and mobile
+        run: |
+          PORT=4180 node server.mjs &
+          trap 'kill $!' EXIT
+          for width in 1440 390 375; do
+            VIEWPORT_WIDTH=$width node scripts/test-browser-foundation.cjs
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-artifacts
+          path: artifacts/
+          if-no-files-found: ignore
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -22,7 +22,14 @@ export async function checkSources(catalog,{fetchImpl=fetch,previous={}}={}){
     for(;;){const {done,value}=await reader.read();if(done)break;bytes+=value.length;if(bytes>2000000){truncated=true;await reader.cancel();break;}chunks.push(value);}
     const hash=createHash('sha256');for(const chunk of chunks)hash.update(chunk);
     const sha256=hash.digest('hex'),old=previous[url];
-    records.push({url,cards,status:truncated?'partial_snapshot':!old?'first_snapshot':old.sha256===sha256?'unchanged':'page_changed',sha256,bytes,truncated,contentType:response.headers.get('content-type')});
+    const isHtml=(response.headers.get('content-type')||'').includes('html');
+    const raw=isHtml?new TextDecoder().decode(Buffer.concat(chunks)):'';
+    const main=raw.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1]||raw;
+    const normalized=main.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,' ').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+    const normalizedSha256=isHtml&&!truncated?createHash('sha256').update(normalized).digest('hex'):null;
+    const numericSignals=isHtml&&!truncated?[...new Set(normalized.match(/\d[\d,.]*(?:%|\s*(?:points|INR|days|months))?/gi)||[])].sort().slice(0,500):null;
+    const semanticChange=old?.normalizedSha256&&normalizedSha256?old.normalizedSha256!==normalizedSha256:null;
+    records.push({url,cards,status:truncated?'partial_snapshot':!old?'first_snapshot':old.sha256===sha256?'unchanged':'page_changed',sha256,normalizedSha256,numericSignals,semanticChange,reviewRequired:semanticChange===true||(!isHtml&&old?.sha256!==sha256),bytes,truncated,contentType:response.headers.get('content-type')});
    }catch(error){records.push({url,cards,status:'fetch_failed',reason:error.name==='TimeoutError'?'timeout':error.message});}
   }
  }
@@ -35,6 +42,9 @@ if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.ur
  const dir=path.join(root,'var/issuer-checks');await mkdir(dir,{recursive:true});
  let previous={};try{const prior=JSON.parse(await readFile(path.join(dir,'latest.json'),'utf8'));previous=Object.fromEntries(prior.records.filter(r=>r.sha256).map(r=>[r.url,r]));}catch{}
  const report=await checkSources(catalog,{previous});
+ await writeFile(path.join(dir,'history-'+report.checkedAt.replace(/[:.]/g,'-')+'.json'),JSON.stringify(report,null,2)+'\n');
+ const candidates=report.records.filter(r=>r.reviewRequired).map(r=>({url:r.url,cards:r.cards,sha256:r.sha256,numericSignals:r.numericSignals,status:'manual-verification-required',proposedRuleChanges:[]}));
+ await writeFile(path.join(dir,'candidate-updates.json'),JSON.stringify({checkedAt:report.checkedAt,candidates,notice:'Source changes only; no financial rule changes are approved or inferred.'},null,2)+'\n');
  await writeFile(path.join(dir,'latest.json'),JSON.stringify(report,null,2)+'\n');
  const summary={cards:catalog.wallet.length,sourceUrls:report.records.length,missingSources:report.missingSources.length,statuses:{}};
  for(const record of report.records)summary.statuses[record.status]=(summary.statuses[record.status]||0)+1;

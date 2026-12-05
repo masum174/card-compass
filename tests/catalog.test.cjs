@@ -1,7 +1,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const {validateCatalog}=require('../public/catalog-validation.js'),catalog=require('../public/catalog.json');
 const copy=()=>JSON.parse(JSON.stringify(catalog));
-test('published catalog has reviewed rules',()=>assert.equal(validateCatalog(copy()).wallet.length,69));
+test('published catalog has reviewed rules',()=>assert.equal(validateCatalog(copy()).wallet.length,72));
 test('duplicate cards are rejected',()=>{const c=copy();c.wallet.push(c.wallet[0]);assert.throws(()=>validateCatalog(c));});
 test('missing reward review is rejected',()=>{const c=copy();delete c.rules[0].review;assert.throws(()=>validateCatalog(c));});
 test('unsafe source links are rejected',()=>{const c=copy();c.sources.bpcl='javascript:alert(1)';assert.throws(()=>validateCatalog(c));});

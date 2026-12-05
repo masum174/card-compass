@@ -1,6 +1,7 @@
 (function(root){
 const catalog=typeof module!=='undefined'?require('./catalog-v3.js'):root.CompassCatalog;
 const {wallet,rules,sources,markets}=catalog;
+const intelligence=typeof module!=='undefined'?require('./intelligence-core.js'):(root.CompassIntelligenceCore||{validate(d){if(d.offers?.length)throw Error('Reload to use offers');return d;},offerValue(){return {status:'unavailable'};}});
 const eligibilityLabels={'chase-eligible':'Confirm this month’s Chase UK cashback qualification.','idfc-salary':'Confirm that this Visa Classic debit card has the Classic Plus corporate salary reward programme.','hpcl-coral':'Choose HPCL Coral as your exact ICICI fuel-card variant.','hpcl-super':'Choose HPCL Super Saver as your exact ICICI fuel-card variant.','rupay-variant':'Confirm the RuPay variant under Optional payment details; a Visa card cannot use credit-card UPI.'};
 function weekend(date){if(!/^\d{4}-\d{2}-\d{2}$/.test(date||''))return null;const d=new Date(date+'T12:00:00Z');if(!Number.isFinite(+d)||d.toISOString().slice(0,10)!==date)return null;return [0,6].includes(d.getUTCDay());}
 function compare(input,state={}){
@@ -15,13 +16,14 @@ function compare(input,state={}){
  if(input.date&&weekend(input.date)===null)return {error:'Choose a valid purchase date.'};
  const active=wallet.filter(c=>(!state.walletOnly||state.portfolio?.[c.id]?.active!==false)&&c.country===country&&c.currency===market.currency&&(!input.cardType||input.cardType==='all'||c.type===input.cardType)&&!(state.disabled||[]).includes(c.id));
  const results=[],points=[],outcomes=[];
+ try{intelligence.validate({benefits:[],offers:input.verifiedOffers||[]},wallet);}catch{return {error:'Published offer data failed validation.'};}
  function remaining(bucket,cap){const used=state.used?.[bucket];if(used!==undefined&&used!==''&&(!Number.isFinite(Number(used))||Number(used)<0))throw Error('Reward-cap usage must be a non-negative number.');return {amount:cap===null?Infinity:Math.max(0,cap-Number(used||0)),assumed:cap!==null&&(used===undefined||used==='')};}
  try{for(const card of active){
   const candidates=rules.filter(r=>r.card===card.id&&r.merchants.includes(input.merchant)&&r.methods.includes(input.method));
   candidates.sort((a,b)=>(b.priority||0)-(a.priority||0)||a.id.localeCompare(b.id));
   const rule=candidates.find(r=>!r.requires||input.eligibility?.[r.requires]===true);
   const override=(input.offers||[]).find(o=>o.card===card.id);
-  let reward=null,waiver=0,notes=[],assumption=false,pointsOnly=false;
+  let reward=null,waiver=0,notes=[],assumption=false,pointsOnly=false,appliedOffer=null;
   if(rule&&!input.excluded){
    let rate=rule.primeRate&&input.prime?rule.primeRate:rule.neuRate&&input.method==='neuupi'?rule.neuRate:rule.plusRate&&input.eligibility?.['flipkart-plus']?rule.plusRate:rule.rate;
    const day=weekend(input.date);
@@ -50,9 +52,15 @@ function compare(input,state={}){
    const w=rule.waiverModel||(rule.waiver?{min:0,max:4000,rate:.01,cap:100,bucket:'bpcl-waiver'}:null);
    if(w&&amount>=w.min&&amount<=w.max){const available=remaining(w.bucket,w.cap);waiver=Math.min(amount*w.rate,available.amount);assumption=assumption||available.assumed;if(available.assumed)notes.push('Assumes the '+w.cap+' '+market.currency+' surcharge-waiver cap is available. GST and fuel transaction fees are excluded.');}
   }
+  if(!override&&!input.excluded){
+   const eligible=(input.verifiedOffers||[]).map(o=>({offer:o,result:intelligence.offerValue(o,{date:input.date,card:card.id,merchant:input.merchant,method:input.method,amount,confirmed:input.offerEligibility?.[o.id]===true})})).filter(x=>x.result.status==='calculated'&&['instant','coupon','cashback'].includes(x.offer.kind));
+   let best=reward===null?-Infinity:reward+waiver;
+   for(const x of eligible){const value=x.offer.stacking==='exclusive'?x.result.discount:!pointsOnly&&reward!==null?reward+waiver+x.result.discount:-Infinity;if(value>best){best=value;appliedOffer=x.offer;}}
+   if(appliedOffer){if(appliedOffer.stacking==='exclusive'){reward=best;waiver=0;pointsOnly=false;}else reward=best-waiver;notes.push('Verified '+appliedOffer.kind+' offer '+appliedOffer.id+' applied with '+appliedOffer.stacking+' stacking. No other offer combined.');}
+  }
   if(override){const value=Number(override.benefit),fee=Number(override.fee||0);if(!Number.isFinite(value)||value<0||!Number.isFinite(fee)||fee<0)throw Error('Confirmed benefits and fees must be non-negative numbers.');reward=value;waiver=0;notes=['Your confirmed total benefit replaces calculated rewards and waivers; no rewards stacked.'];assumption=false;pointsOnly=false;}
   if(reward!==null){
-   const fee=Number(override?.fee||0),result={card,rule,manual:!!override,reward:round(reward),waiver:round(waiver),fee,total:round(reward+waiver-fee),notes,assumption,currency:market.currency,rewardMax:pointsOnly&&rule?.maxRate?round(Math.min((rule.step?Math.floor((amount+1e-8)/rule.step)*rule.step:amount)*rule.maxRate,rule.cap===null?Infinity:Math.max(0,rule.cap-Number(state.used?.[rule.capBucket||rule.id]||0)))):undefined,benefitKind:override?'confirmed':pointsOnly?'points':rule.benefitKind||'cash-equivalent'};
+   const fee=Number(override?.fee||0),result={card,rule,manual:!!override,offer:appliedOffer,reward:round(reward),waiver:round(waiver),fee,total:round(reward+waiver-fee),notes,assumption,currency:market.currency,rewardMax:pointsOnly&&rule?.maxRate?round(Math.min((rule.step?Math.floor((amount+1e-8)/rule.step)*rule.step:amount)*rule.maxRate,rule.cap===null?Infinity:Math.max(0,rule.cap-Number(state.used?.[rule.capBucket||rule.id]||0)))):undefined,benefitKind:override?'confirmed':pointsOnly?'points':rule?.benefitKind||'cash-equivalent'};
    (pointsOnly?points:results).push(result);outcomes.push({card,status:pointsOnly?'points':'calculated',reason:rule?.label||'Confirmed checkout offer'});continue;
   }
   let status='needs-details',reason;

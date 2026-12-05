@@ -13,3 +13,6 @@ __pycache__/
 backend/settings.local
 
 supabase/.temp/
+
+artifacts/
+node_modules/

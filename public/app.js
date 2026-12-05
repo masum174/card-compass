@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const flags={IN:'🇮🇳',US:'🇺🇸',GB:'🇬🇧',CA:'🇨🇦',SG:'🇸🇬'};
 const flag=country=>flags[country]||country.replace(/[A-Z]/g,c=>String.fromCodePoint(c.charCodeAt(0)+127397));
-const blankState=()=>({country:Compass.markets[0].country,cardType:'all',eligibility:{},spend:{},portfolio:{},ledger:[],disabled:Compass.wallet.map(c=>c.id),used:{},walletOnly:false,knownCards:Compass.wallet.map(c=>c.id)});
+const blankState=()=>({country:Compass.markets[0].country,cardType:'all',eligibility:{},spend:{},portfolio:{},ledger:[],benefitUsage:{},disabled:Compass.wallet.map(c=>c.id),used:{},walletOnly:false,knownCards:Compass.wallet.map(c=>c.id)});
 let state=blankState(),storageOK=true,profileKey='card-compass-v2:guest';
 const market=()=>Compass.markets.find(m=>m.country===state.country)||Compass.markets[0];
 const money=n=>new Intl.NumberFormat(market().locale,{style:'currency',currency:market().currency,maximumFractionDigits:2}).format(n);
@@ -27,6 +27,7 @@ function validate(s){
   next.portfolio[id]=meta;
  }
  next.ledger=(Array.isArray(s.ledger)?s.ledger:[]).filter(r=>r&&Compass.wallet.some(c=>c.id===r.card)&&['spend','cashback','points','benefit'].includes(r.kind)&&Number.isFinite(+r.amount)&&+r.amount>=0&&+r.amount<=100000000&&/^\d{4}-\d{2}-\d{2}$/.test(r.date||'')).slice(-1000).map(r=>({id:String(r.id).slice(0,80),card:r.card,kind:r.kind,amount:+r.amount,date:r.date}));
+ for(const [key,value] of Object.entries(s.benefitUsage||{}))if(/^[a-z0-9-]+:[0-9Q-]+$/.test(key)&&Number.isInteger(value)&&value>=0&&value<=1000)next.benefitUsage[key]=value;
  return next;
 }
 try{const saved=JSON.parse(localStorage.getItem(profileKey));if(saved)state=validate(saved);}catch{storageOK=false;}
@@ -110,16 +111,17 @@ function compare(){
   offers.push({card:$('offer-card').value,benefit:$('offer-value').value,fee:$('offer-fee').value});
  }
  if(!$('merchant').value){$('results').innerHTML='<div class="empty"><h2>Choose a supported spending option</h2><p>The previous spend is not supported by your current card selection. Choose an enabled merchant, change your selected cards, or check any account eligibility under Optional payment details.</p></div>';return;}
- const data=Compass.compare({amount:$('amount').value,country:state.country,currency:market().currency,cardType:state.cardType,merchant:$('merchant').value,method:$('method').value,prime:$('prime').checked,date:$('purchase-date').value,excluded:$('excluded').checked,eligibility:state.eligibility,offers},{...state,disabled:state.walletOnly?state.disabled:[]});
+ const data=Compass.compare({amount:$('amount').value,country:state.country,currency:market().currency,cardType:state.cardType,merchant:$('merchant').value,method:$('method').value,verifiedOffers:window.CompassIntelligence?.offers||[],prime:$('prime').checked,date:$('purchase-date').value,excluded:$('excluded').checked,eligibility:state.eligibility,offers},{...state,disabled:state.walletOnly?state.disabled:[]});
  if(data.error){$('results').innerHTML='<div class="empty error">'+esc(data.error)+'</div>';return;}
- const top=data.results[0];let html='';
+ data.results.sort((a,b)=>(a.benefitKind==='restricted')-(b.benefitKind==='restricted')||b.total-a.total);
+ const top=data.results.find(r=>r.benefitKind!=='restricted')||data.results[0];let html='';
  const explain=r=>'<details class="explanation"><summary>Calculation and issuer terms</summary>'+r.notes.map(n=>'<p>'+esc(n)+'</p>').join('')+(r.fee?'<p>Entered fees: '+money(r.fee)+'</p>':'')+(r.rule&&!r.manual?'<p>'+[...new Set(r.rule.review?.sources||[Compass.sources[r.card.id]])].map((url,i)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener">Issuer source '+(i+1)+' ↗</a>').join(' · ')+' · checked '+esc(r.rule.review?.checkedAt||'')+'</p>':'')+'</details>';
  if(top){
   const tied=data.results.filter(r=>r.total===top.total).length>1;
   html='<div class="winner"><div class="eyebrow">'+(top.total<=0?'No positive benefit calculated':tied?'Joint highest estimated value':'Highest estimated value among valued cards')+'</div><h2>'+esc(cardName(top.card))+'</h2><div class="big">'+money(top.total)+'</div><p>estimated value on '+money(data.amount)+(top.benefitKind==='restricted'?' · restricted redemption':'')+'</p><div class="stats"><div><strong>'+money(top.reward)+'</strong>Reward value / confirmed offer</div><div><strong>'+money(top.waiver)+'</strong>Surcharge reversed</div></div></div>';
   html+='<p class="result-context">'+flag(state.country)+' '+market().name+' · '+(state.walletOnly?'Your selected cards':'Listed cards in this market')+'</p>';
   html+='<div class="notice">'+data.results.length+' cash-value estimate(s), '+data.points.length+' points-only calculation(s). '+(data.results.some(r=>r.assumption)?'Check the assumptions shown below. ':'')+'Restricted balances and point estimates are not necessarily cash. Cards shown in reward units may be better depending on redemption. Welcome offers, annual fees, interest, FX and transaction fees are excluded unless entered.</div>';
-  html+='<div class="panel"><h2>Compare estimated values</h2><p class="hint">Standard earn rates only where shown. Base-only estimates can miss extra rewards from selected packs, monthly tiers or checkout offers. Coral / Rubyx estimates assume INR 0.25 per point and Neo INR 0.20; these are illustrative values.</p>'+data.results.map((r,i)=>'<div class="rank-row"><div class="rank-number">'+(i+1)+'</div><div class="rank-main"><strong>'+esc(cardName(r.card))+'</strong><span class="tag">'+esc(r.manual?'Confirmed total':r.rule.label)+'</span></div><strong class="rank-value">'+money(r.total)+'</strong></div>'+explain(r)).join('')+'</div>';
+  html+='<div class="panel"><h2>Compare estimated values</h2><p class="hint">Standard earn rates only where shown. Base-only estimates can miss extra rewards from selected packs, monthly tiers or checkout offers. Coral / Rubyx estimates assume INR 0.25 per point and Neo INR 0.20; these are illustrative values.</p>'+data.results.map((r,i)=>'<p class="hint">'+(r.benefitKind==='restricted'?'Restricted redemption value':'Cash / statement-value estimate')+'</p><div class="rank-row"><div class="rank-number">'+data.results.slice(0,i+1).filter(x=>(x.benefitKind==='restricted')===(r.benefitKind==='restricted')).length+'</div><div class="rank-main"><strong>'+esc(cardName(r.card))+'</strong><span class="tag">'+esc(r.manual?'Confirmed total':r.offer?'Verified '+r.offer.kind+' offer':r.rule.label)+'</span></div><strong class="rank-value">'+money(r.total)+'</strong></div>'+explain(r)).join('')+'</div>';
  }else{
   html='<div class="empty"><span class="eyebrow">Your comparison</span><h2>'+(data.points.length?'Reward units calculated.':'This purchase needs a closer match.')+'</h2><p>'+(data.points.length?'See the points earned below. These reward currencies cannot be fairly ranked in rupees without a redemption value.':'Each selected card is checked below. The reason explains an excluded category, payment route or missing account detail.')+'</p></div>';
  }

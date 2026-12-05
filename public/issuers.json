@@ -1,0 +1,146 @@
+[
+  {
+    "id": "hsbc",
+    "name": "HSBC",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "american-express",
+    "name": "American Express",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "indusind",
+    "name": "IndusInd",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "bobcard",
+    "name": "BOBCARD",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "idfc-first",
+    "name": "IDFC FIRST",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "icici",
+    "name": "ICICI",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "hdfc",
+    "name": "HDFC",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "axis",
+    "name": "Axis",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "sbi",
+    "name": "SBI",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "kotak",
+    "name": "Kotak",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "rbl",
+    "name": "RBL",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "yes-bank",
+    "name": "YES Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "federal-bank",
+    "name": "Federal Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "au-small-finance-bank",
+    "name": "AU Small Finance Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "standard-chartered",
+    "name": "Standard Chartered",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "csb",
+    "name": "CSB",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "south-indian-bank",
+    "name": "South Indian Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "karnataka-bank",
+    "name": "Karnataka Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "canara-bank",
+    "name": "Canara Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "pnb",
+    "name": "PNB",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "union-bank",
+    "name": "Union Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "indian-bank",
+    "name": "Indian Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "bank-of-india",
+    "name": "Bank of India",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  },
+  {
+    "id": "uco-bank",
+    "name": "UCO Bank",
+    "inventoryComplete": false,
+    "researchStatus": "partial or pending; see acceptance inventory"
+  }
+]
